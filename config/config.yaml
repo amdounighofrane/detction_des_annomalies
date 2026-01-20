@@ -1,0 +1,13 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@example.com
+      name: Admin User
+      password: '$2b$12$...hashed_password...'  # Remplace par ton hash
+cookie:
+  expiry_days: 30
+  key: some_random_key_here  # Remplace par une clé unique
+  name: auth_cookie
+preauthorized:
+  emails:
+  - admin@example.com  # Optionnel, pour inscription future

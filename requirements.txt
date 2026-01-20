@@ -1,0 +1,7 @@
+streamlit
+streamlit-authenticator
+pandas
+joblib
+pyyaml
+matplotlib
+seaborn

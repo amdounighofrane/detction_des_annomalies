@@ -1,0 +1,1001 @@
+Date,UserName,ProcessName,EventID,LogName,Source,Task,Level,Opcode,Keyword,Computer,Description,Hour,DayOfWeek,EventCount,ProcessCount,PseudoLabel,AnomalyDetected,AnomalyTypeDetected
+2025-08-17 17:53:00,user2,explorer.exe,4625,Security,Application,User Account Management,Warning,Start,Audit Failure,LAPTOP02,Unauthorized access attempt,17,6,129,126,1,True,Anomalie connexion échouée
+2025-08-23 12:10:00,user1,powershell.exe,4648,System,Application,Service Control,Critical,Start,Audit Success,DC01,Non autorisé,12,5,108,107,1,False,Normal
+2025-08-21 07:40:00,guest,svchost.exe,4738,System,Microsoft-Windows-TaskScheduler,Service Control,Information,Info,Audit Success,DC01,Failed logon attempt,7,3,137,113,0,True,Autre anomalie
+2025-08-19 23:40:00,admin,svchost.exe,4720,System,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Start,Audit Failure,LAPTOP02,Account modified,23,1,130,113,0,False,Normal
+2025-08-15 13:26:00,admin,malware.exe,4625,Security,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Stop,Audit Failure,DC02,Unauthorized access detected,13,4,130,143,1,True,Anomalie malveillante
+2025-08-15 13:26:00,user3,powershell.exe,4648,System,Microsoft-Windows-Security-Auditing,Logon,Error,Info,Audit Success,WORKSTATION1,Successful logon,13,4,104,107,0,False,Normal
+2025-08-14 13:56:00,user2,cmd.exe,4625,Security,Service Control Manager,Process Creation,Critical,Stop,Audit Failure,WORKSTATION1,Failed logon attempt,13,3,129,131,1,True,Anomalie connexion échouée
+2025-08-22 15:52:00,user2,powershell.exe,4672,Application,Application,Process Creation,Error,Info,Audit Success,LAPTOP02,Non autorisé,15,4,129,107,1,False,Normal
+2025-08-20 00:16:00,john_doe,explorer.exe,4648,Application,Service Control Manager,User Account Management,Information,Start,Audit Success,SERVER01,Non autorisé,0,2,124,126,1,False,Normal
+2025-08-21 01:56:00,user1,powershell.exe,4688,Security,Microsoft-Windows-TaskScheduler,Logon,Information,Start,Audit Failure,SERVER01,Successful logon,1,3,108,107,0,True,Anomalie temporelle
+2025-08-14 04:56:00,user1,powershell.exe,4625,Security,Application,Process Creation,Critical,Info,Audit Failure,DC02,Failed logon attempt,4,3,108,107,1,True,Anomalie temporelle
+2025-08-14 04:56:00,user2,powershell.exe,4648,Application,Application,Process Creation,Error,Start,Audit Success,LAPTOP02,Successful logon,4,3,129,107,0,False,Normal
+2025-08-22 07:47:00,admin,malware.exe,4720,Application,Service Control Manager,Service Control,Information,Stop,Audit Success,SERVER01,Successful logon,7,4,130,143,1,False,Normal
+2025-08-16 02:57:00,admin,cmd.exe,4624,Security,Service Control Manager,Logon,Critical,Start,Audit Success,DC01,Unauthorized access detected,2,5,130,131,1,True,Anomalie temporelle
+2025-08-15 19:38:00,user1,svchost.exe,4738,Application,Application,Logon,Information,Info,Audit Failure,LAPTOP02,User account created,19,4,108,113,0,False,Normal
+2025-08-15 19:38:00,admin,mimikatz.exe,4720,Application,Microsoft-Windows-Security-Auditing,Logon,Warning,Stop,Audit Success,LAPTOP02,N/A,19,4,130,119,1,False,Normal
+2025-08-17 01:01:00,john_doe,cmd.exe,4720,Security,Microsoft-Windows-TaskScheduler,Service Control,Error,Stop,Audit Failure,WORKSTATION1,Process started,1,6,124,131,0,True,Anomalie temporelle
+2025-08-19 05:56:00,admin,cmd.exe,4738,System,Service Control Manager,Logon,Critical,Info,Audit Failure,WORKSTATION1,Unauthorized access detected,5,1,130,131,1,False,Normal
+2025-08-18 07:40:00,jane_smith,mimikatz.exe,4738,System,Application,Logon,Information,Stop,Audit Success,LAPTOP02,Successful logon,7,0,133,119,1,True,Anomalie malveillante
+2025-08-16 21:53:00,guest,cmd.exe,4625,Application,Service Control Manager,Service Control,Information,Stop,Audit Success,DC01,Successful logon,21,5,137,131,1,True,Anomalie connexion échouée
+2025-08-20 02:50:00,user1,explorer.exe,4720,Security,Application,Logon,Warning,Info,Audit Failure,SERVER01,Failed logon attempt,2,2,108,126,0,True,Anomalie temporelle
+2025-08-15 09:28:00,user3,svchost.exe,4625,Application,Microsoft-Windows-Security-Auditing,Logon,Critical,Stop,Audit Failure,DC01,Account modified,9,4,104,113,1,False,Normal
+2025-08-16 22:06:00,john_doe,cmd.exe,4672,Application,Service Control Manager,User Account Management,Information,Start,Audit Failure,WORKSTATION1,Service stopped,22,5,124,131,0,True,Autre anomalie
+2025-08-17 15:55:00,unknown_user,svchost.exe,4625,Security,Application,Process Creation,Error,Start,Audit Success,SERVER01,Failed logon attempt,15,6,106,113,1,True,Anomalie connexion échouée
+2025-08-18 13:27:00,guest,malware.exe,4672,System,Service Control Manager,Logon,Information,Info,Audit Success,DC02,User account created,13,0,137,143,1,True,Anomalie malveillante
+2025-08-21 20:26:00,user3,powershell.exe,4688,Application,Application,Service Control,Error,Stop,Audit Success,LAPTOP02,Unauthorized access detected,20,3,104,107,1,False,Normal
+2025-08-15 23:55:00,admin,malware.exe,4624,Application,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Failure,WORKSTATION1,Unauthorized access attempt,23,4,130,143,1,True,Anomalie temporelle
+2025-08-19 03:24:00,unknown_user,svchost.exe,4720,System,Application,Process Creation,Critical,Start,Audit Failure,SERVER01,Unauthorized access attempt,3,1,106,113,1,False,Normal
+2025-08-19 22:10:00,user2,cmd.exe,4648,Security,Application,Process Creation,Critical,Start,Audit Success,WORKSTATION1,Unauthorized access detected,22,1,129,131,1,True,Autre anomalie
+2025-08-14 11:08:00,user2,mimikatz.exe,4672,Security,Application,User Account Management,Critical,Info,Audit Failure,DC02,Process started,11,3,129,119,1,True,Anomalie malveillante
+2025-08-20 01:48:00,john_doe,svchost.exe,4624,Security,Application,Service Control,Error,Start,Audit Failure,DC02,Service stopped,1,2,124,113,0,True,Anomalie temporelle
+2025-08-15 16:55:00,user2,cmd.exe,4738,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Info,Audit Success,WORKSTATION1,Unauthorized access attempt,16,4,129,131,1,True,Autre anomalie
+2025-08-14 15:36:00,unknown_user,notepad.exe,4688,Security,Microsoft-Windows-Security-Auditing,Process Creation,Error,Stop,Audit Success,DC01,Unauthorized access detected,15,3,106,119,1,True,Autre anomalie
+2025-08-23 11:43:00,unknown_user,explorer.exe,4648,Application,Microsoft-Windows-TaskScheduler,Process Creation,Error,Start,Audit Failure,DC01,User account created,11,5,106,126,0,False,Normal
+2025-08-23 15:45:00,guest,explorer.exe,4625,Application,Microsoft-Windows-Security-Auditing,Logon,Error,Stop,Audit Failure,DC01,Successful logon,15,5,137,126,1,True,Anomalie connexion échouée
+2025-08-22 02:00:00,user1,chrome.exe,4624,System,Microsoft-Windows-Security-Auditing,Logon,Warning,Start,Audit Failure,LAPTOP02,Account modified,2,4,108,132,0,True,Anomalie temporelle
+2025-08-17 01:06:00,jane_smith,chrome.exe,4672,System,Microsoft-Windows-TaskScheduler,User Account Management,Information,Start,Audit Success,LAPTOP02,Process started,1,6,133,132,0,True,Anomalie temporelle
+2025-08-14 23:26:00,user2,malware.exe,4720,System,Service Control Manager,User Account Management,Error,Stop,Audit Failure,DC02,Account modified,23,3,129,143,1,False,Normal
+2025-08-20 20:12:00,Unknown,N/A,4688,System,Microsoft-Windows-Security-Auditing,Service Control,Error,Stop,Audit Success,DC01,Failed logon attempt,20,2,29,10,0,False,Normal
+2025-08-18 09:38:00,user2,chrome.exe,4738,Security,Microsoft-Windows-TaskScheduler,Service Control,Information,Start,Audit Success,DC02,Successful logon,9,0,129,132,0,True,Autre anomalie
+2025-08-15 05:17:00,guest,powershell.exe,4738,Security,Application,User Account Management,Critical,Info,Audit Failure,WORKSTATION1,Successful logon,5,4,137,107,0,True,Anomalie temporelle
+2025-08-18 22:50:00,unknown_user,svchost.exe,4624,System,Microsoft-Windows-TaskScheduler,Service Control,Warning,Start,Audit Success,LAPTOP02,Failed logon attempt,22,0,106,113,0,False,Normal
+2025-08-14 08:15:00,admin,mimikatz.exe,4648,Application,Microsoft-Windows-Security-Auditing,Process Creation,Information,Start,Audit Failure,WORKSTATION1,Account modified,8,3,130,119,1,False,Normal
+2025-08-23 02:14:00,user2,chrome.exe,4624,Security,Service Control Manager,Process Creation,Error,Start,Audit Failure,LAPTOP02,Process started,2,5,129,132,0,True,Anomalie temporelle
+2025-08-16 14:06:00,user1,svchost.exe,4625,Security,Service Control Manager,Service Control,Information,Stop,Audit Success,SERVER01,Failed logon attempt,14,5,108,113,1,True,Anomalie connexion échouée
+2025-08-20 15:00:00,admin,svchost.exe,4648,Application,Service Control Manager,Service Control,Error,Stop,Audit Success,SERVER01,Account modified,15,2,130,113,0,False,Normal
+2025-08-20 15:00:00,guest,chrome.exe,4648,Application,Application,User Account Management,Critical,Start,Audit Failure,DC02,Non autorisé,15,2,137,132,1,False,Normal
+2025-08-19 04:48:00,user2,notepad.exe,4738,Application,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Failure,DC02,Unauthorized access detected,4,1,129,119,1,False,Normal
+2025-08-19 11:12:00,admin,notepad.exe,4688,Application,Microsoft-Windows-TaskScheduler,Service Control,Warning,Stop,Audit Success,LAPTOP02,Successful logon,11,1,130,119,0,False,Normal
+2025-08-15 20:21:00,user2,explorer.exe,4688,Application,Service Control Manager,Process Creation,Information,Info,Audit Success,DC02,User account created,20,4,129,126,0,False,Normal
+2025-08-23 16:42:00,john_doe,chrome.exe,4738,System,Application,Logon,Error,Info,Audit Success,SERVER01,Successful logon,16,5,124,132,0,False,Normal
+2025-08-21 18:01:00,guest,chrome.exe,4625,Application,Service Control Manager,Service Control,Error,Stop,Audit Failure,LAPTOP02,User account created,18,3,137,132,1,False,Normal
+2025-08-23 09:28:00,jane_smith,explorer.exe,4720,Security,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Stop,Audit Success,DC01,Non autorisé,9,5,133,126,1,True,Autre anomalie
+2025-08-22 22:45:00,unknown_user,explorer.exe,4625,Application,Microsoft-Windows-TaskScheduler,User Account Management,Error,Stop,Audit Failure,DC01,Non autorisé,22,4,106,126,1,False,Normal
+2025-08-19 23:29:00,user3,malware.exe,4648,System,Application,Service Control,Error,Info,Audit Success,DC02,Unauthorized access detected,23,1,104,143,1,False,Normal
+2025-08-23 05:14:00,unknown_user,cmd.exe,4672,Security,Service Control Manager,User Account Management,Error,Stop,Audit Failure,SERVER01,Service stopped,5,5,106,131,0,True,Anomalie temporelle
+2025-08-14 21:14:00,unknown_user,explorer.exe,4672,Application,Application,Process Creation,Information,Start,Audit Success,WORKSTATION1,Process started,21,3,106,126,0,False,Normal
+2025-08-15 23:02:00,admin,cmd.exe,4624,Application,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Failure,SERVER01,User account created,23,4,130,131,0,True,Anomalie temporelle
+2025-08-14 10:51:00,guest,mimikatz.exe,4625,Application,Microsoft-Windows-Security-Auditing,Logon,Warning,Stop,Audit Failure,WORKSTATION1,Non autorisé,10,3,137,119,1,False,Normal
+2025-08-17 06:04:00,user2,malware.exe,4625,Security,Microsoft-Windows-TaskScheduler,Logon,Warning,Stop,Audit Failure,LAPTOP02,Failed logon attempt,6,6,129,143,1,True,Anomalie malveillante
+2025-08-17 21:16:00,user3,notepad.exe,4688,Application,Application,Process Creation,Critical,Start,Audit Failure,SERVER01,Unauthorized access attempt,21,6,104,119,1,False,Normal
+2025-08-16 17:07:00,admin,mimikatz.exe,4624,System,Service Control Manager,User Account Management,Error,Start,Audit Failure,DC01,Unauthorized access detected,17,5,130,119,1,False,Normal
+2025-08-22 06:53:00,user3,chrome.exe,4688,System,Service Control Manager,User Account Management,Warning,Stop,Audit Failure,WORKSTATION1,Failed logon attempt,6,4,104,132,0,False,Normal
+2025-08-17 13:37:00,jane_smith,notepad.exe,4648,Application,Service Control Manager,Service Control,Error,Stop,Audit Failure,LAPTOP02,User account created,13,6,133,119,0,False,Normal
+2025-08-16 19:25:00,john_doe,explorer.exe,4720,Security,Microsoft-Windows-TaskScheduler,Logon,Warning,Stop,Audit Failure,DC01,Failed logon attempt,19,5,124,126,0,True,Autre anomalie
+2025-08-19 10:14:00,guest,explorer.exe,4625,Security,Microsoft-Windows-Security-Auditing,Service Control,Critical,Start,Audit Failure,DC01,Process started,10,1,137,126,1,True,Anomalie connexion échouée
+2025-08-15 09:49:00,admin,powershell.exe,4688,System,Service Control Manager,Service Control,Warning,Stop,Audit Success,DC01,Service stopped,9,4,130,107,0,False,Normal
+2025-08-22 00:31:00,unknown_user,notepad.exe,4738,System,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Success,LAPTOP02,Failed logon attempt,0,4,106,119,0,True,Anomalie temporelle
+2025-08-14 17:53:00,user1,chrome.exe,4688,Security,Microsoft-Windows-TaskScheduler,Logon,Error,Stop,Audit Success,DC02,Service stopped,17,3,108,132,0,True,Autre anomalie
+2025-08-23 20:51:00,admin,powershell.exe,4625,Security,Microsoft-Windows-TaskScheduler,Service Control,Information,Info,Audit Failure,LAPTOP02,Failed logon attempt,20,5,130,107,1,True,Anomalie connexion échouée
+2025-08-21 17:20:00,user1,notepad.exe,4720,System,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Stop,Audit Failure,SERVER01,Service stopped,17,3,108,119,0,False,Normal
+2025-08-15 23:41:00,unknown_user,malware.exe,4625,Application,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Info,Audit Success,LAPTOP02,Failed logon attempt,23,4,106,143,1,False,Normal
+2025-08-14 01:19:00,john_doe,chrome.exe,4738,Application,Microsoft-Windows-TaskScheduler,Logon,Critical,Start,Audit Success,WORKSTATION1,Successful logon,1,3,124,132,0,False,Normal
+2025-08-22 03:42:00,guest,notepad.exe,4672,Security,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Start,Audit Success,WORKSTATION1,Unauthorized access detected,3,4,137,119,1,True,Anomalie temporelle
+2025-08-21 01:38:00,user2,notepad.exe,4648,Application,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Info,Audit Failure,SERVER01,Unauthorized access detected,1,3,129,119,1,False,Normal
+2025-08-21 06:57:00,admin,explorer.exe,4672,Security,Service Control Manager,Service Control,Warning,Info,Audit Failure,WORKSTATION1,Non autorisé,6,3,130,126,1,True,Autre anomalie
+2025-08-21 17:06:00,unknown_user,malware.exe,4720,System,Application,Service Control,Critical,Info,Audit Success,WORKSTATION1,Account modified,17,3,106,143,1,False,Normal
+2025-08-14 17:46:00,admin,notepad.exe,4720,System,Microsoft-Windows-Security-Auditing,Service Control,Warning,Stop,Audit Success,WORKSTATION1,Service stopped,17,3,130,119,0,False,Normal
+2025-08-17 14:01:00,jane_smith,malware.exe,4738,Security,Application,Process Creation,Warning,Stop,Audit Failure,LAPTOP02,Unauthorized access detected,14,6,133,143,1,True,Anomalie malveillante
+2025-08-15 03:48:00,john_doe,mimikatz.exe,4688,System,Service Control Manager,Process Creation,Error,Start,Audit Success,WORKSTATION1,Non autorisé,3,4,124,119,1,False,Normal
+2025-08-15 03:48:00,jane_smith,malware.exe,4672,Application,Microsoft-Windows-Security-Auditing,Service Control,Information,Start,Audit Failure,DC02,Unauthorized access detected,3,4,133,143,1,True,Anomalie temporelle
+2025-08-20 05:35:00,user3,cmd.exe,4672,System,Microsoft-Windows-Security-Auditing,Service Control,Error,Start,Audit Success,DC01,Process started,5,2,104,131,0,False,Normal
+2025-08-17 07:24:00,guest,chrome.exe,4672,System,Service Control Manager,Process Creation,Information,Start,Audit Success,LAPTOP02,Process started,7,6,137,132,0,True,Autre anomalie
+2025-08-14 15:15:00,user3,explorer.exe,4672,Application,Service Control Manager,User Account Management,Information,Info,Audit Failure,DC02,Service stopped,15,3,104,126,0,False,Normal
+2025-08-17 02:38:00,admin,explorer.exe,4738,Application,Application,Logon,Warning,Stop,Audit Failure,WORKSTATION1,Failed logon attempt,2,6,130,126,0,False,Normal
+2025-08-17 02:38:00,guest,explorer.exe,4720,Security,Application,Service Control,Critical,Info,Audit Success,WORKSTATION1,Process started,2,6,137,126,0,True,Anomalie temporelle
+2025-08-21 07:06:00,john_doe,explorer.exe,4720,System,Service Control Manager,Process Creation,Critical,Start,Audit Success,WORKSTATION1,Unauthorized access attempt,7,3,124,126,1,False,Normal
+2025-08-20 09:00:00,john_doe,notepad.exe,4624,Security,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Start,Audit Success,DC01,Service stopped,9,2,124,119,0,True,Autre anomalie
+2025-08-20 09:00:00,unknown_user,explorer.exe,4648,Security,Microsoft-Windows-TaskScheduler,User Account Management,Error,Start,Audit Failure,WORKSTATION1,Process started,9,2,106,126,0,True,Autre anomalie
+2025-08-18 17:19:00,admin,malware.exe,4688,Application,Application,User Account Management,Critical,Stop,Audit Failure,WORKSTATION1,Failed logon attempt,17,0,130,143,1,False,Normal
+2025-08-15 04:42:00,user3,cmd.exe,4720,Security,Service Control Manager,Service Control,Warning,Info,Audit Failure,SERVER01,Successful logon,4,4,104,131,0,True,Anomalie temporelle
+2025-08-21 03:10:00,jane_smith,svchost.exe,4648,Security,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Start,Audit Failure,LAPTOP02,Unauthorized access detected,3,3,133,113,1,True,Anomalie temporelle
+2025-08-21 14:35:00,user2,malware.exe,4648,System,Microsoft-Windows-Security-Auditing,Logon,Critical,Stop,Audit Failure,LAPTOP02,Unauthorized access detected,14,3,129,143,1,True,Anomalie malveillante
+2025-08-19 14:42:00,user1,explorer.exe,4672,Security,Application,Process Creation,Critical,Stop,Audit Failure,DC02,Service stopped,14,1,108,126,0,True,Autre anomalie
+2025-08-21 17:01:00,user2,notepad.exe,4625,Security,Application,Process Creation,Error,Info,Audit Success,DC01,Unauthorized access detected,17,3,129,119,1,True,Anomalie connexion échouée
+2025-08-18 22:30:00,user3,malware.exe,4672,Security,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Start,Audit Success,WORKSTATION1,Non autorisé,22,0,104,143,1,True,Anomalie malveillante
+2025-08-19 05:27:00,user3,notepad.exe,4672,System,Application,Logon,Critical,Info,Audit Success,DC01,Unauthorized access attempt,5,1,104,119,1,False,Normal
+2025-08-18 06:36:00,Unknown,svchost.exe,4720,Application,Microsoft-Windows-TaskScheduler,Service Control,Information,Info,Audit Failure,SERVER01,Unauthorized access attempt,6,0,29,113,1,True,Autre anomalie
+2025-08-14 06:06:00,user2,mimikatz.exe,4624,System,Service Control Manager,Service Control,Error,Info,Audit Success,DC01,Failed logon attempt,6,3,129,119,1,False,Normal
+2025-08-15 01:53:00,john_doe,mimikatz.exe,4738,Application,Application,User Account Management,Critical,Info,Audit Failure,LAPTOP02,Failed logon attempt,1,4,124,119,1,False,Normal
+2025-08-14 07:32:00,john_doe,malware.exe,4648,Application,Microsoft-Windows-TaskScheduler,Service Control,Critical,Info,Audit Failure,DC01,Non autorisé,7,3,124,143,1,False,Normal
+2025-08-20 08:44:00,jane_smith,explorer.exe,4625,Application,Application,Process Creation,Error,Info,Audit Success,SERVER01,Process started,8,2,133,126,1,False,Normal
+2025-08-17 03:26:00,guest,powershell.exe,4688,System,Service Control Manager,User Account Management,Information,Start,Audit Success,DC01,Unauthorized access detected,3,6,137,107,1,True,Anomalie temporelle
+2025-08-19 02:03:00,user1,cmd.exe,4625,System,Service Control Manager,Logon,Information,Start,Audit Failure,SERVER01,Failed logon attempt,2,1,108,131,1,True,Anomalie temporelle
+2025-08-23 01:48:00,user2,chrome.exe,4624,Application,Microsoft-Windows-TaskScheduler,Process Creation,Error,Start,Audit Success,DC01,Service stopped,1,5,129,132,0,False,Normal
+2025-08-16 11:49:00,guest,powershell.exe,4672,System,Microsoft-Windows-Security-Auditing,Logon,Critical,Stop,Audit Success,DC02,Unauthorized access detected,11,5,137,107,1,True,Autre anomalie
+2025-08-18 02:29:00,unknown_user,explorer.exe,4738,Security,Service Control Manager,Logon,Error,Start,Audit Failure,WORKSTATION1,Unauthorized access detected,2,0,106,126,1,False,Normal
+2025-08-21 13:19:00,user2,malware.exe,4738,Application,Service Control Manager,Process Creation,Error,Start,Audit Success,LAPTOP02,N/A,13,3,129,143,1,False,Normal
+2025-08-16 06:54:00,guest,malware.exe,4738,Application,Service Control Manager,Logon,Error,Stop,Audit Success,LAPTOP02,Service stopped,6,5,137,143,1,False,Normal
+2025-08-14 18:28:00,john_doe,explorer.exe,4688,Application,Service Control Manager,User Account Management,Error,Info,Audit Failure,DC01,Service stopped,18,3,124,126,0,False,Normal
+2025-08-16 21:32:00,user3,mimikatz.exe,4720,Application,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Failure,DC01,Unauthorized access attempt,21,5,104,119,1,False,Normal
+2025-08-15 14:41:00,jane_smith,powershell.exe,4672,Security,Service Control Manager,Process Creation,Error,Info,Audit Failure,DC01,Non autorisé,14,4,133,107,1,True,Autre anomalie
+2025-08-23 07:07:00,user1,notepad.exe,4625,System,Microsoft-Windows-Security-Auditing,Service Control,Critical,Start,Audit Failure,SERVER01,Unauthorized access attempt,7,5,108,119,1,False,Normal
+2025-08-22 01:56:00,guest,svchost.exe,4625,Security,Application,Logon,Critical,Info,Audit Failure,DC01,Non autorisé,1,4,137,113,1,True,Anomalie temporelle
+2025-08-20 08:01:00,user3,mimikatz.exe,4672,System,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Info,Audit Failure,DC02,Service stopped,8,2,104,119,1,False,Normal
+2025-08-22 17:09:00,user2,svchost.exe,4625,Security,Microsoft-Windows-TaskScheduler,Logon,Warning,Start,Audit Failure,DC01,Unauthorized access detected,17,4,129,113,1,True,Anomalie connexion échouée
+2025-08-22 00:52:00,guest,cmd.exe,4720,Application,Application,Process Creation,Error,Start,Audit Success,DC01,User account created,0,4,137,131,0,False,Normal
+2025-08-15 20:46:00,admin,mimikatz.exe,4738,Security,Microsoft-Windows-Security-Auditing,Logon,Warning,Stop,Audit Success,WORKSTATION1,Non autorisé,20,4,130,119,1,True,Anomalie malveillante
+2025-08-22 22:12:00,user3,mimikatz.exe,4648,Security,Microsoft-Windows-Security-Auditing,Service Control,Error,Stop,Audit Failure,DC02,Non autorisé,22,4,104,119,1,True,Anomalie malveillante
+2025-08-19 09:26:00,unknown_user,malware.exe,4625,Application,Microsoft-Windows-Security-Auditing,Process Creation,Information,Info,Audit Failure,DC01,Account modified,9,1,106,143,1,True,Anomalie malveillante
+2025-08-22 01:47:00,user3,malware.exe,4720,System,Microsoft-Windows-Security-Auditing,User Account Management,Information,Stop,Audit Failure,LAPTOP02,Unauthorized access attempt,1,4,104,143,1,True,Anomalie temporelle
+2025-08-22 23:03:00,user1,svchost.exe,4738,System,Microsoft-Windows-Security-Auditing,Service Control,Information,Info,Audit Success,DC02,Account modified,23,4,108,113,0,True,Anomalie temporelle
+2025-08-17 04:19:00,unknown_user,cmd.exe,4688,Application,Microsoft-Windows-Security-Auditing,User Account Management,Information,Stop,Audit Failure,DC02,Account modified,4,6,106,131,0,True,Anomalie temporelle
+2025-08-15 02:24:00,jane_smith,cmd.exe,4688,Application,Microsoft-Windows-TaskScheduler,Service Control,Critical,Start,Audit Success,SERVER01,Unauthorized access attempt,2,4,133,131,1,False,Normal
+2025-08-16 06:42:00,user1,notepad.exe,4672,Application,Microsoft-Windows-TaskScheduler,User Account Management,Information,Info,Audit Failure,LAPTOP02,Account modified,6,5,108,119,0,False,Normal
+2025-08-18 06:30:00,user2,explorer.exe,4672,Application,Microsoft-Windows-TaskScheduler,Service Control,Information,Info,Audit Failure,LAPTOP02,Account modified,6,0,129,126,0,False,Normal
+2025-08-22 04:19:00,unknown_user,cmd.exe,4648,Application,Microsoft-Windows-Security-Auditing,Logon,Critical,Info,Audit Success,SERVER01,User account created,4,4,106,131,0,False,Normal
+2025-08-22 14:34:00,guest,svchost.exe,4648,Security,Application,User Account Management,Error,Start,Audit Failure,DC02,Non autorisé,14,4,137,113,1,True,Autre anomalie
+2025-08-14 01:40:00,admin,explorer.exe,4720,System,Microsoft-Windows-TaskScheduler,Logon,Warning,Stop,Audit Failure,LAPTOP02,Failed logon attempt,1,3,130,126,0,False,Normal
+2025-08-19 02:34:00,user1,powershell.exe,4688,Application,Service Control Manager,Process Creation,Error,Start,Audit Success,SERVER01,Non autorisé,2,1,108,107,1,False,Normal
+2025-08-18 04:10:00,Unknown,notepad.exe,4688,System,Service Control Manager,Logon,Error,Info,Audit Failure,SERVER01,Account modified,4,0,29,119,0,True,Anomalie temporelle
+2025-08-16 05:18:00,user2,notepad.exe,4688,Application,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Start,Audit Failure,SERVER01,User account created,5,5,129,119,0,False,Normal
+2025-08-15 04:46:00,user2,chrome.exe,4720,Security,Application,Service Control,Information,Start,Audit Success,SERVER01,Failed logon attempt,4,4,129,132,0,True,Anomalie temporelle
+2025-08-17 09:01:00,jane_smith,malware.exe,4720,Security,Microsoft-Windows-TaskScheduler,Logon,Information,Stop,Audit Success,WORKSTATION1,User account created,9,6,133,143,1,True,Anomalie malveillante
+2025-08-23 10:17:00,user2,cmd.exe,4625,Security,Microsoft-Windows-Security-Auditing,Service Control,Information,Stop,Audit Success,SERVER01,Service stopped,10,5,129,131,1,True,Anomalie connexion échouée
+2025-08-17 05:34:00,user3,malware.exe,4688,Security,Application,Process Creation,Information,Info,Audit Failure,LAPTOP02,Successful logon,5,6,104,143,1,True,Anomalie temporelle
+2025-08-17 05:34:00,user3,mimikatz.exe,4648,System,Service Control Manager,Process Creation,Warning,Start,Audit Success,LAPTOP02,User account created,5,6,104,119,1,False,Normal
+2025-08-21 00:43:00,jane_smith,malware.exe,4672,Security,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Success,DC02,Successful logon,0,3,133,143,1,True,Anomalie temporelle
+2025-08-17 15:16:00,user3,explorer.exe,4625,System,Microsoft-Windows-Security-Auditing,Service Control,Information,Info,Audit Success,DC01,Service stopped,15,6,104,126,1,True,Anomalie connexion échouée
+2025-08-23 17:13:00,guest,svchost.exe,4625,Application,Microsoft-Windows-Security-Auditing,Logon,Information,Info,Audit Success,SERVER01,Account modified,17,5,137,113,1,True,Anomalie connexion échouée
+2025-08-23 14:59:00,john_doe,N/A,4688,Application,Application,Logon,Warning,Info,Audit Success,SERVER01,Unauthorized access attempt,14,5,124,10,1,False,Normal
+2025-08-16 12:25:00,admin,cmd.exe,4738,Security,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Stop,Audit Failure,DC01,Unauthorized access detected,12,5,130,131,1,True,Autre anomalie
+2025-08-18 23:20:00,admin,svchost.exe,4720,System,Microsoft-Windows-Security-Auditing,Service Control,Warning,Stop,Audit Success,DC01,Failed logon attempt,23,0,130,113,0,False,Normal
+2025-08-17 00:12:00,guest,explorer.exe,4625,Application,Microsoft-Windows-TaskScheduler,Service Control,Information,Stop,Audit Success,LAPTOP02,Successful logon,0,6,137,126,1,True,Anomalie temporelle
+2025-08-16 20:21:00,john_doe,mimikatz.exe,4738,Application,Service Control Manager,Process Creation,Warning,Info,Audit Success,LAPTOP02,Service stopped,20,5,124,119,1,False,Normal
+2025-08-14 08:51:00,unknown_user,chrome.exe,4688,Application,Service Control Manager,Logon,Error,Stop,Audit Success,WORKSTATION1,Service stopped,8,3,106,132,0,False,Normal
+2025-08-20 02:17:00,jane_smith,notepad.exe,4624,Application,Application,Process Creation,Error,Stop,Audit Failure,DC01,Unauthorized access detected,2,2,133,119,1,False,Normal
+2025-08-19 00:38:00,jane_smith,chrome.exe,4738,Security,Service Control Manager,Service Control,Critical,Stop,Audit Success,DC02,Process started,0,1,133,132,0,True,Anomalie temporelle
+2025-08-14 12:21:00,user2,chrome.exe,4624,Security,Application,Logon,Information,Stop,Audit Success,DC01,Unauthorized access attempt,12,3,129,132,1,True,Autre anomalie
+2025-08-16 18:52:00,admin,notepad.exe,4648,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Start,Audit Failure,DC02,Unauthorized access detected,18,5,130,119,1,True,Autre anomalie
+2025-08-23 01:59:00,admin,mimikatz.exe,4648,Application,Application,Service Control,Error,Start,Audit Success,SERVER01,Account modified,1,5,130,119,1,False,Normal
+2025-08-16 09:29:00,Unknown,powershell.exe,4624,Security,Service Control Manager,Service Control,Critical,Info,Audit Failure,WORKSTATION1,Non autorisé,9,5,29,107,1,False,Normal
+2025-08-15 10:46:00,unknown_user,explorer.exe,4648,Application,Microsoft-Windows-Security-Auditing,User Account Management,Error,Info,Audit Failure,SERVER01,User account created,10,4,106,126,0,False,Normal
+2025-08-18 21:28:00,user1,malware.exe,4688,Security,Microsoft-Windows-TaskScheduler,User Account Management,Error,Stop,Audit Success,LAPTOP02,User account created,21,0,108,143,1,True,Anomalie malveillante
+2025-08-23 20:33:00,admin,notepad.exe,4624,Security,Service Control Manager,Process Creation,Warning,Info,Audit Failure,DC02,User account created,20,5,130,119,0,True,Autre anomalie
+2025-08-16 10:05:00,admin,explorer.exe,4648,System,Microsoft-Windows-TaskScheduler,Logon,Information,Start,Audit Success,LAPTOP02,Successful logon,10,5,130,126,0,True,Autre anomalie
+2025-08-20 17:18:00,user1,mimikatz.exe,4624,System,Application,Logon,Error,Start,Audit Failure,DC02,Unauthorized access detected,17,2,108,119,1,False,Normal
+2025-08-21 14:47:00,user2,chrome.exe,4720,Application,Service Control Manager,User Account Management,Information,Stop,Audit Failure,LAPTOP02,Failed logon attempt,14,3,129,132,0,False,Normal
+2025-08-16 09:01:00,Unknown,mimikatz.exe,4625,Application,Microsoft-Windows-Security-Auditing,Service Control,Critical,Stop,Audit Success,WORKSTATION1,Unauthorized access detected,9,5,29,119,1,False,Normal
+2025-08-21 06:46:00,admin,svchost.exe,4648,Application,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Start,Audit Failure,DC01,Non autorisé,6,3,130,113,1,False,Normal
+2025-08-17 16:16:00,user2,powershell.exe,4688,System,Microsoft-Windows-Security-Auditing,Process Creation,Error,Stop,Audit Success,SERVER01,N/A,16,6,129,107,0,True,Autre anomalie
+2025-08-20 07:45:00,user1,notepad.exe,4625,Security,Microsoft-Windows-Security-Auditing,User Account Management,Information,Stop,Audit Failure,DC01,Non autorisé,7,2,108,119,1,True,Anomalie connexion échouée
+2025-08-20 08:02:00,unknown_user,svchost.exe,4624,System,Microsoft-Windows-TaskScheduler,Logon,Error,Info,Audit Failure,SERVER01,Service stopped,8,2,106,113,0,False,Normal
+2025-08-19 08:35:00,user2,svchost.exe,4688,Security,Service Control Manager,Process Creation,Error,Start,Audit Failure,DC01,Successful logon,8,1,129,113,0,False,Normal
+2025-08-14 21:40:00,admin,powershell.exe,4625,Application,Microsoft-Windows-Security-Auditing,Logon,Warning,Info,Audit Success,SERVER01,Failed logon attempt,21,3,130,107,1,False,Normal
+2025-08-22 08:28:00,guest,mimikatz.exe,4624,System,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Info,Audit Success,LAPTOP02,Failed logon attempt,8,4,137,119,1,True,Anomalie malveillante
+2025-08-17 04:59:00,jane_smith,powershell.exe,4625,Application,Microsoft-Windows-Security-Auditing,Service Control,Information,Info,Audit Success,WORKSTATION1,Unauthorized access attempt,4,6,133,107,1,True,Anomalie temporelle
+2025-08-15 20:45:00,admin,cmd.exe,4738,Security,Application,User Account Management,Critical,Info,Audit Success,DC02,Unauthorized access detected,20,4,130,131,1,True,Autre anomalie
+2025-08-14 09:47:00,user3,mimikatz.exe,4720,Security,Service Control Manager,Logon,Warning,Info,Audit Failure,LAPTOP02,Successful logon,9,3,104,119,1,False,Normal
+2025-08-19 21:48:00,jane_smith,mimikatz.exe,4672,System,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Start,Audit Success,LAPTOP02,N/A,21,1,133,119,1,False,Normal
+2025-08-20 18:36:00,Unknown,malware.exe,4624,System,Application,User Account Management,Warning,Start,Audit Success,DC02,Service stopped,18,2,29,143,1,False,Normal
+2025-08-14 03:58:00,jane_smith,explorer.exe,4738,System,Application,Logon,Critical,Start,Audit Failure,DC01,Unauthorized access detected,3,3,133,126,1,False,Normal
+2025-08-19 02:54:00,john_doe,svchost.exe,4688,Application,Microsoft-Windows-TaskScheduler,Service Control,Information,Start,Audit Success,SERVER01,Failed logon attempt,2,1,124,113,0,False,Normal
+2025-08-16 06:21:00,admin,chrome.exe,4688,Security,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Stop,Audit Success,LAPTOP02,User account created,6,5,130,132,0,True,Autre anomalie
+2025-08-20 10:50:00,user2,notepad.exe,4738,System,Microsoft-Windows-Security-Auditing,Logon,Critical,Info,Audit Failure,LAPTOP02,Failed logon attempt,10,2,129,119,0,True,Autre anomalie
+2025-08-15 17:50:00,user2,cmd.exe,4720,Application,Service Control Manager,Logon,Warning,Start,Audit Failure,DC01,Successful logon,17,4,129,131,0,False,Normal
+2025-08-20 21:49:00,john_doe,cmd.exe,4688,Application,Microsoft-Windows-Security-Auditing,Service Control,Information,Stop,Audit Success,LAPTOP02,Non autorisé,21,2,124,131,1,True,Autre anomalie
+2025-08-17 20:48:00,unknown_user,notepad.exe,4720,Application,Application,Process Creation,Critical,Start,Audit Success,SERVER01,Unauthorized access detected,20,6,106,119,1,False,Normal
+2025-08-23 08:48:00,john_doe,powershell.exe,4624,Security,Application,User Account Management,Error,Stop,Audit Failure,DC02,Unauthorized access detected,8,5,124,107,1,True,Autre anomalie
+2025-08-15 09:00:00,john_doe,malware.exe,4624,System,Application,Logon,Information,Info,Audit Success,WORKSTATION1,Unauthorized access attempt,9,4,124,143,1,True,Anomalie malveillante
+2025-08-17 09:51:00,jane_smith,explorer.exe,4738,System,Microsoft-Windows-TaskScheduler,Process Creation,Information,Start,Audit Success,WORKSTATION1,Unauthorized access detected,9,6,133,126,1,True,Autre anomalie
+2025-08-15 03:14:00,user1,notepad.exe,4738,Application,Microsoft-Windows-Security-Auditing,Process Creation,Information,Stop,Audit Success,DC02,Account modified,3,4,108,119,0,False,Normal
+2025-08-23 05:55:00,Unknown,svchost.exe,4720,System,Microsoft-Windows-Security-Auditing,Service Control,Information,Start,Audit Failure,DC02,Process started,5,5,29,113,0,False,Normal
+2025-08-22 18:33:00,user1,notepad.exe,4624,Security,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Failure,DC02,Unauthorized access attempt,18,4,108,119,1,True,Autre anomalie
+2025-08-16 13:54:00,john_doe,svchost.exe,4624,System,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Stop,Audit Success,DC01,Non autorisé,13,5,124,113,1,False,Normal
+2025-08-20 14:23:00,unknown_user,chrome.exe,4738,Application,Service Control Manager,Logon,Information,Info,Audit Failure,WORKSTATION1,Service stopped,14,2,106,132,0,False,Normal
+2025-08-22 04:07:00,user2,explorer.exe,4688,Security,Service Control Manager,Logon,Critical,Start,Audit Success,LAPTOP02,Unauthorized access attempt,4,4,129,126,1,True,Anomalie temporelle
+2025-08-19 13:14:00,Unknown,malware.exe,4672,System,Application,User Account Management,Warning,Info,Audit Failure,DC01,Successful logon,13,1,29,143,1,True,Anomalie malveillante
+2025-08-19 07:06:00,admin,notepad.exe,4738,Security,Application,Process Creation,Information,Start,Audit Failure,SERVER01,Process started,7,1,130,119,0,True,Autre anomalie
+2025-08-16 10:02:00,admin,notepad.exe,4672,System,Microsoft-Windows-TaskScheduler,Logon,Information,Start,Audit Failure,DC02,Failed logon attempt,10,5,130,119,0,True,Autre anomalie
+2025-08-14 22:20:00,jane_smith,notepad.exe,4624,Security,Application,Process Creation,Critical,Stop,Audit Failure,LAPTOP02,Unauthorized access detected,22,3,133,119,1,True,Autre anomalie
+2025-08-22 23:19:00,user3,mimikatz.exe,4738,Application,Microsoft-Windows-Security-Auditing,Service Control,Error,Start,Audit Success,WORKSTATION1,Successful logon,23,4,104,119,1,False,Normal
+2025-08-23 00:06:00,john_doe,explorer.exe,4648,Application,Application,Process Creation,Warning,Start,Audit Success,LAPTOP02,Successful logon,0,5,124,126,0,False,Normal
+2025-08-20 07:56:00,user3,notepad.exe,4688,Application,Application,User Account Management,Error,Info,Audit Success,DC01,Unauthorized access detected,7,2,104,119,1,False,Normal
+2025-08-17 09:22:00,guest,svchost.exe,4688,Security,Service Control Manager,User Account Management,Critical,Stop,Audit Success,LAPTOP02,Account modified,9,6,137,113,0,True,Autre anomalie
+2025-08-17 11:48:00,jane_smith,malware.exe,4720,Security,Microsoft-Windows-Security-Auditing,Service Control,Information,Stop,Audit Success,DC02,Unauthorized access detected,11,6,133,143,1,True,Anomalie malveillante
+2025-08-21 06:13:00,admin,cmd.exe,4648,Application,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Info,Audit Failure,WORKSTATION1,Successful logon,6,3,130,131,0,False,Normal
+2025-08-22 23:18:00,user2,chrome.exe,4625,Application,Microsoft-Windows-TaskScheduler,Logon,Critical,Stop,Audit Failure,WORKSTATION1,Non autorisé,23,4,129,132,1,False,Normal
+2025-08-22 20:54:00,jane_smith,malware.exe,4624,Security,Microsoft-Windows-TaskScheduler,Service Control,Critical,Stop,Audit Success,WORKSTATION1,Non autorisé,20,4,133,143,1,True,Anomalie malveillante
+2025-08-22 20:54:00,user2,explorer.exe,4624,Security,Application,User Account Management,Critical,Info,Audit Failure,WORKSTATION1,Unauthorized access attempt,20,4,129,126,1,True,Autre anomalie
+2025-08-20 10:05:00,user1,notepad.exe,4738,Security,Microsoft-Windows-TaskScheduler,Process Creation,Information,Stop,Audit Success,DC01,Account modified,10,2,108,119,0,True,Autre anomalie
+2025-08-14 20:11:00,user1,explorer.exe,4625,Security,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Stop,Audit Failure,DC01,Process started,20,3,108,126,1,True,Anomalie connexion échouée
+2025-08-15 14:47:00,user2,powershell.exe,4625,Security,Microsoft-Windows-TaskScheduler,Logon,Information,Info,Audit Failure,LAPTOP02,Account modified,14,4,129,107,1,True,Anomalie connexion échouée
+2025-08-22 23:39:00,admin,notepad.exe,4625,System,Service Control Manager,Service Control,Critical,Start,Audit Failure,DC01,Process started,23,4,130,119,1,False,Normal
+2025-08-20 01:32:00,user3,notepad.exe,4738,System,Microsoft-Windows-Security-Auditing,Service Control,Critical,Stop,Audit Success,WORKSTATION1,User account created,1,2,104,119,0,False,Normal
+2025-08-14 02:12:00,john_doe,explorer.exe,4738,System,Service Control Manager,User Account Management,Information,Start,Audit Failure,SERVER01,Non autorisé,2,3,124,126,1,True,Anomalie temporelle
+2025-08-15 00:21:00,jane_smith,notepad.exe,4672,Security,Microsoft-Windows-Security-Auditing,Service Control,Error,Start,Audit Success,LAPTOP02,Unauthorized access detected,0,4,133,119,1,True,Anomalie temporelle
+2025-08-20 15:14:00,jane_smith,mimikatz.exe,4648,Security,Service Control Manager,Process Creation,Error,Stop,Audit Failure,SERVER01,Process started,15,2,133,119,1,True,Anomalie malveillante
+2025-08-14 01:12:00,admin,malware.exe,4672,Security,Microsoft-Windows-Security-Auditing,Process Creation,Error,Stop,Audit Success,WORKSTATION1,Failed logon attempt,1,3,130,143,1,True,Anomalie temporelle
+2025-08-15 14:35:00,john_doe,powershell.exe,4672,Application,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Success,SERVER01,Account modified,14,4,124,107,0,False,Normal
+2025-08-19 11:41:00,user1,malware.exe,4648,Application,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Failure,LAPTOP02,Non autorisé,11,1,108,143,1,False,Normal
+2025-08-20 22:03:00,user3,cmd.exe,4720,Application,Microsoft-Windows-TaskScheduler,Service Control,Information,Info,Audit Success,DC01,Unauthorized access detected,22,2,104,131,1,False,Normal
+2025-08-20 12:28:00,john_doe,explorer.exe,4624,Application,Service Control Manager,User Account Management,Error,Stop,Audit Success,WORKSTATION1,User account created,12,2,124,126,0,False,Normal
+2025-08-16 05:49:00,user1,explorer.exe,4672,System,Microsoft-Windows-TaskScheduler,Process Creation,Error,Info,Audit Success,DC02,Non autorisé,5,5,108,126,1,False,Normal
+2025-08-21 02:55:00,john_doe,powershell.exe,4720,Security,Application,Logon,Information,Start,Audit Failure,LAPTOP02,Successful logon,2,3,124,107,0,True,Anomalie temporelle
+2025-08-21 02:55:00,guest,malware.exe,4720,System,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Start,Audit Failure,DC01,User account created,2,3,137,143,1,True,Anomalie temporelle
+2025-08-17 06:05:00,jane_smith,malware.exe,4738,Security,Service Control Manager,Service Control,Error,Info,Audit Failure,SERVER01,Non autorisé,6,6,133,143,1,True,Anomalie malveillante
+2025-08-21 11:09:00,guest,cmd.exe,4625,System,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Start,Audit Success,WORKSTATION1,Unauthorized access detected,11,3,137,131,1,True,Anomalie connexion échouée
+2025-08-20 11:54:00,john_doe,powershell.exe,4688,Application,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Start,Audit Success,DC02,Account modified,11,2,124,107,0,False,Normal
+2025-08-22 11:48:00,jane_smith,explorer.exe,4625,System,Microsoft-Windows-Security-Auditing,User Account Management,Information,Start,Audit Success,DC02,Failed logon attempt,11,4,133,126,1,True,Anomalie connexion échouée
+2025-08-20 13:49:00,user3,cmd.exe,4672,System,Microsoft-Windows-TaskScheduler,Service Control,Critical,Info,Audit Failure,DC01,Unauthorized access attempt,13,2,104,131,1,False,Normal
+2025-08-19 16:23:00,admin,mimikatz.exe,4688,Security,Microsoft-Windows-TaskScheduler,Logon,Warning,Info,Audit Success,SERVER01,Unauthorized access attempt,16,1,130,119,1,True,Anomalie malveillante
+2025-08-14 22:28:00,Unknown,powershell.exe,4648,Application,Microsoft-Windows-Security-Auditing,Service Control,Error,Start,Audit Success,LAPTOP02,Service stopped,22,3,29,107,0,False,Normal
+2025-08-17 16:15:00,admin,cmd.exe,4648,System,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Info,Audit Failure,LAPTOP02,Non autorisé,16,6,130,131,1,True,Autre anomalie
+2025-08-16 15:38:00,user1,cmd.exe,4624,Security,Application,Logon,Information,Info,Audit Failure,DC02,Non autorisé,15,5,108,131,1,True,Autre anomalie
+2025-08-16 10:33:00,user1,explorer.exe,4688,Application,Application,User Account Management,Error,Start,Audit Success,LAPTOP02,Unauthorized access detected,10,5,108,126,1,False,Normal
+2025-08-23 17:31:00,unknown_user,cmd.exe,4648,Application,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Stop,Audit Success,WORKSTATION1,Successful logon,17,5,106,131,0,False,Normal
+2025-08-17 22:20:00,user1,chrome.exe,4688,Security,Service Control Manager,User Account Management,Information,Start,Audit Failure,WORKSTATION1,Service stopped,22,6,108,132,0,True,Autre anomalie
+2025-08-22 22:05:00,user1,chrome.exe,4648,Security,Application,Logon,Critical,Stop,Audit Failure,SERVER01,Non autorisé,22,4,108,132,1,True,Autre anomalie
+2025-08-20 07:28:00,jane_smith,chrome.exe,4624,Security,Microsoft-Windows-Security-Auditing,Service Control,Warning,Start,Audit Success,DC01,User account created,7,2,133,132,0,True,Autre anomalie
+2025-08-21 22:45:00,user3,malware.exe,4624,Application,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Info,Audit Success,SERVER01,Process started,22,3,104,143,1,False,Normal
+2025-08-19 00:37:00,user1,malware.exe,4720,Security,Service Control Manager,Service Control,Information,Start,Audit Success,DC01,Failed logon attempt,0,1,108,143,1,True,Anomalie temporelle
+2025-08-19 18:27:00,user2,cmd.exe,4720,System,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Info,Audit Failure,DC01,Failed logon attempt,18,1,129,131,0,False,Normal
+2025-08-18 22:12:00,user3,chrome.exe,4720,Security,Application,User Account Management,Information,Start,Audit Failure,DC01,Failed logon attempt,22,0,104,132,0,True,Autre anomalie
+2025-08-15 22:51:00,user2,explorer.exe,4738,System,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Start,Audit Failure,SERVER01,Service stopped,22,4,129,126,0,False,Normal
+2025-08-21 05:23:00,user2,chrome.exe,4720,System,Service Control Manager,Service Control,Critical,Stop,Audit Failure,DC02,Service stopped,5,3,129,132,0,False,Normal
+2025-08-16 19:23:00,admin,chrome.exe,4624,System,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Start,Audit Failure,WORKSTATION1,Successful logon,19,5,130,132,0,True,Autre anomalie
+2025-08-14 05:50:00,john_doe,mimikatz.exe,4688,System,Microsoft-Windows-Security-Auditing,Logon,Information,Start,Audit Success,DC01,User account created,5,3,124,119,1,True,Anomalie temporelle
+2025-08-20 10:54:00,user2,mimikatz.exe,4624,Security,Service Control Manager,Logon,Error,Stop,Audit Failure,DC02,Process started,10,2,129,119,1,True,Anomalie malveillante
+2025-08-15 18:30:00,admin,svchost.exe,4688,Application,Microsoft-Windows-TaskScheduler,Logon,Critical,Start,Audit Success,SERVER01,Unauthorized access detected,18,4,130,113,1,False,Normal
+2025-08-23 09:42:00,user1,malware.exe,4625,System,Microsoft-Windows-TaskScheduler,Logon,Critical,Info,Audit Success,WORKSTATION1,Account modified,9,5,108,143,1,False,Normal
+2025-08-23 12:56:00,user2,explorer.exe,4624,Security,Service Control Manager,Process Creation,Information,Info,Audit Success,SERVER01,Failed logon attempt,12,5,129,126,0,True,Autre anomalie
+2025-08-23 03:34:00,john_doe,mimikatz.exe,4720,System,Microsoft-Windows-Security-Auditing,Process Creation,Information,Stop,Audit Failure,LAPTOP02,Failed logon attempt,3,5,124,119,1,True,Anomalie temporelle
+2025-08-17 16:50:00,unknown_user,chrome.exe,4648,Security,Microsoft-Windows-TaskScheduler,Logon,Error,Start,Audit Success,DC02,User account created,16,6,106,132,0,True,Autre anomalie
+2025-08-14 03:42:00,guest,chrome.exe,4720,System,Application,Process Creation,Information,Stop,Audit Failure,DC01,Successful logon,3,3,137,132,0,True,Anomalie temporelle
+2025-08-23 06:47:00,admin,svchost.exe,4688,Application,Service Control Manager,Logon,Error,Info,Audit Success,SERVER01,Process started,6,5,130,113,0,False,Normal
+2025-08-18 06:45:00,unknown_user,svchost.exe,4648,System,Application,Service Control,Information,Start,Audit Success,DC01,User account created,6,0,106,113,0,False,Normal
+2025-08-23 15:59:00,admin,malware.exe,4672,Application,Application,Process Creation,Critical,Start,Audit Failure,DC02,Account modified,15,5,130,143,1,False,Normal
+2025-08-23 15:16:00,guest,mimikatz.exe,4738,Application,Microsoft-Windows-Security-Auditing,Logon,Information,Stop,Audit Failure,DC02,User account created,15,5,137,119,1,True,Anomalie malveillante
+2025-08-23 15:16:00,john_doe,explorer.exe,4648,Security,Service Control Manager,Logon,Warning,Stop,Audit Success,WORKSTATION1,Successful logon,15,5,124,126,0,True,Autre anomalie
+2025-08-16 22:40:00,user3,explorer.exe,4624,System,Microsoft-Windows-TaskScheduler,Service Control,Critical,Stop,Audit Failure,LAPTOP02,N/A,22,5,104,126,0,False,Normal
+2025-08-17 20:25:00,guest,notepad.exe,4738,System,Microsoft-Windows-TaskScheduler,Service Control,Warning,Stop,Audit Failure,LAPTOP02,Process started,20,6,137,119,0,True,Autre anomalie
+2025-08-22 12:16:00,jane_smith,chrome.exe,4624,Application,Service Control Manager,User Account Management,Warning,Start,Audit Failure,SERVER01,Failed logon attempt,12,4,133,132,0,False,Normal
+2025-08-17 04:03:00,unknown_user,svchost.exe,4625,System,Microsoft-Windows-Security-Auditing,Logon,Information,Start,Audit Failure,SERVER01,Successful logon,4,6,106,113,1,True,Anomalie temporelle
+2025-08-15 16:40:00,user2,chrome.exe,4625,Security,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Failure,WORKSTATION1,Unauthorized access attempt,16,4,129,132,1,True,Anomalie connexion échouée
+2025-08-19 13:37:00,user1,powershell.exe,4648,Application,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Info,Audit Success,DC02,Successful logon,13,1,108,107,0,False,Normal
+2025-08-23 08:40:00,jane_smith,malware.exe,4688,Application,Microsoft-Windows-TaskScheduler,Logon,Critical,Info,Audit Failure,DC02,Successful logon,8,5,133,143,1,False,Normal
+2025-08-20 23:02:00,user2,chrome.exe,4738,Security,Microsoft-Windows-Security-Auditing,Logon,Information,Stop,Audit Failure,DC02,Service stopped,23,2,129,132,0,True,Anomalie temporelle
+2025-08-19 16:48:00,user2,cmd.exe,4720,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Stop,Audit Success,WORKSTATION1,Failed logon attempt,16,1,129,131,0,True,Autre anomalie
+2025-08-14 23:19:00,admin,svchost.exe,4672,Security,Microsoft-Windows-TaskScheduler,Service Control,Information,Info,Audit Failure,DC01,Process started,23,3,130,113,0,True,Anomalie temporelle
+2025-08-20 03:36:00,guest,chrome.exe,4624,System,Application,Logon,Warning,Stop,Audit Failure,LAPTOP02,Successful logon,3,2,137,132,0,True,Anomalie temporelle
+2025-08-23 21:36:00,user3,explorer.exe,4624,Security,Microsoft-Windows-Security-Auditing,Service Control,Warning,Start,Audit Success,DC01,Service stopped,21,5,104,126,0,True,Autre anomalie
+2025-08-15 09:37:00,unknown_user,malware.exe,4688,Security,Microsoft-Windows-TaskScheduler,Logon,Information,Stop,Audit Success,DC02,Process started,9,4,106,143,1,True,Anomalie malveillante
+2025-08-19 04:23:00,user2,explorer.exe,4672,Application,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Info,Audit Success,LAPTOP02,Non autorisé,4,1,129,126,1,False,Normal
+2025-08-22 18:34:00,admin,cmd.exe,4738,System,Microsoft-Windows-Security-Auditing,Service Control,Information,Info,Audit Failure,SERVER01,Account modified,18,4,130,131,0,True,Autre anomalie
+2025-08-21 09:47:00,unknown_user,svchost.exe,4738,Application,Microsoft-Windows-TaskScheduler,User Account Management,Error,Start,Audit Success,WORKSTATION1,User account created,9,3,106,113,0,False,Normal
+2025-08-20 23:17:00,guest,powershell.exe,4688,Application,Microsoft-Windows-TaskScheduler,Logon,Information,Info,Audit Success,SERVER01,Service stopped,23,2,137,107,0,True,Anomalie temporelle
+2025-08-20 23:17:00,user3,chrome.exe,4624,Security,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Stop,Audit Success,WORKSTATION1,Non autorisé,23,2,104,132,1,True,Anomalie temporelle
+2025-08-17 14:16:00,jane_smith,chrome.exe,4625,System,Microsoft-Windows-Security-Auditing,Logon,Warning,Start,Audit Failure,LAPTOP02,Service stopped,14,6,133,132,1,True,Anomalie connexion échouée
+2025-08-16 22:27:00,guest,cmd.exe,4648,Security,Microsoft-Windows-Security-Auditing,Logon,Information,Start,Audit Failure,LAPTOP02,Unauthorized access detected,22,5,137,131,1,True,Autre anomalie
+2025-08-22 02:14:00,user1,malware.exe,4672,Application,Application,User Account Management,Information,Stop,Audit Failure,WORKSTATION1,Failed logon attempt,2,4,108,143,1,True,Anomalie temporelle
+2025-08-22 02:25:00,guest,malware.exe,4624,System,Service Control Manager,Logon,Information,Info,Audit Success,DC02,Service stopped,2,4,137,143,1,True,Anomalie temporelle
+2025-08-22 16:05:00,Unknown,mimikatz.exe,4625,Application,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Info,Audit Success,SERVER01,Non autorisé,16,4,29,119,1,False,Normal
+2025-08-23 03:10:00,user3,N/A,4738,Application,Application,Logon,Warning,Info,Audit Success,WORKSTATION1,Account modified,3,5,104,10,0,False,Normal
+2025-08-19 02:43:00,guest,notepad.exe,4625,System,Application,Logon,Information,Info,Audit Failure,DC01,Failed logon attempt,2,1,137,119,1,True,Anomalie temporelle
+2025-08-19 00:21:00,user2,malware.exe,4648,Security,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Stop,Audit Success,DC02,Account modified,0,1,129,143,1,True,Anomalie temporelle
+2025-08-21 23:35:00,user2,svchost.exe,4648,Security,Service Control Manager,Service Control,Critical,Stop,Audit Failure,SERVER01,Unauthorized access detected,23,3,129,113,1,True,Anomalie temporelle
+2025-08-20 11:59:00,user3,malware.exe,4688,Application,Microsoft-Windows-TaskScheduler,Process Creation,Error,Stop,Audit Failure,SERVER01,Successful logon,11,2,104,143,1,False,Normal
+2025-08-21 00:28:00,guest,explorer.exe,4648,Security,Application,Process Creation,Critical,Info,Audit Failure,DC02,Non autorisé,0,3,137,126,1,True,Anomalie temporelle
+2025-08-21 22:59:00,guest,malware.exe,4720,System,Microsoft-Windows-TaskScheduler,Process Creation,Error,Stop,Audit Failure,DC01,Unauthorized access attempt,22,3,137,143,1,True,Anomalie malveillante
+2025-08-22 21:36:00,admin,explorer.exe,4624,System,Application,Process Creation,Information,Stop,Audit Success,SERVER01,Successful logon,21,4,130,126,0,True,Autre anomalie
+2025-08-17 09:07:00,unknown_user,notepad.exe,4672,Security,Microsoft-Windows-TaskScheduler,Service Control,Warning,Start,Audit Success,DC02,Process started,9,6,106,119,0,True,Autre anomalie
+2025-08-17 18:08:00,admin,mimikatz.exe,4625,Security,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Success,LAPTOP02,Unauthorized access detected,18,6,130,119,1,True,Anomalie malveillante
+2025-08-14 22:33:00,guest,mimikatz.exe,4738,Application,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Start,Audit Failure,WORKSTATION1,Unauthorized access detected,22,3,137,119,1,False,Normal
+2025-08-19 18:47:00,jane_smith,cmd.exe,4625,System,Service Control Manager,Service Control,Information,Start,Audit Failure,LAPTOP02,Unauthorized access attempt,18,1,133,131,1,True,Anomalie connexion échouée
+2025-08-14 08:37:00,guest,malware.exe,4738,Security,Microsoft-Windows-Security-Auditing,Service Control,Warning,Stop,Audit Success,SERVER01,Failed logon attempt,8,3,137,143,1,True,Anomalie malveillante
+2025-08-18 15:44:00,user1,explorer.exe,4648,Security,Application,Logon,Error,Info,Audit Failure,LAPTOP02,Failed logon attempt,15,0,108,126,0,True,Autre anomalie
+2025-08-18 15:44:00,user2,cmd.exe,4648,Security,Application,Process Creation,Information,Start,Audit Success,DC01,User account created,15,0,129,131,0,True,Autre anomalie
+2025-08-16 20:46:00,john_doe,malware.exe,4720,Application,Application,Process Creation,Information,Info,Audit Success,SERVER01,User account created,20,5,124,143,1,True,Anomalie malveillante
+2025-08-19 21:47:00,guest,mimikatz.exe,4688,System,Application,Service Control,Error,Stop,Audit Success,WORKSTATION1,Unauthorized access detected,21,1,137,119,1,False,Normal
+2025-08-14 07:19:00,user1,notepad.exe,4738,Application,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Stop,Audit Failure,WORKSTATION1,Unauthorized access detected,7,3,108,119,1,False,Normal
+2025-08-14 08:57:00,user1,cmd.exe,4672,System,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Start,Audit Failure,WORKSTATION1,Account modified,8,3,108,131,0,False,Normal
+2025-08-22 05:25:00,unknown_user,explorer.exe,4720,System,Service Control Manager,Service Control,Warning,Start,Audit Success,DC01,Account modified,5,4,106,126,0,False,Normal
+2025-08-17 14:26:00,user3,mimikatz.exe,4648,Application,Microsoft-Windows-TaskScheduler,User Account Management,Error,Info,Audit Success,WORKSTATION1,Account modified,14,6,104,119,1,False,Normal
+2025-08-15 06:29:00,guest,notepad.exe,4688,Security,Service Control Manager,User Account Management,Warning,Info,Audit Failure,LAPTOP02,Service stopped,6,4,137,119,0,True,Autre anomalie
+2025-08-19 05:20:00,user3,malware.exe,4625,Application,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Success,LAPTOP02,Unauthorized access attempt,5,1,104,143,1,False,Normal
+2025-08-21 16:47:00,jane_smith,cmd.exe,4648,Security,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Start,Audit Success,SERVER01,Unauthorized access detected,16,3,133,131,1,True,Autre anomalie
+2025-08-16 03:47:00,john_doe,explorer.exe,4688,Application,Application,Service Control,Information,Info,Audit Failure,WORKSTATION1,Service stopped,3,5,124,126,0,True,Anomalie temporelle
+2025-08-20 05:29:00,user1,notepad.exe,4688,Security,Service Control Manager,Service Control,Warning,Start,Audit Failure,DC01,Process started,5,2,108,119,0,False,Normal
+2025-08-14 20:29:00,user2,malware.exe,4624,Application,Service Control Manager,User Account Management,Information,Start,Audit Success,DC02,Service stopped,20,3,129,143,1,True,Anomalie malveillante
+2025-08-14 12:24:00,user2,svchost.exe,4738,System,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Stop,Audit Failure,LAPTOP02,Non autorisé,12,3,129,113,1,False,Normal
+2025-08-19 07:31:00,user3,malware.exe,4688,Security,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Info,Audit Failure,SERVER01,Successful logon,7,1,104,143,1,True,Anomalie malveillante
+2025-08-19 09:45:00,user1,mimikatz.exe,4672,Application,Service Control Manager,Service Control,Information,Info,Audit Success,LAPTOP02,Non autorisé,9,1,108,119,1,False,Normal
+2025-08-20 08:58:00,unknown_user,cmd.exe,4624,Application,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Info,Audit Success,LAPTOP02,User account created,8,2,106,131,0,False,Normal
+2025-08-21 06:15:00,user3,powershell.exe,4624,Security,Service Control Manager,User Account Management,Information,Stop,Audit Success,SERVER01,User account created,6,3,104,107,0,False,Normal
+2025-08-23 18:12:00,john_doe,malware.exe,4720,System,Application,Service Control,Information,Stop,Audit Failure,LAPTOP02,Failed logon attempt,18,5,124,143,1,True,Anomalie malveillante
+2025-08-19 03:54:00,user3,chrome.exe,4625,Application,Microsoft-Windows-Security-Auditing,Service Control,Information,Stop,Audit Success,LAPTOP02,Unauthorized access detected,3,1,104,132,1,False,Normal
+2025-08-17 05:30:00,user1,powershell.exe,4648,Security,Microsoft-Windows-TaskScheduler,Service Control,Warning,Stop,Audit Failure,DC01,Unauthorized access attempt,5,6,108,107,1,True,Anomalie temporelle
+2025-08-21 22:50:00,guest,powershell.exe,4624,Security,Microsoft-Windows-Security-Auditing,Logon,Information,Info,Audit Failure,DC02,Failed logon attempt,22,3,137,107,0,True,Autre anomalie
+2025-08-16 16:59:00,unknown_user,cmd.exe,4672,System,Microsoft-Windows-Security-Auditing,Logon,Error,Info,Audit Success,SERVER01,Successful logon,16,5,106,131,0,False,Normal
+2025-08-18 09:21:00,user1,cmd.exe,4738,System,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Success,SERVER01,N/A,9,0,108,131,0,False,Normal
+2025-08-14 18:49:00,unknown_user,explorer.exe,4648,System,Microsoft-Windows-TaskScheduler,Logon,Critical,Info,Audit Success,WORKSTATION1,Process started,18,3,106,126,0,False,Normal
+2025-08-14 06:05:00,admin,mimikatz.exe,4738,System,Service Control Manager,Process Creation,Warning,Start,Audit Success,DC02,Account modified,6,3,130,119,1,False,Normal
+2025-08-23 15:02:00,admin,explorer.exe,4738,Application,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Stop,Audit Success,LAPTOP02,Failed logon attempt,15,5,130,126,0,False,Normal
+2025-08-22 08:38:00,user2,svchost.exe,4720,Application,Microsoft-Windows-Security-Auditing,Logon,Warning,Info,Audit Success,DC01,Unauthorized access attempt,8,4,129,113,1,False,Normal
+2025-08-20 23:02:00,unknown_user,malware.exe,4648,System,Microsoft-Windows-Security-Auditing,User Account Management,Error,Info,Audit Success,WORKSTATION1,Failed logon attempt,23,2,106,143,1,True,Anomalie temporelle
+2025-08-18 02:08:00,john_doe,cmd.exe,4672,System,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Start,Audit Failure,SERVER01,Unauthorized access attempt,2,0,124,131,1,False,Normal
+2025-08-18 02:08:00,user3,notepad.exe,4624,System,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Stop,Audit Success,DC02,Service stopped,2,0,104,119,0,False,Normal
+2025-08-15 13:32:00,admin,cmd.exe,4688,System,Service Control Manager,User Account Management,Warning,Start,Audit Failure,DC01,Unauthorized access detected,13,4,130,131,1,False,Normal
+2025-08-16 12:03:00,user3,cmd.exe,4672,Security,Service Control Manager,Logon,Warning,Stop,Audit Success,SERVER01,Process started,12,5,104,131,0,True,Autre anomalie
+2025-08-19 11:48:00,user3,cmd.exe,4648,Security,Service Control Manager,User Account Management,Information,Start,Audit Success,LAPTOP02,Unauthorized access detected,11,1,104,131,1,True,Autre anomalie
+2025-08-21 03:30:00,john_doe,cmd.exe,4720,Security,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Info,Audit Failure,WORKSTATION1,Failed logon attempt,3,3,124,131,0,True,Anomalie temporelle
+2025-08-20 14:26:00,user1,chrome.exe,4720,Security,Microsoft-Windows-TaskScheduler,Logon,Critical,Info,Audit Failure,DC02,Process started,14,2,108,132,0,True,Autre anomalie
+2025-08-16 19:11:00,user3,svchost.exe,4625,Application,Application,Logon,Information,Start,Audit Success,WORKSTATION1,Service stopped,19,5,104,113,1,False,Normal
+2025-08-23 13:10:00,unknown_user,notepad.exe,4672,Security,Microsoft-Windows-TaskScheduler,Service Control,Error,Info,Audit Failure,LAPTOP02,Service stopped,13,5,106,119,0,True,Autre anomalie
+2025-08-21 09:05:00,john_doe,malware.exe,4738,Security,Microsoft-Windows-TaskScheduler,User Account Management,Error,Stop,Audit Success,LAPTOP02,Failed logon attempt,9,3,124,143,1,True,Anomalie malveillante
+2025-08-19 13:02:00,admin,powershell.exe,4720,Security,Service Control Manager,Process Creation,Critical,Info,Audit Failure,SERVER01,Failed logon attempt,13,1,130,107,0,False,Normal
+2025-08-20 02:48:00,guest,chrome.exe,4720,Security,Application,Process Creation,Information,Info,Audit Failure,WORKSTATION1,Unauthorized access detected,2,2,137,132,1,True,Anomalie temporelle
+2025-08-18 04:42:00,user3,mimikatz.exe,4625,System,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Stop,Audit Failure,WORKSTATION1,Unauthorized access attempt,4,0,104,119,1,False,Normal
+2025-08-16 11:27:00,user2,chrome.exe,4688,System,Application,User Account Management,Warning,Stop,Audit Failure,WORKSTATION1,Process started,11,5,129,132,0,True,Autre anomalie
+2025-08-17 13:26:00,john_doe,powershell.exe,4738,System,Application,Process Creation,Information,Start,Audit Success,WORKSTATION1,Unauthorized access attempt,13,6,124,107,1,True,Autre anomalie
+2025-08-21 13:52:00,user1,powershell.exe,4688,System,Microsoft-Windows-TaskScheduler,Process Creation,Information,Start,Audit Failure,DC01,Process started,13,3,108,107,0,False,Normal
+2025-08-14 03:27:00,jane_smith,mimikatz.exe,4720,Security,Service Control Manager,User Account Management,Error,Stop,Audit Failure,SERVER01,Unauthorized access attempt,3,3,133,119,1,True,Anomalie temporelle
+2025-08-15 03:51:00,admin,chrome.exe,4624,Application,Service Control Manager,User Account Management,Warning,Start,Audit Failure,DC02,Unauthorized access detected,3,4,130,132,1,False,Normal
+2025-08-15 03:51:00,admin,powershell.exe,4648,System,Microsoft-Windows-TaskScheduler,Logon,Critical,Info,Audit Success,DC01,Failed logon attempt,3,4,130,107,0,False,Normal
+2025-08-14 09:46:00,jane_smith,malware.exe,4738,Security,Application,Service Control,Warning,Info,Audit Success,WORKSTATION1,Unauthorized access attempt,9,3,133,143,1,True,Anomalie malveillante
+2025-08-22 13:18:00,unknown_user,chrome.exe,4672,System,Application,Process Creation,Error,Stop,Audit Success,LAPTOP02,Successful logon,13,4,106,132,0,False,Normal
+2025-08-21 00:52:00,guest,chrome.exe,4648,System,Service Control Manager,Logon,Information,Info,Audit Failure,LAPTOP02,Service stopped,0,3,137,132,0,True,Anomalie temporelle
+2025-08-21 00:52:00,admin,mimikatz.exe,4625,System,Service Control Manager,User Account Management,Warning,Info,Audit Failure,WORKSTATION1,Process started,0,3,130,119,1,False,Normal
+2025-08-14 23:28:00,admin,notepad.exe,4688,System,Service Control Manager,Service Control,Information,Start,Audit Failure,DC01,Non autorisé,23,3,130,119,1,False,Normal
+2025-08-18 21:59:00,user1,notepad.exe,4624,Security,Application,Process Creation,Warning,Start,Audit Failure,DC01,Non autorisé,21,0,108,119,1,True,Autre anomalie
+2025-08-18 17:37:00,admin,cmd.exe,4624,Security,Application,Service Control,Critical,Stop,Audit Success,SERVER01,Unauthorized access detected,17,0,130,131,1,True,Autre anomalie
+2025-08-15 17:34:00,john_doe,powershell.exe,4672,Security,Service Control Manager,Logon,Critical,Start,Audit Failure,LAPTOP02,Unauthorized access attempt,17,4,124,107,1,True,Autre anomalie
+2025-08-18 08:07:00,unknown_user,cmd.exe,4625,Application,Service Control Manager,User Account Management,Warning,Start,Audit Success,WORKSTATION1,Service stopped,8,0,106,131,1,False,Normal
+2025-08-17 23:38:00,guest,mimikatz.exe,4720,System,Application,Logon,Warning,Info,Audit Failure,DC01,Account modified,23,6,137,119,1,True,Anomalie temporelle
+2025-08-20 03:48:00,user2,svchost.exe,4688,Application,Microsoft-Windows-Security-Auditing,Service Control,Information,Start,Audit Success,DC01,Service stopped,3,2,129,113,0,True,Anomalie temporelle
+2025-08-20 08:25:00,guest,chrome.exe,4648,Application,Application,Logon,Information,Info,Audit Success,DC02,Service stopped,8,2,137,132,0,True,Autre anomalie
+2025-08-14 10:52:00,unknown_user,malware.exe,4688,Application,Microsoft-Windows-TaskScheduler,Logon,Error,Stop,Audit Success,SERVER01,Failed logon attempt,10,3,106,143,1,False,Normal
+2025-08-17 17:54:00,john_doe,explorer.exe,4625,Security,Microsoft-Windows-TaskScheduler,User Account Management,Error,Info,Audit Failure,DC02,N/A,17,6,124,126,1,True,Anomalie connexion échouée
+2025-08-20 06:12:00,unknown_user,explorer.exe,4688,Security,Application,User Account Management,Warning,Start,Audit Success,LAPTOP02,Account modified,6,2,106,126,0,True,Autre anomalie
+2025-08-19 00:45:00,user1,mimikatz.exe,4720,System,Microsoft-Windows-TaskScheduler,Service Control,Critical,Stop,Audit Success,WORKSTATION1,Unauthorized access attempt,0,1,108,119,1,False,Normal
+2025-08-22 13:33:00,user2,explorer.exe,4672,Security,Microsoft-Windows-Security-Auditing,Service Control,Error,Stop,Audit Success,LAPTOP02,Process started,13,4,129,126,0,True,Autre anomalie
+2025-08-20 14:05:00,guest,cmd.exe,4672,Security,Microsoft-Windows-Security-Auditing,Logon,Error,Info,Audit Success,WORKSTATION1,Successful logon,14,2,137,131,0,True,Autre anomalie
+2025-08-15 15:06:00,user3,mimikatz.exe,4624,Application,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Start,Audit Failure,DC01,Successful logon,15,4,104,119,1,False,Normal
+2025-08-14 16:56:00,guest,chrome.exe,4624,Security,Microsoft-Windows-TaskScheduler,Logon,Information,Info,Audit Failure,DC01,User account created,16,3,137,132,0,True,Autre anomalie
+2025-08-20 10:10:00,user1,cmd.exe,4624,System,Service Control Manager,Service Control,Information,Start,Audit Success,WORKSTATION1,Account modified,10,2,108,131,0,False,Normal
+2025-08-14 06:21:00,user2,notepad.exe,4672,System,Microsoft-Windows-Security-Auditing,Logon,Information,Info,Audit Success,LAPTOP02,Successful logon,6,3,129,119,0,True,Autre anomalie
+2025-08-19 20:35:00,john_doe,explorer.exe,4720,Application,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Info,Audit Success,LAPTOP02,Unauthorized access detected,20,1,124,126,1,False,Normal
+2025-08-23 09:39:00,unknown_user,powershell.exe,4672,Security,Service Control Manager,Logon,Warning,Start,Audit Failure,SERVER01,Failed logon attempt,9,5,106,107,0,False,Normal
+2025-08-19 18:06:00,unknown_user,chrome.exe,4648,Application,Application,User Account Management,Information,Start,Audit Failure,DC02,Process started,18,1,106,132,0,False,Normal
+2025-08-17 21:09:00,john_doe,malware.exe,4672,System,Service Control Manager,Process Creation,Critical,Info,Audit Success,WORKSTATION1,Non autorisé,21,6,124,143,1,False,Normal
+2025-08-20 10:23:00,user2,svchost.exe,4624,System,Application,User Account Management,Information,Stop,Audit Failure,LAPTOP02,Unauthorized access detected,10,2,129,113,1,True,Autre anomalie
+2025-08-18 13:58:00,john_doe,notepad.exe,4625,Security,Application,Process Creation,Information,Start,Audit Failure,DC01,Non autorisé,13,0,124,119,1,True,Anomalie connexion échouée
+2025-08-19 10:56:00,Unknown,svchost.exe,4624,Security,Service Control Manager,Process Creation,Warning,Info,Audit Success,LAPTOP02,Failed logon attempt,10,1,29,113,0,False,Normal
+2025-08-23 09:57:00,guest,notepad.exe,4625,System,Microsoft-Windows-Security-Auditing,Logon,Critical,Start,Audit Success,LAPTOP02,User account created,9,5,137,119,1,True,Anomalie connexion échouée
+2025-08-17 20:39:00,user1,malware.exe,4720,System,Application,Service Control,Error,Stop,Audit Failure,SERVER01,Non autorisé,20,6,108,143,1,False,Normal
+2025-08-23 14:41:00,john_doe,powershell.exe,4720,Application,Service Control Manager,Service Control,Critical,Stop,Audit Success,LAPTOP02,Unauthorized access attempt,14,5,124,107,1,False,Normal
+2025-08-23 01:17:00,user1,notepad.exe,4738,Application,Microsoft-Windows-Security-Auditing,Logon,Warning,Stop,Audit Failure,SERVER01,Failed logon attempt,1,5,108,119,0,False,Normal
+2025-08-15 22:59:00,admin,explorer.exe,4738,Application,Application,Process Creation,Error,Start,Audit Success,DC01,Service stopped,22,4,130,126,0,False,Normal
+2025-08-14 16:38:00,unknown_user,malware.exe,4738,Security,Microsoft-Windows-TaskScheduler,Service Control,Warning,Info,Audit Failure,DC01,Unauthorized access attempt,16,3,106,143,1,True,Anomalie malveillante
+2025-08-15 00:11:00,john_doe,powershell.exe,4720,Security,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Success,DC01,Unauthorized access attempt,0,4,124,107,1,True,Anomalie temporelle
+2025-08-14 04:22:00,Unknown,svchost.exe,4624,System,Service Control Manager,Service Control,Error,Start,Audit Success,DC01,Account modified,4,3,29,113,0,False,Normal
+2025-08-14 22:39:00,unknown_user,malware.exe,4624,Security,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Info,Audit Failure,DC01,Unauthorized access attempt,22,3,106,143,1,True,Anomalie malveillante
+2025-08-14 22:39:00,unknown_user,explorer.exe,4624,Security,Service Control Manager,Process Creation,Information,Start,Audit Success,LAPTOP02,Failed logon attempt,22,3,106,126,0,True,Autre anomalie
+2025-08-14 17:05:00,user2,malware.exe,4672,Security,Application,User Account Management,Warning,Stop,Audit Failure,DC02,Failed logon attempt,17,3,129,143,1,True,Anomalie malveillante
+2025-08-17 04:33:00,guest,cmd.exe,4738,Security,Microsoft-Windows-Security-Auditing,Logon,Critical,Start,Audit Success,WORKSTATION1,Unauthorized access detected,4,6,137,131,1,True,Anomalie temporelle
+2025-08-22 10:46:00,guest,cmd.exe,4624,Security,Microsoft-Windows-TaskScheduler,Service Control,Warning,Stop,Audit Success,DC01,Failed logon attempt,10,4,137,131,0,True,Autre anomalie
+2025-08-14 05:35:00,john_doe,svchost.exe,4738,Security,Microsoft-Windows-TaskScheduler,Logon,Critical,Info,Audit Success,DC02,Non autorisé,5,3,124,113,1,True,Anomalie temporelle
+2025-08-22 03:28:00,unknown_user,mimikatz.exe,4738,Security,Microsoft-Windows-TaskScheduler,Service Control,Warning,Stop,Audit Success,DC02,Non autorisé,3,4,106,119,1,True,Anomalie temporelle
+2025-08-16 19:38:00,john_doe,chrome.exe,4648,Security,Application,User Account Management,Information,Start,Audit Failure,DC02,User account created,19,5,124,132,0,True,Autre anomalie
+2025-08-15 04:21:00,guest,cmd.exe,4672,System,Microsoft-Windows-Security-Auditing,Logon,Critical,Stop,Audit Failure,LAPTOP02,Non autorisé,4,4,137,131,1,True,Anomalie temporelle
+2025-08-20 23:13:00,user3,chrome.exe,4648,System,Microsoft-Windows-Security-Auditing,Service Control,Critical,Start,Audit Success,SERVER01,Service stopped,23,2,104,132,0,False,Normal
+2025-08-20 06:56:00,admin,chrome.exe,4720,Application,Application,Service Control,Information,Stop,Audit Success,DC01,Failed logon attempt,6,2,130,132,0,False,Normal
+2025-08-22 18:35:00,john_doe,svchost.exe,4624,Application,Service Control Manager,Process Creation,Critical,Stop,Audit Success,DC02,Service stopped,18,4,124,113,0,False,Normal
+2025-08-21 08:25:00,john_doe,explorer.exe,4672,Application,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Start,Audit Failure,WORKSTATION1,Service stopped,8,3,124,126,0,False,Normal
+2025-08-22 00:50:00,user3,svchost.exe,4720,Security,Service Control Manager,Service Control,Warning,Info,Audit Success,LAPTOP02,Unauthorized access attempt,0,4,104,113,1,False,Normal
+2025-08-16 19:41:00,guest,mimikatz.exe,4720,Application,Application,Process Creation,Critical,Info,Audit Failure,LAPTOP02,User account created,19,5,137,119,1,False,Normal
+2025-08-15 18:35:00,john_doe,powershell.exe,4648,Application,Service Control Manager,Service Control,Warning,Stop,Audit Failure,LAPTOP02,Unauthorized access attempt,18,4,124,107,1,False,Normal
+2025-08-21 12:08:00,user1,cmd.exe,4624,System,Service Control Manager,Service Control,Critical,Info,Audit Success,SERVER01,Failed logon attempt,12,3,108,131,0,False,Normal
+2025-08-22 01:38:00,guest,notepad.exe,4688,Security,Application,Process Creation,Error,Info,Audit Success,DC02,Process started,1,4,137,119,0,True,Anomalie temporelle
+2025-08-22 01:38:00,guest,explorer.exe,4738,Security,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Start,Audit Success,WORKSTATION1,Unauthorized access attempt,1,4,137,126,1,True,Anomalie temporelle
+2025-08-18 03:01:00,admin,mimikatz.exe,4625,Security,Service Control Manager,Process Creation,Critical,Info,Audit Success,DC01,Successful logon,3,0,130,119,1,False,Normal
+2025-08-17 17:17:00,john_doe,powershell.exe,4738,Security,Microsoft-Windows-Security-Auditing,Logon,Warning,Start,Audit Failure,SERVER01,Account modified,17,6,124,107,0,True,Autre anomalie
+2025-08-21 18:20:00,unknown_user,mimikatz.exe,4738,Application,Service Control Manager,User Account Management,Error,Start,Audit Failure,DC01,Unauthorized access detected,18,3,106,119,1,False,Normal
+2025-08-17 09:47:00,jane_smith,explorer.exe,4625,System,Service Control Manager,Service Control,Error,Stop,Audit Failure,DC02,Unauthorized access attempt,9,6,133,126,1,False,Normal
+2025-08-23 07:22:00,jane_smith,svchost.exe,4688,Security,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Stop,Audit Success,WORKSTATION1,Unauthorized access detected,7,5,133,113,1,True,Autre anomalie
+2025-08-22 14:01:00,jane_smith,powershell.exe,4720,Security,Microsoft-Windows-TaskScheduler,Logon,Error,Stop,Audit Failure,LAPTOP02,N/A,14,4,133,107,0,True,Autre anomalie
+2025-08-18 06:57:00,admin,notepad.exe,4625,System,Microsoft-Windows-Security-Auditing,Logon,Warning,Stop,Audit Success,DC01,Service stopped,6,0,130,119,1,False,Normal
+2025-08-21 12:12:00,jane_smith,chrome.exe,4625,Security,Microsoft-Windows-TaskScheduler,Service Control,Information,Stop,Audit Success,LAPTOP02,Successful logon,12,3,133,132,1,True,Anomalie connexion échouée
+2025-08-21 13:05:00,user3,explorer.exe,4672,Security,Application,Service Control,Information,Info,Audit Failure,DC02,Non autorisé,13,3,104,126,1,True,Autre anomalie
+2025-08-21 13:05:00,user2,explorer.exe,4672,System,Application,User Account Management,Error,Info,Audit Failure,DC02,Successful logon,13,3,129,126,0,False,Normal
+2025-08-23 00:36:00,Unknown,chrome.exe,4672,Security,Service Control Manager,User Account Management,Warning,Start,Audit Failure,DC02,Service stopped,0,5,29,132,0,False,Normal
+2025-08-19 01:15:00,unknown_user,svchost.exe,4720,Security,Service Control Manager,Process Creation,Information,Stop,Audit Failure,LAPTOP02,Non autorisé,1,1,106,113,1,False,Normal
+2025-08-22 06:20:00,user2,powershell.exe,4625,Application,Application,User Account Management,Critical,Stop,Audit Success,DC01,Unauthorized access attempt,6,4,129,107,1,False,Normal
+2025-08-17 04:48:00,admin,cmd.exe,4624,System,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Start,Audit Failure,DC02,User account created,4,6,130,131,0,True,Anomalie temporelle
+2025-08-22 22:55:00,guest,mimikatz.exe,4625,Application,Application,Logon,Critical,Start,Audit Success,DC02,Successful logon,22,4,137,119,1,False,Normal
+2025-08-17 21:24:00,admin,notepad.exe,4720,System,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Start,Audit Failure,DC02,User account created,21,6,130,119,0,False,Normal
+2025-08-14 02:36:00,admin,svchost.exe,4672,System,Service Control Manager,Process Creation,Error,Stop,Audit Failure,DC01,Successful logon,2,3,130,113,0,False,Normal
+2025-08-23 01:17:00,user3,malware.exe,4720,Security,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Start,Audit Success,WORKSTATION1,Non autorisé,1,5,104,143,1,True,Anomalie temporelle
+2025-08-14 21:54:00,user1,powershell.exe,4672,System,Service Control Manager,Service Control,Error,Info,Audit Success,DC01,Process started,21,3,108,107,0,False,Normal
+2025-08-17 04:38:00,user1,notepad.exe,4720,Application,Application,Process Creation,Warning,Stop,Audit Success,WORKSTATION1,Process started,4,6,108,119,0,False,Normal
+2025-08-23 12:00:00,admin,cmd.exe,4648,System,Microsoft-Windows-Security-Auditing,Service Control,Warning,Info,Audit Success,DC02,Unauthorized access detected,12,5,130,131,1,True,Autre anomalie
+2025-08-23 12:08:00,jane_smith,explorer.exe,4624,Security,Application,Logon,Warning,Stop,Audit Success,WORKSTATION1,Failed logon attempt,12,5,133,126,0,True,Autre anomalie
+2025-08-19 17:37:00,user2,malware.exe,4672,System,Microsoft-Windows-TaskScheduler,Process Creation,Information,Info,Audit Success,DC01,N/A,17,1,129,143,1,True,Anomalie malveillante
+2025-08-20 07:38:00,jane_smith,explorer.exe,4672,Security,Application,Process Creation,Critical,Start,Audit Success,DC02,Failed logon attempt,7,2,133,126,0,True,Autre anomalie
+2025-08-18 11:37:00,john_doe,N/A,4625,Security,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Info,Audit Failure,LAPTOP02,Process started,11,0,124,10,1,True,Anomalie process
+2025-08-16 22:22:00,admin,notepad.exe,4688,System,Application,Process Creation,Warning,Stop,Audit Failure,SERVER01,Non autorisé,22,5,130,119,1,False,Normal
+2025-08-17 06:52:00,john_doe,chrome.exe,4688,System,Service Control Manager,Logon,Critical,Start,Audit Failure,DC01,Failed logon attempt,6,6,124,132,0,False,Normal
+2025-08-20 17:24:00,jane_smith,svchost.exe,4720,System,Service Control Manager,Logon,Critical,Start,Audit Failure,DC01,Process started,17,2,133,113,0,False,Normal
+2025-08-21 12:34:00,john_doe,notepad.exe,4738,Security,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Failure,WORKSTATION1,Unauthorized access attempt,12,3,124,119,1,True,Autre anomalie
+2025-08-21 21:58:00,admin,malware.exe,4738,Security,Service Control Manager,Process Creation,Information,Info,Audit Success,DC02,Non autorisé,21,3,130,143,1,True,Anomalie malveillante
+2025-08-21 21:30:00,user3,mimikatz.exe,4625,Application,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Info,Audit Success,WORKSTATION1,Account modified,21,3,104,119,1,False,Normal
+2025-08-14 21:53:00,user1,svchost.exe,4720,Application,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Start,Audit Success,WORKSTATION1,User account created,21,3,108,113,0,False,Normal
+2025-08-18 22:39:00,user2,malware.exe,4624,Application,Microsoft-Windows-Security-Auditing,Logon,Warning,Stop,Audit Success,DC01,Process started,22,0,129,143,1,True,Anomalie malveillante
+2025-08-14 13:48:00,john_doe,explorer.exe,4625,Security,Application,User Account Management,Error,Stop,Audit Success,DC02,Unauthorized access detected,13,3,124,126,1,True,Anomalie connexion échouée
+2025-08-19 11:53:00,admin,malware.exe,4672,Application,Service Control Manager,Logon,Critical,Start,Audit Success,SERVER01,N/A,11,1,130,143,1,False,Normal
+2025-08-18 09:58:00,user3,powershell.exe,4624,System,Service Control Manager,User Account Management,Warning,Info,Audit Failure,DC01,Failed logon attempt,9,0,104,107,0,False,Normal
+2025-08-22 21:02:00,jane_smith,explorer.exe,4720,System,Application,Service Control,Warning,Start,Audit Failure,DC01,Non autorisé,21,4,133,126,1,False,Normal
+2025-08-17 12:13:00,user1,malware.exe,4672,System,Application,Service Control,Information,Info,Audit Failure,DC01,Service stopped,12,6,108,143,1,True,Anomalie malveillante
+2025-08-15 04:05:00,admin,cmd.exe,4648,Application,Application,Logon,Critical,Start,Audit Failure,DC02,Process started,4,4,130,131,0,False,Normal
+2025-08-15 10:19:00,user2,svchost.exe,4738,System,Application,User Account Management,Information,Info,Audit Success,SERVER01,Unauthorized access detected,10,4,129,113,1,True,Autre anomalie
+2025-08-21 14:45:00,jane_smith,malware.exe,4720,Security,Service Control Manager,Process Creation,Information,Info,Audit Success,SERVER01,User account created,14,3,133,143,1,True,Anomalie malveillante
+2025-08-20 04:22:00,user3,malware.exe,4648,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Start,Audit Failure,DC02,Service stopped,4,2,104,143,1,True,Anomalie temporelle
+2025-08-15 00:16:00,jane_smith,cmd.exe,4648,System,Microsoft-Windows-Security-Auditing,Process Creation,Information,Start,Audit Failure,WORKSTATION1,Non autorisé,0,4,133,131,1,True,Anomalie temporelle
+2025-08-14 20:11:00,unknown_user,chrome.exe,4672,System,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Stop,Audit Failure,LAPTOP02,Unauthorized access attempt,20,3,106,132,1,False,Normal
+2025-08-21 00:13:00,jane_smith,chrome.exe,4720,Security,Application,Service Control,Critical,Start,Audit Failure,DC01,Unauthorized access attempt,0,3,133,132,1,True,Anomalie temporelle
+2025-08-14 17:27:00,john_doe,cmd.exe,4672,System,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Start,Audit Failure,WORKSTATION1,Account modified,17,3,124,131,0,False,Normal
+2025-08-22 05:14:00,jane_smith,cmd.exe,4720,Security,Service Control Manager,Logon,Information,Start,Audit Success,SERVER01,Unauthorized access detected,5,4,133,131,1,True,Anomalie temporelle
+2025-08-21 01:29:00,user3,explorer.exe,4648,Application,Service Control Manager,Service Control,Critical,Start,Audit Success,DC01,Non autorisé,1,3,104,126,1,False,Normal
+2025-08-14 19:31:00,jane_smith,chrome.exe,4648,Application,Microsoft-Windows-Security-Auditing,Logon,Critical,Stop,Audit Success,DC02,Service stopped,19,3,133,132,0,False,Normal
+2025-08-14 20:21:00,jane_smith,svchost.exe,4648,Security,Application,User Account Management,Warning,Start,Audit Success,SERVER01,Non autorisé,20,3,133,113,1,True,Autre anomalie
+2025-08-23 20:47:00,guest,mimikatz.exe,4688,Application,Microsoft-Windows-TaskScheduler,Process Creation,Information,Stop,Audit Success,DC02,Successful logon,20,5,137,119,1,True,Anomalie malveillante
+2025-08-17 17:49:00,Unknown,powershell.exe,4738,Application,Microsoft-Windows-Security-Auditing,Logon,Information,Start,Audit Failure,LAPTOP02,Account modified,17,6,29,107,0,False,Normal
+2025-08-17 16:57:00,guest,svchost.exe,4625,Security,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Failure,WORKSTATION1,User account created,16,6,137,113,1,True,Anomalie connexion échouée
+2025-08-22 03:04:00,jane_smith,powershell.exe,4672,System,Application,Process Creation,Warning,Info,Audit Success,DC02,Failed logon attempt,3,4,133,107,0,False,Normal
+2025-08-23 11:20:00,admin,svchost.exe,4672,Application,Application,User Account Management,Warning,Start,Audit Success,LAPTOP02,Unauthorized access detected,11,5,130,113,1,False,Normal
+2025-08-23 20:38:00,guest,malware.exe,4738,System,Microsoft-Windows-Security-Auditing,Logon,Error,Stop,Audit Success,SERVER01,Service stopped,20,5,137,143,1,True,Anomalie malveillante
+2025-08-21 12:48:00,jane_smith,mimikatz.exe,4688,System,Application,Service Control,Error,Start,Audit Success,DC02,Service stopped,12,3,133,119,1,False,Normal
+2025-08-17 18:18:00,user2,notepad.exe,4625,Application,Microsoft-Windows-TaskScheduler,Logon,Warning,Info,Audit Failure,SERVER01,Successful logon,18,6,129,119,1,False,Normal
+2025-08-14 20:02:00,guest,chrome.exe,4720,System,Microsoft-Windows-TaskScheduler,Logon,Information,Stop,Audit Success,DC02,N/A,20,3,137,132,0,True,Autre anomalie
+2025-08-21 18:30:00,admin,mimikatz.exe,4672,System,Microsoft-Windows-Security-Auditing,Service Control,Information,Stop,Audit Failure,DC02,Unauthorized access attempt,18,3,130,119,1,True,Anomalie malveillante
+2025-08-19 14:01:00,guest,svchost.exe,4625,Application,Application,User Account Management,Critical,Stop,Audit Failure,DC02,Unauthorized access detected,14,1,137,113,1,False,Normal
+2025-08-18 05:48:00,unknown_user,powershell.exe,4720,Application,Service Control Manager,User Account Management,Error,Start,Audit Failure,WORKSTATION1,Unauthorized access attempt,5,0,106,107,1,False,Normal
+2025-08-23 01:31:00,unknown_user,mimikatz.exe,4672,System,Application,Logon,Warning,Info,Audit Failure,DC01,Service stopped,1,5,106,119,1,False,Normal
+2025-08-15 02:41:00,user2,malware.exe,4672,System,Microsoft-Windows-Security-Auditing,Logon,Critical,Info,Audit Failure,DC01,Failed logon attempt,2,4,129,143,1,True,Anomalie temporelle
+2025-08-18 22:13:00,user3,svchost.exe,4688,System,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Failure,WORKSTATION1,Non autorisé,22,0,104,113,1,True,Autre anomalie
+2025-08-14 02:43:00,user3,malware.exe,4688,Security,Service Control Manager,Service Control,Critical,Info,Audit Failure,DC01,Process started,2,3,104,143,1,True,Anomalie temporelle
+2025-08-18 16:28:00,admin,mimikatz.exe,4688,Security,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Info,Audit Success,WORKSTATION1,Account modified,16,0,130,119,1,True,Anomalie malveillante
+2025-08-14 13:30:00,john_doe,explorer.exe,4720,System,Microsoft-Windows-Security-Auditing,Service Control,Warning,Info,Audit Success,WORKSTATION1,Successful logon,13,3,124,126,0,True,Autre anomalie
+2025-08-15 04:30:00,user3,malware.exe,4738,Application,Service Control Manager,Logon,Critical,Info,Audit Failure,SERVER01,Unauthorized access attempt,4,4,104,143,1,False,Normal
+2025-08-15 04:12:00,admin,notepad.exe,4648,Security,Service Control Manager,User Account Management,Warning,Start,Audit Success,WORKSTATION1,Unauthorized access detected,4,4,130,119,1,True,Anomalie temporelle
+2025-08-20 11:48:00,user2,notepad.exe,4625,Security,Microsoft-Windows-TaskScheduler,Service Control,Error,Start,Audit Failure,WORKSTATION1,Unauthorized access attempt,11,2,129,119,1,True,Anomalie connexion échouée
+2025-08-21 11:03:00,john_doe,chrome.exe,4672,System,Microsoft-Windows-Security-Auditing,Logon,Critical,Info,Audit Success,DC02,Failed logon attempt,11,3,124,132,0,True,Autre anomalie
+2025-08-19 20:00:00,john_doe,notepad.exe,4720,Security,Service Control Manager,Process Creation,Information,Stop,Audit Success,DC02,Successful logon,20,1,124,119,0,True,Autre anomalie
+2025-08-23 14:55:00,unknown_user,malware.exe,4672,System,Microsoft-Windows-TaskScheduler,Process Creation,Information,Start,Audit Success,WORKSTATION1,User account created,14,5,106,143,1,True,Anomalie malveillante
+2025-08-23 14:55:00,jane_smith,cmd.exe,4648,Application,Microsoft-Windows-Security-Auditing,Service Control,Critical,Start,Audit Success,DC02,User account created,14,5,133,131,0,True,Autre anomalie
+2025-08-16 20:34:00,john_doe,chrome.exe,4648,System,Service Control Manager,Logon,Error,Info,Audit Failure,SERVER01,Non autorisé,20,5,124,132,1,False,Normal
+2025-08-22 16:27:00,user1,chrome.exe,4720,Application,Microsoft-Windows-Security-Auditing,Logon,Information,Start,Audit Success,SERVER01,Account modified,16,4,108,132,0,False,Normal
+2025-08-16 05:39:00,admin,malware.exe,4672,Security,Microsoft-Windows-TaskScheduler,Process Creation,Error,Info,Audit Success,WORKSTATION1,Unauthorized access detected,5,5,130,143,1,True,Anomalie temporelle
+2025-08-23 15:10:00,john_doe,mimikatz.exe,4624,Security,Application,User Account Management,Critical,Start,Audit Failure,DC02,Non autorisé,15,5,124,119,1,True,Anomalie malveillante
+2025-08-14 02:55:00,john_doe,explorer.exe,4738,Security,Microsoft-Windows-Security-Auditing,User Account Management,Error,Start,Audit Failure,LAPTOP02,User account created,2,3,124,126,0,True,Anomalie temporelle
+2025-08-23 16:46:00,user1,notepad.exe,4625,Security,Microsoft-Windows-Security-Auditing,Service Control,Warning,Stop,Audit Failure,DC01,Service stopped,16,5,108,119,1,True,Anomalie connexion échouée
+2025-08-14 10:21:00,john_doe,explorer.exe,4738,Application,Microsoft-Windows-Security-Auditing,Service Control,Information,Stop,Audit Success,DC02,User account created,10,3,124,126,0,True,Autre anomalie
+2025-08-22 21:52:00,jane_smith,notepad.exe,4738,Security,Microsoft-Windows-Security-Auditing,Process Creation,Error,Start,Audit Failure,SERVER01,User account created,21,4,133,119,0,True,Autre anomalie
+2025-08-19 06:38:00,user1,cmd.exe,4625,System,Service Control Manager,Logon,Information,Start,Audit Success,SERVER01,Successful logon,6,1,108,131,1,False,Normal
+2025-08-23 22:18:00,unknown_user,mimikatz.exe,4688,Application,Application,User Account Management,Error,Start,Audit Success,LAPTOP02,Service stopped,22,5,106,119,1,False,Normal
+2025-08-23 22:18:00,guest,malware.exe,4648,Application,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Failure,WORKSTATION1,Service stopped,22,5,137,143,1,True,Anomalie malveillante
+2025-08-19 12:55:00,john_doe,explorer.exe,4738,Security,Service Control Manager,User Account Management,Information,Stop,Audit Success,LAPTOP02,Successful logon,12,1,124,126,0,True,Autre anomalie
+2025-08-23 16:37:00,john_doe,explorer.exe,4624,Security,Application,User Account Management,Critical,Info,Audit Success,LAPTOP02,Process started,16,5,124,126,0,True,Autre anomalie
+2025-08-19 05:32:00,admin,malware.exe,4688,Application,Microsoft-Windows-TaskScheduler,Process Creation,Error,Info,Audit Failure,DC01,Process started,5,1,130,143,1,False,Normal
+2025-08-20 07:03:00,jane_smith,mimikatz.exe,4720,System,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Success,SERVER01,Account modified,7,2,133,119,1,False,Normal
+2025-08-20 22:58:00,admin,mimikatz.exe,4688,System,Microsoft-Windows-TaskScheduler,Logon,Information,Info,Audit Success,LAPTOP02,Failed logon attempt,22,2,130,119,1,True,Anomalie malveillante
+2025-08-18 13:05:00,guest,chrome.exe,4625,Security,Microsoft-Windows-TaskScheduler,User Account Management,Error,Info,Audit Success,WORKSTATION1,Unauthorized access attempt,13,0,137,132,1,True,Anomalie connexion échouée
+2025-08-20 06:36:00,john_doe,notepad.exe,4720,Security,Microsoft-Windows-TaskScheduler,Service Control,Error,Start,Audit Failure,DC02,Unauthorized access attempt,6,2,124,119,1,True,Autre anomalie
+2025-08-20 06:36:00,jane_smith,cmd.exe,4648,Security,Application,Logon,Warning,Info,Audit Failure,WORKSTATION1,Non autorisé,6,2,133,131,1,True,Autre anomalie
+2025-08-23 00:16:00,user1,chrome.exe,4672,Application,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Success,DC01,Non autorisé,0,5,108,132,1,True,Anomalie temporelle
+2025-08-14 10:54:00,john_doe,malware.exe,4648,System,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Stop,Audit Failure,SERVER01,Service stopped,10,3,124,143,1,False,Normal
+2025-08-16 19:25:00,unknown_user,chrome.exe,4688,Application,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Stop,Audit Success,WORKSTATION1,Service stopped,19,5,106,132,0,False,Normal
+2025-08-16 19:25:00,john_doe,svchost.exe,4624,Application,Microsoft-Windows-Security-Auditing,User Account Management,Error,Start,Audit Success,SERVER01,Account modified,19,5,124,113,0,False,Normal
+2025-08-22 21:39:00,Unknown,malware.exe,4648,System,Microsoft-Windows-Security-Auditing,Service Control,Warning,Stop,Audit Success,DC02,Non autorisé,21,4,29,143,1,False,Normal
+2025-08-18 13:21:00,jane_smith,notepad.exe,4648,Application,Microsoft-Windows-Security-Auditing,Process Creation,Information,Stop,Audit Success,DC02,Account modified,13,0,133,119,0,True,Autre anomalie
+2025-08-20 04:49:00,user3,mimikatz.exe,4648,Security,Microsoft-Windows-Security-Auditing,Logon,Critical,Stop,Audit Failure,DC02,Service stopped,4,2,104,119,1,True,Anomalie temporelle
+2025-08-16 18:34:00,user1,svchost.exe,4648,Application,Application,Service Control,Warning,Info,Audit Success,WORKSTATION1,N/A,18,5,108,113,0,False,Normal
+2025-08-15 21:08:00,john_doe,explorer.exe,4720,Application,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Stop,Audit Success,LAPTOP02,Unauthorized access detected,21,4,124,126,1,False,Normal
+2025-08-18 15:17:00,user1,notepad.exe,4688,System,Application,Service Control,Error,Info,Audit Failure,WORKSTATION1,Unauthorized access attempt,15,0,108,119,1,False,Normal
+2025-08-17 12:48:00,user2,malware.exe,4720,Application,Application,Process Creation,Error,Stop,Audit Success,SERVER01,Non autorisé,12,6,129,143,1,False,Normal
+2025-08-19 20:04:00,john_doe,cmd.exe,4625,Application,Microsoft-Windows-Security-Auditing,Process Creation,Error,Stop,Audit Failure,LAPTOP02,N/A,20,1,124,131,1,False,Normal
+2025-08-19 20:04:00,user3,svchost.exe,4688,Security,Application,Service Control,Critical,Info,Audit Success,LAPTOP02,Unauthorized access detected,20,1,104,113,1,False,Normal
+2025-08-23 17:51:00,jane_smith,cmd.exe,4672,Application,Microsoft-Windows-TaskScheduler,User Account Management,Error,Start,Audit Success,DC01,Account modified,17,5,133,131,0,False,Normal
+2025-08-23 20:41:00,user3,chrome.exe,4625,Security,Microsoft-Windows-TaskScheduler,User Account Management,Information,Info,Audit Success,DC02,Unauthorized access detected,20,5,104,132,1,True,Anomalie connexion échouée
+2025-08-20 23:33:00,user1,svchost.exe,4672,System,Microsoft-Windows-TaskScheduler,Service Control,Information,Info,Audit Success,WORKSTATION1,Account modified,23,2,108,113,0,False,Normal
+2025-08-19 08:39:00,guest,cmd.exe,4688,Application,Microsoft-Windows-Security-Auditing,Process Creation,Error,Start,Audit Success,DC01,Non autorisé,8,1,137,131,1,False,Normal
+2025-08-17 02:17:00,john_doe,explorer.exe,4625,System,Microsoft-Windows-TaskScheduler,Process Creation,Error,Stop,Audit Failure,SERVER01,Non autorisé,2,6,124,126,1,True,Anomalie temporelle
+2025-08-22 03:18:00,unknown_user,powershell.exe,4688,Security,Service Control Manager,Process Creation,Critical,Info,Audit Success,DC01,Process started,3,4,106,107,0,False,Normal
+2025-08-20 20:20:00,admin,malware.exe,4720,System,Service Control Manager,Process Creation,Critical,Start,Audit Success,DC02,Non autorisé,20,2,130,143,1,False,Normal
+2025-08-15 15:01:00,jane_smith,malware.exe,4648,Security,Service Control Manager,Process Creation,Information,Info,Audit Success,DC01,Process started,15,4,133,143,1,True,Anomalie malveillante
+2025-08-23 02:37:00,unknown_user,notepad.exe,4720,Security,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Failure,DC02,Failed logon attempt,2,5,106,119,0,True,Anomalie temporelle
+2025-08-22 05:24:00,unknown_user,svchost.exe,4624,Security,Application,Process Creation,Error,Stop,Audit Success,LAPTOP02,Failed logon attempt,5,4,106,113,0,True,Anomalie temporelle
+2025-08-23 11:57:00,john_doe,cmd.exe,4720,Security,Service Control Manager,Service Control,Critical,Stop,Audit Failure,DC01,Failed logon attempt,11,5,124,131,0,True,Autre anomalie
+2025-08-21 06:10:00,guest,chrome.exe,4738,Application,Application,Process Creation,Error,Info,Audit Success,SERVER01,Failed logon attempt,6,3,137,132,0,False,Normal
+2025-08-20 03:13:00,john_doe,malware.exe,4720,Security,Application,Process Creation,Information,Start,Audit Failure,DC01,Successful logon,3,2,124,143,1,True,Anomalie temporelle
+2025-08-18 04:22:00,guest,malware.exe,4738,Security,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Start,Audit Failure,SERVER01,Non autorisé,4,0,137,143,1,True,Anomalie temporelle
+2025-08-23 07:51:00,user2,chrome.exe,4720,Application,Service Control Manager,Logon,Critical,Stop,Audit Success,SERVER01,Failed logon attempt,7,5,129,132,0,False,Normal
+2025-08-22 15:51:00,jane_smith,explorer.exe,4738,System,Microsoft-Windows-Security-Auditing,Logon,Information,Info,Audit Failure,SERVER01,Unauthorized access attempt,15,4,133,126,1,True,Autre anomalie
+2025-08-14 10:51:00,user1,cmd.exe,4738,Security,Microsoft-Windows-Security-Auditing,Process Creation,Information,Start,Audit Failure,WORKSTATION1,Account modified,10,3,108,131,0,True,Autre anomalie
+2025-08-14 06:19:00,user1,malware.exe,4648,System,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Info,Audit Success,WORKSTATION1,N/A,6,3,108,143,1,True,Anomalie malveillante
+2025-08-17 18:21:00,unknown_user,notepad.exe,4688,Application,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Info,Audit Failure,SERVER01,Unauthorized access attempt,18,6,106,119,1,False,Normal
+2025-08-22 02:31:00,admin,malware.exe,4720,Security,Microsoft-Windows-Security-Auditing,Logon,Error,Info,Audit Success,DC01,Account modified,2,4,130,143,1,True,Anomalie temporelle
+2025-08-22 02:31:00,user2,mimikatz.exe,4738,Security,Application,User Account Management,Information,Start,Audit Success,DC01,Successful logon,2,4,129,119,1,True,Anomalie temporelle
+2025-08-15 12:06:00,user1,powershell.exe,4624,System,Service Control Manager,Service Control,Information,Stop,Audit Success,LAPTOP02,Process started,12,4,108,107,0,False,Normal
+2025-08-19 22:35:00,user1,explorer.exe,4648,Application,Application,Service Control,Warning,Stop,Audit Success,WORKSTATION1,Non autorisé,22,1,108,126,1,False,Normal
+2025-08-17 19:24:00,admin,svchost.exe,4672,Security,Service Control Manager,User Account Management,Error,Start,Audit Success,LAPTOP02,User account created,19,6,130,113,0,True,Autre anomalie
+2025-08-23 16:46:00,admin,cmd.exe,4688,System,Microsoft-Windows-TaskScheduler,Service Control,Information,Start,Audit Success,DC01,User account created,16,5,130,131,0,True,Autre anomalie
+2025-08-22 10:06:00,user1,chrome.exe,4648,Security,Service Control Manager,User Account Management,Warning,Stop,Audit Failure,DC01,Unauthorized access attempt,10,4,108,132,1,True,Autre anomalie
+2025-08-22 09:11:00,user3,notepad.exe,4738,Security,Service Control Manager,Process Creation,Critical,Start,Audit Failure,WORKSTATION1,Account modified,9,4,104,119,0,False,Normal
+2025-08-18 16:29:00,Unknown,explorer.exe,4738,Security,Service Control Manager,Process Creation,Warning,Stop,Audit Failure,DC02,Non autorisé,16,0,29,126,1,False,Normal
+2025-08-18 03:33:00,Unknown,mimikatz.exe,4688,Application,Service Control Manager,Logon,Warning,Stop,Audit Failure,SERVER01,Failed logon attempt,3,0,29,119,1,True,Anomalie temporelle
+2025-08-16 17:37:00,jane_smith,mimikatz.exe,4624,Application,Application,Process Creation,Information,Info,Audit Success,DC02,User account created,17,5,133,119,1,True,Anomalie malveillante
+2025-08-14 13:31:00,user2,chrome.exe,4624,Security,Service Control Manager,Process Creation,Error,Start,Audit Success,LAPTOP02,Unauthorized access attempt,13,3,129,132,1,True,Autre anomalie
+2025-08-22 15:32:00,admin,powershell.exe,4648,Security,Microsoft-Windows-Security-Auditing,Logon,Critical,Info,Audit Success,DC01,Failed logon attempt,15,4,130,107,0,True,Autre anomalie
+2025-08-22 03:05:00,jane_smith,mimikatz.exe,4625,Application,Service Control Manager,User Account Management,Warning,Stop,Audit Failure,DC02,Service stopped,3,4,133,119,1,False,Normal
+2025-08-23 23:55:00,guest,chrome.exe,4688,System,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Stop,Audit Success,SERVER01,Unauthorized access attempt,23,5,137,132,1,True,Anomalie temporelle
+2025-08-23 23:11:00,unknown_user,powershell.exe,4688,Security,Microsoft-Windows-TaskScheduler,Process Creation,Error,Start,Audit Failure,DC02,Non autorisé,23,5,106,107,1,True,Anomalie temporelle
+2025-08-19 13:18:00,user3,explorer.exe,4672,System,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Start,Audit Success,SERVER01,Non autorisé,13,1,104,126,1,False,Normal
+2025-08-21 16:33:00,user2,cmd.exe,4625,Application,Application,Logon,Critical,Stop,Audit Success,DC02,Successful logon,16,3,129,131,1,False,Normal
+2025-08-23 10:44:00,user3,explorer.exe,4688,Application,Microsoft-Windows-Security-Auditing,User Account Management,Information,Stop,Audit Failure,SERVER01,Service stopped,10,5,104,126,0,False,Normal
+2025-08-23 10:44:00,guest,chrome.exe,4738,System,Application,Logon,Error,Stop,Audit Success,DC02,User account created,10,5,137,132,0,True,Autre anomalie
+2025-08-23 10:44:00,user2,cmd.exe,4624,Application,Microsoft-Windows-Security-Auditing,Service Control,Warning,Info,Audit Failure,DC01,Account modified,10,5,129,131,0,False,Normal
+2025-08-18 12:07:00,user1,chrome.exe,4738,Security,Service Control Manager,Process Creation,Information,Info,Audit Success,DC01,Process started,12,0,108,132,0,True,Autre anomalie
+2025-08-15 06:59:00,guest,explorer.exe,4688,System,Microsoft-Windows-TaskScheduler,Service Control,Information,Info,Audit Success,WORKSTATION1,Process started,6,4,137,126,0,True,Autre anomalie
+2025-08-23 12:58:00,john_doe,malware.exe,4688,System,Application,User Account Management,Warning,Stop,Audit Failure,SERVER01,Process started,12,5,124,143,1,True,Anomalie malveillante
+2025-08-20 01:28:00,john_doe,malware.exe,4688,System,Application,Process Creation,Error,Start,Audit Success,LAPTOP02,Process started,1,2,124,143,1,True,Anomalie temporelle
+2025-08-16 06:52:00,admin,explorer.exe,4720,Security,Service Control Manager,Service Control,Critical,Start,Audit Success,WORKSTATION1,Non autorisé,6,5,130,126,1,True,Autre anomalie
+2025-08-20 17:12:00,user2,mimikatz.exe,4648,Security,Service Control Manager,Service Control,Error,Info,Audit Failure,SERVER01,User account created,17,2,129,119,1,True,Anomalie malveillante
+2025-08-20 04:21:00,admin,mimikatz.exe,4672,Application,Microsoft-Windows-Security-Auditing,Service Control,Error,Stop,Audit Failure,DC02,Successful logon,4,2,130,119,1,False,Normal
+2025-08-17 13:57:00,user2,cmd.exe,4648,System,Application,Process Creation,Critical,Info,Audit Failure,DC02,N/A,13,6,129,131,0,True,Autre anomalie
+2025-08-15 03:15:00,guest,cmd.exe,4720,Application,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Stop,Audit Failure,DC02,Successful logon,3,4,137,131,0,True,Anomalie temporelle
+2025-08-20 17:10:00,user2,malware.exe,4624,System,Service Control Manager,Process Creation,Critical,Stop,Audit Success,LAPTOP02,Successful logon,17,2,129,143,1,False,Normal
+2025-08-19 04:52:00,user1,powershell.exe,4624,Application,Application,Process Creation,Error,Start,Audit Failure,LAPTOP02,Successful logon,4,1,108,107,0,False,Normal
+2025-08-21 17:21:00,unknown_user,explorer.exe,4624,System,Microsoft-Windows-TaskScheduler,Logon,Warning,Info,Audit Failure,DC02,Unauthorized access detected,17,3,106,126,1,False,Normal
+2025-08-19 04:50:00,john_doe,powershell.exe,4672,Security,Microsoft-Windows-TaskScheduler,Service Control,Error,Start,Audit Failure,WORKSTATION1,Service stopped,4,1,124,107,0,True,Anomalie temporelle
+2025-08-22 12:31:00,unknown_user,cmd.exe,4625,Application,Application,Logon,Warning,Start,Audit Failure,SERVER01,Account modified,12,4,106,131,1,False,Normal
+2025-08-19 12:27:00,user2,powershell.exe,4738,Application,Application,User Account Management,Error,Info,Audit Failure,DC01,Service stopped,12,1,129,107,0,False,Normal
+2025-08-19 14:37:00,unknown_user,chrome.exe,4688,Application,Service Control Manager,Service Control,Warning,Info,Audit Failure,DC02,Service stopped,14,1,106,132,0,False,Normal
+2025-08-22 18:23:00,user1,svchost.exe,4738,Application,Application,Process Creation,Critical,Start,Audit Failure,WORKSTATION1,Unauthorized access detected,18,4,108,113,1,False,Normal
+2025-08-18 00:50:00,john_doe,malware.exe,4738,System,Application,Process Creation,Error,Info,Audit Success,WORKSTATION1,Non autorisé,0,0,124,143,1,True,Anomalie temporelle
+2025-08-15 08:09:00,jane_smith,malware.exe,4738,Security,Microsoft-Windows-TaskScheduler,Process Creation,Error,Info,Audit Success,WORKSTATION1,User account created,8,4,133,143,1,True,Anomalie malveillante
+2025-08-14 06:54:00,user2,chrome.exe,4688,Application,Service Control Manager,Logon,Information,Info,Audit Success,LAPTOP02,Account modified,6,3,129,132,0,False,Normal
+2025-08-21 13:13:00,john_doe,cmd.exe,4738,Application,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Info,Audit Success,DC02,Non autorisé,13,3,124,131,1,False,Normal
+2025-08-20 04:52:00,unknown_user,explorer.exe,4625,Security,Application,Service Control,Error,Start,Audit Failure,SERVER01,User account created,4,2,106,126,1,True,Anomalie temporelle
+2025-08-21 00:58:00,jane_smith,explorer.exe,4720,System,Service Control Manager,Service Control,Error,Start,Audit Success,DC01,Non autorisé,0,3,133,126,1,False,Normal
+2025-08-16 03:06:00,user3,mimikatz.exe,4672,System,Service Control Manager,User Account Management,Critical,Start,Audit Failure,SERVER01,Successful logon,3,5,104,119,1,False,Normal
+2025-08-15 08:43:00,john_doe,notepad.exe,4720,Application,Microsoft-Windows-TaskScheduler,Service Control,Warning,Stop,Audit Success,WORKSTATION1,Non autorisé,8,4,124,119,1,False,Normal
+2025-08-14 03:29:00,user3,chrome.exe,4720,Application,Application,Process Creation,Warning,Stop,Audit Failure,DC02,Unauthorized access detected,3,3,104,132,1,False,Normal
+2025-08-17 12:08:00,guest,notepad.exe,4648,System,Application,Service Control,Error,Info,Audit Failure,LAPTOP02,Non autorisé,12,6,137,119,1,True,Autre anomalie
+2025-08-19 21:34:00,jane_smith,notepad.exe,4688,Security,Service Control Manager,Service Control,Warning,Info,Audit Failure,LAPTOP02,Unauthorized access detected,21,1,133,119,1,True,Autre anomalie
+2025-08-17 22:08:00,jane_smith,explorer.exe,4738,Security,Application,Logon,Warning,Start,Audit Success,WORKSTATION1,Non autorisé,22,6,133,126,1,True,Autre anomalie
+2025-08-18 08:59:00,john_doe,cmd.exe,4688,Application,Microsoft-Windows-TaskScheduler,Service Control,Warning,Start,Audit Failure,LAPTOP02,Service stopped,8,0,124,131,0,False,Normal
+2025-08-23 00:59:00,guest,malware.exe,4738,Security,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Start,Audit Failure,SERVER01,Account modified,0,5,137,143,1,True,Anomalie temporelle
+2025-08-17 11:34:00,unknown_user,explorer.exe,4625,Application,Microsoft-Windows-TaskScheduler,Service Control,Warning,Stop,Audit Success,LAPTOP02,Unauthorized access detected,11,6,106,126,1,False,Normal
+2025-08-17 11:34:00,admin,chrome.exe,4672,Application,Application,Logon,Information,Start,Audit Success,DC02,Non autorisé,11,6,130,132,1,False,Normal
+2025-08-21 20:04:00,user2,chrome.exe,4624,System,Application,Logon,Information,Stop,Audit Success,SERVER01,User account created,20,3,129,132,0,True,Autre anomalie
+2025-08-17 23:10:00,guest,malware.exe,4720,Application,Microsoft-Windows-TaskScheduler,Service Control,Error,Stop,Audit Failure,SERVER01,Failed logon attempt,23,6,137,143,1,True,Anomalie temporelle
+2025-08-20 05:18:00,jane_smith,cmd.exe,4624,Security,Microsoft-Windows-Security-Auditing,Service Control,Warning,Info,Audit Failure,LAPTOP02,Unauthorized access detected,5,2,133,131,1,True,Anomalie temporelle
+2025-08-22 14:58:00,admin,cmd.exe,4672,Security,Service Control Manager,Logon,Critical,Start,Audit Failure,DC02,Account modified,14,4,130,131,0,True,Autre anomalie
+2025-08-23 11:53:00,jane_smith,cmd.exe,4720,Application,Microsoft-Windows-Security-Auditing,Process Creation,Error,Stop,Audit Success,WORKSTATION1,Failed logon attempt,11,5,133,131,0,True,Autre anomalie
+2025-08-15 11:17:00,john_doe,notepad.exe,4624,System,Application,Service Control,Error,Info,Audit Success,SERVER01,Non autorisé,11,4,124,119,1,False,Normal
+2025-08-23 06:22:00,unknown_user,svchost.exe,4624,Application,Service Control Manager,Logon,Warning,Start,Audit Failure,DC01,Process started,6,5,106,113,0,False,Normal
+2025-08-18 22:06:00,user1,explorer.exe,4648,Security,Service Control Manager,Service Control,Warning,Stop,Audit Failure,SERVER01,Account modified,22,0,108,126,0,False,Normal
+2025-08-16 13:58:00,jane_smith,cmd.exe,4688,Application,Application,Logon,Information,Info,Audit Failure,LAPTOP02,Unauthorized access detected,13,5,133,131,1,True,Autre anomalie
+2025-08-18 14:11:00,unknown_user,mimikatz.exe,4625,Application,Microsoft-Windows-Security-Auditing,Process Creation,Error,Start,Audit Failure,SERVER01,Service stopped,14,0,106,119,1,False,Normal
+2025-08-23 19:12:00,user3,cmd.exe,4672,Security,Microsoft-Windows-Security-Auditing,User Account Management,Error,Start,Audit Failure,DC01,User account created,19,5,104,131,0,True,Autre anomalie
+2025-08-18 22:13:00,jane_smith,cmd.exe,4672,System,Microsoft-Windows-Security-Auditing,Service Control,Warning,Start,Audit Failure,DC01,Failed logon attempt,22,0,133,131,0,True,Autre anomalie
+2025-08-17 06:54:00,admin,malware.exe,4672,Security,Microsoft-Windows-Security-Auditing,Service Control,Error,Start,Audit Failure,DC01,Failed logon attempt,6,6,130,143,1,True,Anomalie malveillante
+2025-08-20 08:00:00,unknown_user,powershell.exe,4720,System,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Failure,WORKSTATION1,Successful logon,8,2,106,107,0,False,Normal
+2025-08-16 09:38:00,guest,malware.exe,4648,Application,Service Control Manager,User Account Management,Warning,Stop,Audit Failure,DC01,Non autorisé,9,5,137,143,1,False,Normal
+2025-08-14 18:12:00,unknown_user,mimikatz.exe,4625,Security,Microsoft-Windows-Security-Auditing,Service Control,Error,Stop,Audit Failure,WORKSTATION1,Successful logon,18,3,106,119,1,True,Anomalie malveillante
+2025-08-15 06:55:00,guest,explorer.exe,4738,Security,Application,Process Creation,Information,Start,Audit Failure,DC02,Unauthorized access detected,6,4,137,126,1,True,Autre anomalie
+2025-08-15 06:43:00,guest,mimikatz.exe,4720,System,Microsoft-Windows-TaskScheduler,Service Control,Information,Info,Audit Failure,DC01,Successful logon,6,4,137,119,1,True,Anomalie malveillante
+2025-08-15 12:27:00,user1,powershell.exe,4672,System,Service Control Manager,User Account Management,Critical,Start,Audit Success,DC01,Account modified,12,4,108,107,0,False,Normal
+2025-08-15 09:19:00,admin,mimikatz.exe,4720,Security,Application,Logon,Critical,Start,Audit Success,SERVER01,Failed logon attempt,9,4,130,119,1,True,Anomalie malveillante
+2025-08-15 09:19:00,user2,cmd.exe,4624,Application,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Stop,Audit Failure,DC02,Non autorisé,9,4,129,131,1,False,Normal
+2025-08-15 19:39:00,admin,mimikatz.exe,4720,Security,Service Control Manager,Service Control,Critical,Info,Audit Success,LAPTOP02,Successful logon,19,4,130,119,1,True,Anomalie malveillante
+2025-08-17 10:57:00,Unknown,explorer.exe,4688,Application,Application,Service Control,Error,Start,Audit Failure,DC01,Unauthorized access detected,10,6,29,126,1,False,Normal
+2025-08-22 23:13:00,jane_smith,cmd.exe,4688,Application,Service Control Manager,Logon,Warning,Stop,Audit Success,LAPTOP02,Unauthorized access attempt,23,4,133,131,1,False,Normal
+2025-08-18 17:45:00,admin,cmd.exe,4720,Application,Microsoft-Windows-TaskScheduler,Logon,Information,Start,Audit Failure,DC02,Service stopped,17,0,130,131,0,False,Normal
+2025-08-20 16:12:00,jane_smith,cmd.exe,4672,Application,Microsoft-Windows-Security-Auditing,Process Creation,Error,Info,Audit Success,WORKSTATION1,Unauthorized access detected,16,2,133,131,1,False,Normal
+2025-08-15 17:21:00,jane_smith,malware.exe,4624,System,Microsoft-Windows-TaskScheduler,Process Creation,Error,Info,Audit Failure,LAPTOP02,User account created,17,4,133,143,1,True,Anomalie malveillante
+2025-08-15 22:08:00,jane_smith,svchost.exe,4672,System,Application,Service Control,Critical,Stop,Audit Success,LAPTOP02,User account created,22,4,133,113,0,False,Normal
+2025-08-14 09:48:00,user1,svchost.exe,4624,Security,Microsoft-Windows-Security-Auditing,Service Control,Error,Start,Audit Failure,DC02,Process started,9,3,108,113,0,True,Autre anomalie
+2025-08-15 16:32:00,user2,explorer.exe,4648,System,Service Control Manager,User Account Management,Warning,Start,Audit Success,DC02,User account created,16,4,129,126,0,False,Normal
+2025-08-16 18:51:00,guest,svchost.exe,4688,Security,Service Control Manager,Service Control,Critical,Stop,Audit Success,DC01,Account modified,18,5,137,113,0,True,Autre anomalie
+2025-08-15 18:28:00,admin,mimikatz.exe,4624,Security,Service Control Manager,Logon,Error,Info,Audit Success,LAPTOP02,User account created,18,4,130,119,1,True,Anomalie malveillante
+2025-08-14 21:17:00,john_doe,powershell.exe,4624,Application,Microsoft-Windows-TaskScheduler,Process Creation,Information,Stop,Audit Success,DC01,Non autorisé,21,3,124,107,1,False,Normal
+2025-08-15 04:57:00,admin,notepad.exe,4648,Security,Service Control Manager,Service Control,Critical,Stop,Audit Failure,DC02,Process started,4,4,130,119,0,True,Anomalie temporelle
+2025-08-18 14:35:00,guest,svchost.exe,4672,System,Service Control Manager,Process Creation,Information,Stop,Audit Success,WORKSTATION1,Successful logon,14,0,137,113,0,True,Autre anomalie
+2025-08-16 01:31:00,unknown_user,chrome.exe,4688,System,Service Control Manager,Service Control,Warning,Info,Audit Success,DC01,Process started,1,5,106,132,0,False,Normal
+2025-08-17 15:25:00,jane_smith,N/A,4624,Security,Microsoft-Windows-TaskScheduler,Logon,Information,Start,Audit Failure,LAPTOP02,Failed logon attempt,15,6,133,10,0,True,Anomalie process
+2025-08-19 00:49:00,unknown_user,mimikatz.exe,4688,Application,Application,User Account Management,Error,Stop,Audit Success,DC02,Unauthorized access detected,0,1,106,119,1,False,Normal
+2025-08-20 21:41:00,john_doe,chrome.exe,4648,Security,Microsoft-Windows-Security-Auditing,User Account Management,Information,Stop,Audit Failure,SERVER01,Successful logon,21,2,124,132,0,True,Autre anomalie
+2025-08-14 09:26:00,unknown_user,powershell.exe,4625,Security,Service Control Manager,Process Creation,Critical,Stop,Audit Failure,WORKSTATION1,Failed logon attempt,9,3,106,107,1,False,Normal
+2025-08-21 23:51:00,unknown_user,notepad.exe,4688,System,Microsoft-Windows-TaskScheduler,Logon,Warning,Stop,Audit Failure,DC02,Failed logon attempt,23,3,106,119,0,False,Normal
+2025-08-20 06:41:00,jane_smith,mimikatz.exe,4625,System,Service Control Manager,Logon,Critical,Info,Audit Failure,DC02,Unauthorized access attempt,6,2,133,119,1,False,Normal
+2025-08-14 19:37:00,guest,chrome.exe,4738,Application,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Success,DC01,Failed logon attempt,19,3,137,132,0,False,Normal
+2025-08-22 17:39:00,Unknown,explorer.exe,4625,System,Application,Service Control,Information,Start,Audit Success,DC02,Failed logon attempt,17,4,29,126,1,False,Normal
+2025-08-23 05:00:00,guest,svchost.exe,4738,Security,Application,User Account Management,Error,Start,Audit Failure,LAPTOP02,Unauthorized access detected,5,5,137,113,1,True,Anomalie temporelle
+2025-08-14 14:39:00,admin,cmd.exe,4625,System,Service Control Manager,Logon,Information,Info,Audit Success,WORKSTATION1,Process started,14,3,130,131,1,False,Normal
+2025-08-16 18:27:00,user2,chrome.exe,4672,System,Microsoft-Windows-Security-Auditing,Service Control,Warning,Start,Audit Failure,DC02,Process started,18,5,129,132,0,True,Autre anomalie
+2025-08-22 01:29:00,admin,notepad.exe,4738,System,Service Control Manager,Process Creation,Warning,Start,Audit Failure,WORKSTATION1,Unauthorized access detected,1,4,130,119,1,False,Normal
+2025-08-21 11:34:00,Unknown,chrome.exe,4720,System,Application,Service Control,Error,Info,Audit Failure,WORKSTATION1,Failed logon attempt,11,3,29,132,0,False,Normal
+2025-08-15 20:17:00,user2,chrome.exe,4720,Application,Microsoft-Windows-TaskScheduler,Service Control,Warning,Info,Audit Failure,DC01,Failed logon attempt,20,4,129,132,0,False,Normal
+2025-08-16 02:14:00,user3,powershell.exe,4625,System,Microsoft-Windows-TaskScheduler,Logon,Information,Stop,Audit Failure,SERVER01,Unauthorized access attempt,2,5,104,107,1,False,Normal
+2025-08-17 16:54:00,admin,malware.exe,4648,Security,Microsoft-Windows-TaskScheduler,Process Creation,Information,Start,Audit Success,WORKSTATION1,Service stopped,16,6,130,143,1,True,Anomalie malveillante
+2025-08-18 20:17:00,admin,cmd.exe,4720,System,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Info,Audit Failure,DC02,User account created,20,0,130,131,0,False,Normal
+2025-08-20 04:22:00,jane_smith,malware.exe,4688,Application,Microsoft-Windows-Security-Auditing,Process Creation,Information,Stop,Audit Success,SERVER01,Non autorisé,4,2,133,143,1,True,Anomalie temporelle
+2025-08-17 16:32:00,guest,malware.exe,4625,Application,Application,Process Creation,Critical,Start,Audit Failure,DC01,Failed logon attempt,16,6,137,143,1,True,Anomalie malveillante
+2025-08-18 15:00:00,guest,malware.exe,4625,Application,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Start,Audit Success,LAPTOP02,Unauthorized access attempt,15,0,137,143,1,True,Anomalie malveillante
+2025-08-21 11:23:00,user2,notepad.exe,4688,Security,Application,Process Creation,Critical,Stop,Audit Success,LAPTOP02,Successful logon,11,3,129,119,0,True,Autre anomalie
+2025-08-21 11:23:00,admin,cmd.exe,4688,Security,Application,Logon,Error,Info,Audit Success,LAPTOP02,Non autorisé,11,3,130,131,1,True,Autre anomalie
+2025-08-16 12:35:00,guest,malware.exe,4720,System,Service Control Manager,Service Control,Information,Stop,Audit Failure,WORKSTATION1,Failed logon attempt,12,5,137,143,1,True,Anomalie malveillante
+2025-08-21 03:12:00,admin,explorer.exe,4720,Security,Microsoft-Windows-TaskScheduler,User Account Management,Error,Info,Audit Success,SERVER01,Unauthorized access attempt,3,3,130,126,1,True,Anomalie temporelle
+2025-08-22 22:50:00,unknown_user,malware.exe,4624,Security,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Info,Audit Failure,DC01,Failed logon attempt,22,4,106,143,1,True,Anomalie malveillante
+2025-08-19 02:48:00,user3,powershell.exe,4688,System,Application,Service Control,Warning,Stop,Audit Failure,SERVER01,User account created,2,1,104,107,0,False,Normal
+2025-08-19 07:42:00,guest,chrome.exe,4738,Security,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Info,Audit Failure,WORKSTATION1,Non autorisé,7,1,137,132,1,True,Autre anomalie
+2025-08-15 01:43:00,user1,explorer.exe,4625,System,Application,Process Creation,Error,Stop,Audit Success,DC02,Non autorisé,1,4,108,126,1,False,Normal
+2025-08-18 11:22:00,user3,mimikatz.exe,4720,System,Microsoft-Windows-TaskScheduler,Logon,Critical,Start,Audit Failure,DC01,Service stopped,11,0,104,119,1,False,Normal
+2025-08-19 07:49:00,guest,chrome.exe,4738,Security,Service Control Manager,Process Creation,Error,Start,Audit Success,SERVER01,Unauthorized access attempt,7,1,137,132,1,True,Autre anomalie
+2025-08-16 10:11:00,user1,powershell.exe,4720,Security,Microsoft-Windows-TaskScheduler,Process Creation,Information,Info,Audit Failure,SERVER01,Unauthorized access detected,10,5,108,107,1,True,Autre anomalie
+2025-08-16 16:37:00,user1,cmd.exe,4720,System,Application,Logon,Error,Start,Audit Failure,LAPTOP02,Unauthorized access detected,16,5,108,131,1,False,Normal
+2025-08-17 18:32:00,guest,explorer.exe,4624,Security,Application,User Account Management,Error,Stop,Audit Success,SERVER01,Process started,18,6,137,126,0,True,Autre anomalie
+2025-08-14 04:49:00,user3,svchost.exe,4688,System,Microsoft-Windows-TaskScheduler,Logon,Error,Stop,Audit Failure,SERVER01,Successful logon,4,3,104,113,0,False,Normal
+2025-08-17 05:17:00,jane_smith,mimikatz.exe,4625,Security,Microsoft-Windows-TaskScheduler,Service Control,Error,Stop,Audit Failure,WORKSTATION1,Unauthorized access detected,5,6,133,119,1,True,Anomalie temporelle
+2025-08-16 02:44:00,user2,notepad.exe,4625,Application,Microsoft-Windows-Security-Auditing,Service Control,Critical,Start,Audit Success,DC01,Successful logon,2,5,129,119,1,False,Normal
+2025-08-17 06:35:00,user1,notepad.exe,4672,Security,Service Control Manager,Service Control,Information,Start,Audit Failure,DC02,Failed logon attempt,6,6,108,119,0,True,Autre anomalie
+2025-08-15 04:44:00,guest,powershell.exe,4648,Application,Microsoft-Windows-TaskScheduler,Logon,Warning,Start,Audit Success,LAPTOP02,Service stopped,4,4,137,107,0,False,Normal
+2025-08-22 21:43:00,jane_smith,cmd.exe,4688,Security,Service Control Manager,Service Control,Critical,Stop,Audit Success,WORKSTATION1,Service stopped,21,4,133,131,0,True,Autre anomalie
+2025-08-19 22:27:00,jane_smith,malware.exe,4648,System,Service Control Manager,Process Creation,Critical,Info,Audit Failure,SERVER01,Unauthorized access attempt,22,1,133,143,1,False,Normal
+2025-08-20 18:59:00,jane_smith,malware.exe,4648,Application,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Stop,Audit Success,DC02,Account modified,18,2,133,143,1,True,Anomalie malveillante
+2025-08-21 21:24:00,unknown_user,powershell.exe,4624,Application,Application,Service Control,Error,Info,Audit Failure,DC01,Successful logon,21,3,106,107,0,False,Normal
+2025-08-18 23:37:00,user3,cmd.exe,4738,System,Service Control Manager,Service Control,Warning,Info,Audit Failure,LAPTOP02,Unauthorized access detected,23,0,104,131,1,False,Normal
+2025-08-14 20:51:00,user1,chrome.exe,4624,Application,Service Control Manager,Service Control,Critical,Stop,Audit Failure,DC02,Account modified,20,3,108,132,0,False,Normal
+2025-08-19 08:54:00,guest,chrome.exe,4648,Security,Service Control Manager,Service Control,Critical,Stop,Audit Success,LAPTOP02,Process started,8,1,137,132,0,True,Autre anomalie
+2025-08-19 20:50:00,jane_smith,chrome.exe,4648,System,Service Control Manager,Logon,Warning,Start,Audit Failure,DC01,Failed logon attempt,20,1,133,132,0,False,Normal
+2025-08-21 10:54:00,user2,mimikatz.exe,4738,Application,Application,Logon,Information,Info,Audit Failure,SERVER01,User account created,10,3,129,119,1,False,Normal
+2025-08-21 10:54:00,user2,chrome.exe,4625,Security,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Info,Audit Failure,DC01,Successful logon,10,3,129,132,1,True,Anomalie connexion échouée
+2025-08-15 06:37:00,john_doe,svchost.exe,4672,Application,Service Control Manager,User Account Management,Warning,Start,Audit Failure,DC02,Account modified,6,4,124,113,0,False,Normal
+2025-08-16 20:06:00,jane_smith,explorer.exe,4672,System,Microsoft-Windows-TaskScheduler,Process Creation,Error,Info,Audit Failure,LAPTOP02,Successful logon,20,5,133,126,0,True,Autre anomalie
+2025-08-17 15:08:00,user2,notepad.exe,4625,Security,Application,Logon,Critical,Info,Audit Success,SERVER01,Account modified,15,6,129,119,1,True,Anomalie connexion échouée
+2025-08-20 11:01:00,user1,chrome.exe,4720,Security,Microsoft-Windows-Security-Auditing,Process Creation,Error,Start,Audit Success,SERVER01,Account modified,11,2,108,132,0,True,Autre anomalie
+2025-08-19 16:59:00,user3,powershell.exe,4624,Security,Microsoft-Windows-TaskScheduler,Process Creation,Information,Stop,Audit Success,SERVER01,Unauthorized access detected,16,1,104,107,1,True,Autre anomalie
+2025-08-19 16:59:00,user3,powershell.exe,4672,System,Microsoft-Windows-TaskScheduler,Logon,Critical,Start,Audit Success,DC01,User account created,16,1,104,107,0,False,Normal
+2025-08-23 20:45:00,guest,malware.exe,4688,Security,Microsoft-Windows-TaskScheduler,User Account Management,Information,Start,Audit Failure,DC01,Service stopped,20,5,137,143,1,True,Anomalie malveillante
+2025-08-20 01:23:00,user2,svchost.exe,4648,Security,Service Control Manager,Logon,Information,Stop,Audit Failure,SERVER01,Failed logon attempt,1,2,129,113,0,True,Anomalie temporelle
+2025-08-16 08:56:00,admin,svchost.exe,4720,System,Service Control Manager,Process Creation,Critical,Stop,Audit Failure,WORKSTATION1,User account created,8,5,130,113,0,False,Normal
+2025-08-15 00:25:00,user2,mimikatz.exe,4738,Application,Microsoft-Windows-TaskScheduler,Logon,Error,Start,Audit Success,LAPTOP02,Successful logon,0,4,129,119,1,False,Normal
+2025-08-15 12:41:00,john_doe,chrome.exe,4688,Application,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Stop,Audit Failure,SERVER01,Service stopped,12,4,124,132,0,False,Normal
+2025-08-16 11:01:00,admin,chrome.exe,4672,Application,Service Control Manager,User Account Management,Warning,Start,Audit Success,DC01,Unauthorized access detected,11,5,130,132,1,False,Normal
+2025-08-15 14:33:00,john_doe,mimikatz.exe,4738,Application,Microsoft-Windows-Security-Auditing,Logon,Critical,Stop,Audit Failure,DC01,User account created,14,4,124,119,1,False,Normal
+2025-08-15 20:46:00,jane_smith,svchost.exe,4720,Application,Service Control Manager,Logon,Warning,Start,Audit Success,LAPTOP02,Failed logon attempt,20,4,133,113,0,False,Normal
+2025-08-16 20:25:00,jane_smith,explorer.exe,4738,System,Service Control Manager,Logon,Warning,Start,Audit Failure,LAPTOP02,Unauthorized access detected,20,5,133,126,1,False,Normal
+2025-08-15 17:36:00,guest,notepad.exe,4720,Application,Service Control Manager,Service Control,Warning,Info,Audit Success,WORKSTATION1,Process started,17,4,137,119,0,False,Normal
+2025-08-22 23:13:00,john_doe,cmd.exe,4738,System,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Info,Audit Failure,DC01,Process started,23,4,124,131,0,True,Anomalie temporelle
+2025-08-14 19:15:00,guest,mimikatz.exe,4624,System,Service Control Manager,Process Creation,Error,Info,Audit Failure,DC02,Unauthorized access attempt,19,3,137,119,1,False,Normal
+2025-08-19 05:52:00,user1,malware.exe,4672,Security,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Info,Audit Failure,DC02,User account created,5,1,108,143,1,True,Anomalie temporelle
+2025-08-18 02:29:00,user2,notepad.exe,4672,Security,Service Control Manager,Process Creation,Information,Stop,Audit Success,WORKSTATION1,Failed logon attempt,2,0,129,119,0,True,Anomalie temporelle
+2025-08-23 19:46:00,admin,malware.exe,4648,Security,Application,Service Control,Error,Stop,Audit Success,LAPTOP02,Service stopped,19,5,130,143,1,True,Anomalie malveillante
+2025-08-15 02:53:00,admin,svchost.exe,4720,System,Service Control Manager,User Account Management,Error,Start,Audit Success,DC01,Account modified,2,4,130,113,0,False,Normal
+2025-08-17 23:29:00,guest,notepad.exe,4738,Application,Microsoft-Windows-TaskScheduler,Logon,Critical,Stop,Audit Success,LAPTOP02,Process started,23,6,137,119,0,False,Normal
+2025-08-23 16:40:00,user2,svchost.exe,4625,Application,Microsoft-Windows-Security-Auditing,Logon,Critical,Info,Audit Success,DC01,Unauthorized access attempt,16,5,129,113,1,False,Normal
+2025-08-22 15:43:00,user3,powershell.exe,4648,System,Application,User Account Management,Warning,Start,Audit Failure,WORKSTATION1,Unauthorized access attempt,15,4,104,107,1,False,Normal
+2025-08-22 04:05:00,admin,malware.exe,4688,Security,Microsoft-Windows-Security-Auditing,User Account Management,Information,Stop,Audit Success,SERVER01,Non autorisé,4,4,130,143,1,True,Anomalie temporelle
+2025-08-16 13:53:00,user3,mimikatz.exe,4688,Security,Service Control Manager,User Account Management,Information,Info,Audit Success,WORKSTATION1,Account modified,13,5,104,119,1,True,Anomalie malveillante
+2025-08-15 17:00:00,user2,explorer.exe,4648,System,Microsoft-Windows-TaskScheduler,Service Control,Warning,Info,Audit Success,LAPTOP02,Non autorisé,17,4,129,126,1,False,Normal
+2025-08-20 16:28:00,user3,notepad.exe,4672,Security,Microsoft-Windows-TaskScheduler,Logon,Error,Start,Audit Success,LAPTOP02,User account created,16,2,104,119,0,True,Autre anomalie
+2025-08-23 07:03:00,user1,chrome.exe,4738,System,Microsoft-Windows-TaskScheduler,Service Control,Error,Info,Audit Failure,SERVER01,Process started,7,5,108,132,0,False,Normal
+2025-08-19 13:37:00,john_doe,mimikatz.exe,4738,Security,Service Control Manager,Logon,Critical,Info,Audit Failure,SERVER01,Unauthorized access detected,13,1,124,119,1,False,Normal
+2025-08-19 17:11:00,jane_smith,explorer.exe,4624,System,Service Control Manager,User Account Management,Information,Info,Audit Success,SERVER01,User account created,17,1,133,126,0,True,Autre anomalie
+2025-08-19 17:11:00,jane_smith,cmd.exe,4688,Application,Microsoft-Windows-TaskScheduler,Service Control,Error,Stop,Audit Success,LAPTOP02,Process started,17,1,133,131,0,False,Normal
+2025-08-21 16:40:00,guest,explorer.exe,4625,Application,Service Control Manager,Process Creation,Critical,Start,Audit Failure,WORKSTATION1,Non autorisé,16,3,137,126,1,False,Normal
+2025-08-15 20:53:00,user1,notepad.exe,4672,Application,Service Control Manager,Logon,Warning,Start,Audit Success,DC02,Failed logon attempt,20,4,108,119,0,False,Normal
+2025-08-17 05:40:00,admin,malware.exe,4624,System,Application,User Account Management,Critical,Stop,Audit Failure,SERVER01,Process started,5,6,130,143,1,True,Anomalie temporelle
+2025-08-18 06:06:00,guest,malware.exe,4625,Security,Service Control Manager,User Account Management,Warning,Start,Audit Success,DC01,Unauthorized access detected,6,0,137,143,1,True,Anomalie malveillante
+2025-08-19 01:49:00,guest,malware.exe,4672,Security,Application,Service Control,Information,Stop,Audit Failure,LAPTOP02,User account created,1,1,137,143,1,True,Anomalie temporelle
+2025-08-16 10:10:00,jane_smith,cmd.exe,4624,Security,Microsoft-Windows-TaskScheduler,Process Creation,Information,Stop,Audit Success,LAPTOP02,Unauthorized access attempt,10,5,133,131,1,True,Autre anomalie
+2025-08-15 03:33:00,user2,powershell.exe,4625,Security,Microsoft-Windows-Security-Auditing,Process Creation,Error,Stop,Audit Success,WORKSTATION1,Non autorisé,3,4,129,107,1,True,Anomalie temporelle
+2025-08-20 02:32:00,admin,notepad.exe,4672,Security,Service Control Manager,Logon,Critical,Stop,Audit Failure,WORKSTATION1,Unauthorized access attempt,2,2,130,119,1,False,Normal
+2025-08-16 21:16:00,guest,svchost.exe,4688,Application,Microsoft-Windows-TaskScheduler,Logon,Information,Start,Audit Failure,SERVER01,Non autorisé,21,5,137,113,1,True,Autre anomalie
+2025-08-19 19:29:00,admin,svchost.exe,4625,System,Microsoft-Windows-TaskScheduler,Logon,Error,Start,Audit Failure,LAPTOP02,Process started,19,1,130,113,1,False,Normal
+2025-08-15 13:02:00,john_doe,svchost.exe,4738,Security,Service Control Manager,Service Control,Critical,Stop,Audit Success,DC01,Service stopped,13,4,124,113,0,True,Autre anomalie
+2025-08-18 19:28:00,user2,cmd.exe,4720,System,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Stop,Audit Success,SERVER01,Failed logon attempt,19,0,129,131,0,True,Autre anomalie
+2025-08-19 07:49:00,admin,malware.exe,4720,Security,Microsoft-Windows-Security-Auditing,Service Control,Error,Start,Audit Success,WORKSTATION1,Non autorisé,7,1,130,143,1,True,Anomalie malveillante
+2025-08-14 12:26:00,user3,chrome.exe,4738,System,Service Control Manager,User Account Management,Critical,Stop,Audit Failure,DC01,Non autorisé,12,3,104,132,1,False,Normal
+2025-08-17 08:47:00,guest,chrome.exe,4625,System,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Failure,WORKSTATION1,User account created,8,6,137,132,1,True,Anomalie connexion échouée
+2025-08-15 08:15:00,user3,cmd.exe,4738,System,Service Control Manager,User Account Management,Error,Stop,Audit Success,SERVER01,Service stopped,8,4,104,131,0,False,Normal
+2025-08-14 15:12:00,user2,cmd.exe,4720,System,Microsoft-Windows-Security-Auditing,Process Creation,Information,Stop,Audit Failure,DC01,Service stopped,15,3,129,131,0,True,Autre anomalie
+2025-08-23 21:35:00,user1,malware.exe,4720,Application,Service Control Manager,Service Control,Error,Start,Audit Success,WORKSTATION1,Failed logon attempt,21,5,108,143,1,False,Normal
+2025-08-17 05:21:00,user3,malware.exe,4625,System,Microsoft-Windows-TaskScheduler,Service Control,Warning,Start,Audit Success,LAPTOP02,Unauthorized access attempt,5,6,104,143,1,False,Normal
+2025-08-22 02:22:00,guest,cmd.exe,4720,Security,Microsoft-Windows-Security-Auditing,Service Control,Information,Info,Audit Success,LAPTOP02,Unauthorized access detected,2,4,137,131,1,True,Anomalie temporelle
+2025-08-16 13:06:00,guest,notepad.exe,4688,Application,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Info,Audit Failure,SERVER01,Successful logon,13,5,137,119,0,True,Autre anomalie
+2025-08-16 13:06:00,jane_smith,mimikatz.exe,4738,Application,Microsoft-Windows-Security-Auditing,Process Creation,Error,Info,Audit Failure,DC01,Account modified,13,5,133,119,1,False,Normal
+2025-08-16 13:06:00,user2,malware.exe,4688,System,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Info,Audit Failure,WORKSTATION1,Process started,13,5,129,143,1,True,Anomalie malveillante
+2025-08-19 22:57:00,jane_smith,chrome.exe,4688,Security,Service Control Manager,Process Creation,Warning,Info,Audit Success,WORKSTATION1,Non autorisé,22,1,133,132,1,True,Autre anomalie
+2025-08-18 17:10:00,guest,mimikatz.exe,4625,System,Microsoft-Windows-Security-Auditing,Logon,Error,Info,Audit Failure,LAPTOP02,Process started,17,0,137,119,1,True,Anomalie malveillante
+2025-08-18 02:50:00,john_doe,chrome.exe,4738,System,Microsoft-Windows-TaskScheduler,Logon,Warning,Info,Audit Success,SERVER01,Account modified,2,0,124,132,0,False,Normal
+2025-08-17 11:43:00,guest,svchost.exe,4625,System,Microsoft-Windows-TaskScheduler,Logon,Information,Stop,Audit Failure,DC01,Service stopped,11,6,137,113,1,True,Anomalie connexion échouée
+2025-08-23 07:05:00,jane_smith,malware.exe,4720,Security,Application,Service Control,Error,Info,Audit Failure,LAPTOP02,Non autorisé,7,5,133,143,1,True,Anomalie malveillante
+2025-08-22 07:20:00,jane_smith,malware.exe,4672,System,Microsoft-Windows-Security-Auditing,Logon,Error,Info,Audit Success,LAPTOP02,Successful logon,7,4,133,143,1,True,Anomalie malveillante
+2025-08-23 15:36:00,user2,explorer.exe,4625,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Info,Audit Success,DC02,Failed logon attempt,15,5,129,126,1,True,Anomalie connexion échouée
+2025-08-15 05:49:00,user1,notepad.exe,4625,System,Service Control Manager,Service Control,Error,Start,Audit Success,LAPTOP02,Unauthorized access detected,5,4,108,119,1,False,Normal
+2025-08-21 07:24:00,john_doe,mimikatz.exe,4672,System,Microsoft-Windows-TaskScheduler,Service Control,Information,Stop,Audit Failure,WORKSTATION1,Service stopped,7,3,124,119,1,True,Anomalie malveillante
+2025-08-23 09:12:00,unknown_user,svchost.exe,4648,System,Microsoft-Windows-TaskScheduler,Logon,Error,Info,Audit Success,SERVER01,Non autorisé,9,5,106,113,1,False,Normal
+2025-08-15 19:29:00,guest,chrome.exe,4720,System,Application,User Account Management,Error,Stop,Audit Failure,LAPTOP02,N/A,19,4,137,132,0,True,Autre anomalie
+2025-08-14 15:57:00,user1,mimikatz.exe,4738,Security,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Success,DC02,Service stopped,15,3,108,119,1,True,Anomalie malveillante
+2025-08-21 09:52:00,user2,powershell.exe,4624,System,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Start,Audit Failure,LAPTOP02,User account created,9,3,129,107,0,False,Normal
+2025-08-19 17:52:00,admin,svchost.exe,4648,Application,Service Control Manager,Logon,Warning,Stop,Audit Failure,WORKSTATION1,Failed logon attempt,17,1,130,113,0,False,Normal
+2025-08-22 10:02:00,user1,chrome.exe,4672,Security,Application,Process Creation,Information,Stop,Audit Failure,DC01,User account created,10,4,108,132,0,True,Autre anomalie
+2025-08-22 10:02:00,guest,cmd.exe,4624,Security,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Info,Audit Failure,DC01,Service stopped,10,4,137,131,0,True,Autre anomalie
+2025-08-21 22:51:00,user1,notepad.exe,4720,Application,Service Control Manager,User Account Management,Error,Info,Audit Success,DC01,Service stopped,22,3,108,119,0,False,Normal
+2025-08-16 00:23:00,user3,cmd.exe,4625,Application,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Success,WORKSTATION1,Unauthorized access detected,0,5,104,131,1,False,Normal
+2025-08-15 15:16:00,jane_smith,powershell.exe,4625,Security,Application,User Account Management,Error,Start,Audit Failure,WORKSTATION1,Service stopped,15,4,133,107,1,True,Anomalie connexion échouée
+2025-08-15 15:25:00,jane_smith,svchost.exe,4648,Security,Microsoft-Windows-TaskScheduler,User Account Management,Error,Info,Audit Failure,SERVER01,Failed logon attempt,15,4,133,113,0,True,Autre anomalie
+2025-08-22 03:29:00,guest,explorer.exe,4720,Application,Application,User Account Management,Error,Start,Audit Failure,DC02,Successful logon,3,4,137,126,0,False,Normal
+2025-08-20 15:38:00,user3,powershell.exe,4738,System,Service Control Manager,Logon,Information,Start,Audit Failure,DC01,Service stopped,15,2,104,107,0,False,Normal
+2025-08-19 05:32:00,john_doe,svchost.exe,4738,Application,Microsoft-Windows-Security-Auditing,Logon,Error,Info,Audit Failure,WORKSTATION1,Successful logon,5,1,124,113,0,False,Normal
+2025-08-17 14:07:00,jane_smith,chrome.exe,4688,System,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Info,Audit Success,DC01,Service stopped,14,6,133,132,0,True,Autre anomalie
+2025-08-22 18:31:00,user2,malware.exe,4720,Application,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Failure,SERVER01,User account created,18,4,129,143,1,True,Anomalie malveillante
+2025-08-17 22:11:00,jane_smith,notepad.exe,4720,Security,Microsoft-Windows-Security-Auditing,Service Control,Warning,Info,Audit Success,LAPTOP02,Unauthorized access attempt,22,6,133,119,1,True,Autre anomalie
+2025-08-22 03:59:00,unknown_user,cmd.exe,4688,Application,Microsoft-Windows-TaskScheduler,Logon,Error,Stop,Audit Success,DC02,Service stopped,3,4,106,131,0,False,Normal
+2025-08-18 09:23:00,john_doe,N/A,4720,Security,Service Control Manager,Process Creation,Error,Stop,Audit Failure,DC01,N/A,9,0,124,10,0,False,Normal
+2025-08-17 18:27:00,unknown_user,powershell.exe,4720,System,Application,Process Creation,Critical,Start,Audit Failure,LAPTOP02,Account modified,18,6,106,107,0,False,Normal
+2025-08-18 15:02:00,unknown_user,notepad.exe,4688,Application,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Failure,LAPTOP02,Failed logon attempt,15,0,106,119,0,False,Normal
+2025-08-17 00:19:00,user2,chrome.exe,4648,System,Application,User Account Management,Error,Start,Audit Success,SERVER01,Non autorisé,0,6,129,132,1,True,Anomalie temporelle
+2025-08-21 11:25:00,user3,svchost.exe,4720,Application,Microsoft-Windows-Security-Auditing,Service Control,Warning,Info,Audit Success,SERVER01,Process started,11,3,104,113,0,False,Normal
+2025-08-19 00:39:00,unknown_user,cmd.exe,4720,Application,Service Control Manager,Service Control,Information,Start,Audit Failure,LAPTOP02,User account created,0,1,106,131,0,False,Normal
+2025-08-16 07:43:00,john_doe,powershell.exe,4625,System,Microsoft-Windows-TaskScheduler,Logon,Warning,Stop,Audit Success,DC01,Account modified,7,5,124,107,1,False,Normal
+2025-08-22 23:53:00,jane_smith,malware.exe,4624,Application,Application,Process Creation,Warning,Info,Audit Success,LAPTOP02,User account created,23,4,133,143,1,False,Normal
+2025-08-17 20:08:00,guest,chrome.exe,4738,Security,Application,Service Control,Warning,Info,Audit Success,WORKSTATION1,Failed logon attempt,20,6,137,132,0,True,Autre anomalie
+2025-08-19 10:27:00,john_doe,notepad.exe,4624,System,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Start,Audit Failure,DC02,Account modified,10,1,124,119,0,False,Normal
+2025-08-23 01:33:00,user1,malware.exe,4648,System,Application,Service Control,Information,Stop,Audit Failure,WORKSTATION1,Process started,1,5,108,143,1,True,Anomalie temporelle
+2025-08-20 05:49:00,jane_smith,cmd.exe,4648,Security,Application,User Account Management,Critical,Start,Audit Success,DC02,Failed logon attempt,5,2,133,131,0,True,Anomalie temporelle
+2025-08-15 04:03:00,user2,chrome.exe,4625,System,Microsoft-Windows-TaskScheduler,Service Control,Critical,Info,Audit Success,WORKSTATION1,Non autorisé,4,4,129,132,1,True,Anomalie temporelle
+2025-08-23 09:33:00,unknown_user,malware.exe,4672,Application,Service Control Manager,Service Control,Information,Start,Audit Failure,WORKSTATION1,Non autorisé,9,5,106,143,1,False,Normal
+2025-08-20 06:38:00,guest,malware.exe,4624,Security,Microsoft-Windows-TaskScheduler,Logon,Information,Info,Audit Failure,SERVER01,Service stopped,6,2,137,143,1,True,Anomalie malveillante
+2025-08-17 08:22:00,unknown_user,mimikatz.exe,4672,Application,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Info,Audit Success,DC01,Service stopped,8,6,106,119,1,False,Normal
+2025-08-15 09:25:00,user2,chrome.exe,4625,Application,Service Control Manager,User Account Management,Information,Stop,Audit Failure,SERVER01,User account created,9,4,129,132,1,False,Normal
+2025-08-21 22:33:00,john_doe,powershell.exe,4738,Application,Application,Logon,Critical,Stop,Audit Success,WORKSTATION1,User account created,22,3,124,107,0,False,Normal
+2025-08-20 04:49:00,user1,powershell.exe,4672,Application,Microsoft-Windows-TaskScheduler,Process Creation,Error,Start,Audit Success,LAPTOP02,Successful logon,4,2,108,107,0,False,Normal
+2025-08-19 08:01:00,jane_smith,mimikatz.exe,4625,Application,Application,User Account Management,Error,Start,Audit Failure,WORKSTATION1,Unauthorized access attempt,8,1,133,119,1,False,Normal
+2025-08-22 22:32:00,john_doe,N/A,4648,Application,Application,User Account Management,Error,Start,Audit Failure,LAPTOP02,Unauthorized access attempt,22,4,124,10,1,False,Normal
+2025-08-21 21:15:00,user1,powershell.exe,4720,Security,Application,Logon,Warning,Stop,Audit Failure,DC01,Successful logon,21,3,108,107,0,True,Autre anomalie
+2025-08-15 12:24:00,admin,mimikatz.exe,4738,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Stop,Audit Success,DC02,Process started,12,4,130,119,1,True,Anomalie malveillante
+2025-08-17 02:48:00,unknown_user,mimikatz.exe,4688,System,Service Control Manager,User Account Management,Error,Stop,Audit Failure,DC02,Non autorisé,2,6,106,119,1,False,Normal
+2025-08-16 11:38:00,jane_smith,powershell.exe,4648,Security,Microsoft-Windows-Security-Auditing,Logon,Warning,Stop,Audit Success,WORKSTATION1,Failed logon attempt,11,5,133,107,0,True,Autre anomalie
+2025-08-21 10:32:00,jane_smith,chrome.exe,4648,Security,Service Control Manager,User Account Management,Error,Stop,Audit Success,WORKSTATION1,Failed logon attempt,10,3,133,132,0,True,Autre anomalie
+2025-08-14 08:02:00,user1,malware.exe,4720,Security,Microsoft-Windows-TaskScheduler,Service Control,Information,Start,Audit Failure,DC02,Unauthorized access attempt,8,3,108,143,1,True,Anomalie malveillante
+2025-08-19 16:46:00,admin,chrome.exe,4738,Security,Service Control Manager,Process Creation,Information,Info,Audit Success,WORKSTATION1,Unauthorized access detected,16,1,130,132,1,True,Autre anomalie
+2025-08-21 14:59:00,guest,malware.exe,4738,Security,Microsoft-Windows-Security-Auditing,Service Control,Warning,Start,Audit Success,WORKSTATION1,Service stopped,14,3,137,143,1,True,Anomalie malveillante
+2025-08-22 18:25:00,user3,mimikatz.exe,4624,Security,Service Control Manager,Process Creation,Warning,Start,Audit Failure,DC01,Non autorisé,18,4,104,119,1,False,Normal
+2025-08-17 10:05:00,guest,mimikatz.exe,4738,System,Microsoft-Windows-TaskScheduler,Logon,Warning,Start,Audit Failure,WORKSTATION1,User account created,10,6,137,119,1,True,Anomalie malveillante
+2025-08-22 05:06:00,jane_smith,explorer.exe,4624,Security,Application,User Account Management,Warning,Stop,Audit Failure,LAPTOP02,Successful logon,5,4,133,126,0,True,Anomalie temporelle
+2025-08-15 02:33:00,jane_smith,notepad.exe,4672,Application,Microsoft-Windows-Security-Auditing,User Account Management,Error,Stop,Audit Failure,DC01,Process started,2,4,133,119,0,False,Normal
+2025-08-22 11:08:00,user2,notepad.exe,4648,System,Service Control Manager,Logon,Warning,Stop,Audit Success,SERVER01,Successful logon,11,4,129,119,0,False,Normal
+2025-08-15 06:35:00,user1,malware.exe,4738,Security,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Stop,Audit Failure,WORKSTATION1,Successful logon,6,4,108,143,1,True,Anomalie malveillante
+2025-08-17 23:20:00,admin,cmd.exe,4648,Application,Microsoft-Windows-Security-Auditing,Service Control,Warning,Stop,Audit Success,WORKSTATION1,Unauthorized access attempt,23,6,130,131,1,True,Anomalie temporelle
+2025-08-21 23:21:00,user3,mimikatz.exe,4672,Security,Microsoft-Windows-Security-Auditing,Logon,Information,Start,Audit Success,LAPTOP02,Process started,23,3,104,119,1,True,Anomalie temporelle
+2025-08-21 23:21:00,guest,svchost.exe,4738,Application,Service Control Manager,Service Control,Critical,Info,Audit Failure,DC01,Unauthorized access detected,23,3,137,113,1,False,Normal
+2025-08-16 07:01:00,user1,mimikatz.exe,4648,System,Microsoft-Windows-TaskScheduler,Process Creation,Information,Stop,Audit Success,DC02,Non autorisé,7,5,108,119,1,True,Anomalie malveillante
+2025-08-16 07:01:00,john_doe,explorer.exe,4648,System,Microsoft-Windows-TaskScheduler,User Account Management,Information,Info,Audit Success,WORKSTATION1,Successful logon,7,5,124,126,0,True,Autre anomalie
+2025-08-21 04:48:00,user2,malware.exe,4624,Application,Microsoft-Windows-Security-Auditing,Service Control,Information,Stop,Audit Failure,DC01,Account modified,4,3,129,143,1,True,Anomalie temporelle
+2025-08-20 09:52:00,admin,chrome.exe,4648,Security,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Info,Audit Failure,DC01,Account modified,9,2,130,132,0,True,Autre anomalie
+2025-08-20 22:32:00,user2,N/A,4688,Security,Application,Process Creation,Critical,Start,Audit Failure,LAPTOP02,Successful logon,22,2,129,10,0,True,Anomalie process
+2025-08-20 22:32:00,jane_smith,chrome.exe,4720,System,Service Control Manager,User Account Management,Information,Stop,Audit Failure,LAPTOP02,Service stopped,22,2,133,132,0,True,Autre anomalie
+2025-08-16 12:25:00,user2,powershell.exe,4738,Application,Application,Process Creation,Warning,Start,Audit Success,DC02,Successful logon,12,5,129,107,0,False,Normal
+2025-08-17 10:58:00,user3,powershell.exe,4625,System,Microsoft-Windows-Security-Auditing,Logon,Information,Stop,Audit Success,SERVER01,Failed logon attempt,10,6,104,107,1,True,Anomalie connexion échouée
+2025-08-15 19:35:00,jane_smith,mimikatz.exe,4720,Application,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Success,WORKSTATION1,Unauthorized access attempt,19,4,133,119,1,True,Anomalie malveillante
+2025-08-23 02:01:00,guest,mimikatz.exe,4624,System,Microsoft-Windows-TaskScheduler,Logon,Information,Start,Audit Failure,WORKSTATION1,Failed logon attempt,2,5,137,119,1,True,Anomalie temporelle
+2025-08-19 20:00:00,guest,cmd.exe,4688,System,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Stop,Audit Success,SERVER01,Non autorisé,20,1,137,131,1,False,Normal
+2025-08-18 00:12:00,john_doe,explorer.exe,4648,Application,Application,Logon,Information,Start,Audit Failure,LAPTOP02,Process started,0,0,124,126,0,False,Normal
+2025-08-18 14:52:00,jane_smith,powershell.exe,4688,System,Microsoft-Windows-Security-Auditing,Service Control,Error,Start,Audit Failure,LAPTOP02,Process started,14,0,133,107,0,False,Normal
+2025-08-23 11:20:00,jane_smith,powershell.exe,4648,Security,Service Control Manager,Logon,Information,Info,Audit Success,DC01,Service stopped,11,5,133,107,0,True,Autre anomalie
+2025-08-15 12:48:00,admin,svchost.exe,4625,Application,Microsoft-Windows-TaskScheduler,Service Control,Information,Start,Audit Success,DC02,Service stopped,12,4,130,113,1,False,Normal
+2025-08-19 20:41:00,jane_smith,powershell.exe,4672,Application,Microsoft-Windows-TaskScheduler,Process Creation,Error,Stop,Audit Success,LAPTOP02,Non autorisé,20,1,133,107,1,False,Normal
+2025-08-19 01:24:00,user3,powershell.exe,4648,Application,Microsoft-Windows-Security-Auditing,Process Creation,Information,Stop,Audit Success,DC01,Failed logon attempt,1,1,104,107,0,False,Normal
+2025-08-19 01:24:00,john_doe,svchost.exe,4624,Application,Service Control Manager,User Account Management,Information,Start,Audit Success,SERVER01,Account modified,1,1,124,113,0,False,Normal
+2025-08-14 04:20:00,admin,explorer.exe,4720,System,Application,Service Control,Information,Start,Audit Failure,DC01,Service stopped,4,3,130,126,0,True,Anomalie temporelle
+2025-08-22 17:18:00,user3,notepad.exe,4672,Security,Service Control Manager,User Account Management,Warning,Stop,Audit Success,SERVER01,Unauthorized access attempt,17,4,104,119,1,False,Normal
+2025-08-23 07:42:00,user2,malware.exe,4672,System,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Start,Audit Failure,SERVER01,Successful logon,7,5,129,143,1,True,Anomalie malveillante
+2025-08-19 15:37:00,guest,chrome.exe,4648,Security,Service Control Manager,Process Creation,Warning,Info,Audit Success,SERVER01,Non autorisé,15,1,137,132,1,True,Autre anomalie
+2025-08-20 23:11:00,john_doe,explorer.exe,4648,Security,Service Control Manager,Logon,Error,Info,Audit Success,SERVER01,Process started,23,2,124,126,0,True,Anomalie temporelle
+2025-08-23 05:23:00,unknown_user,cmd.exe,4624,Application,Microsoft-Windows-Security-Auditing,Process Creation,Information,Start,Audit Success,LAPTOP02,Unauthorized access attempt,5,5,106,131,1,False,Normal
+2025-08-21 01:44:00,guest,svchost.exe,4720,Application,Application,Process Creation,Information,Stop,Audit Failure,WORKSTATION1,Unauthorized access attempt,1,3,137,113,1,True,Anomalie temporelle
+2025-08-15 12:36:00,user1,cmd.exe,4648,Application,Service Control Manager,Logon,Warning,Info,Audit Success,SERVER01,Failed logon attempt,12,4,108,131,0,False,Normal
+2025-08-19 18:18:00,guest,notepad.exe,4624,Security,Microsoft-Windows-Security-Auditing,Service Control,Error,Start,Audit Failure,DC01,Service stopped,18,1,137,119,0,True,Autre anomalie
+2025-08-20 01:36:00,guest,chrome.exe,4648,Security,Service Control Manager,Service Control,Error,Start,Audit Failure,WORKSTATION1,Failed logon attempt,1,2,137,132,0,True,Anomalie temporelle
+2025-08-18 05:47:00,Unknown,chrome.exe,4648,Application,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Success,DC01,Successful logon,5,0,29,132,0,True,Anomalie temporelle
+2025-08-21 08:44:00,user3,powershell.exe,4625,Security,Application,Logon,Warning,Info,Audit Success,DC01,User account created,8,3,104,107,1,False,Normal
+2025-08-23 08:14:00,jane_smith,mimikatz.exe,4625,System,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Stop,Audit Success,DC01,Successful logon,8,5,133,119,1,True,Anomalie malveillante
+2025-08-23 06:08:00,jane_smith,malware.exe,4648,Application,Application,Logon,Information,Info,Audit Success,SERVER01,Successful logon,6,5,133,143,1,True,Anomalie malveillante
+2025-08-18 12:12:00,unknown_user,mimikatz.exe,4688,System,Microsoft-Windows-TaskScheduler,Logon,Information,Stop,Audit Failure,WORKSTATION1,Unauthorized access detected,12,0,106,119,1,False,Normal
+2025-08-15 03:10:00,unknown_user,svchost.exe,4738,System,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Success,SERVER01,Failed logon attempt,3,4,106,113,0,False,Normal
+2025-08-23 20:21:00,john_doe,explorer.exe,4688,System,Service Control Manager,Service Control,Warning,Start,Audit Success,LAPTOP02,Service stopped,20,5,124,126,0,False,Normal
+2025-08-22 09:20:00,jane_smith,powershell.exe,4672,System,Microsoft-Windows-Security-Auditing,Logon,Warning,Stop,Audit Failure,SERVER01,Non autorisé,9,4,133,107,1,True,Autre anomalie
+2025-08-15 05:55:00,Unknown,svchost.exe,4648,Application,Microsoft-Windows-Security-Auditing,Logon,Error,Stop,Audit Failure,DC02,User account created,5,4,29,113,0,False,Normal
+2025-08-23 05:00:00,admin,N/A,4688,System,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Stop,Audit Failure,DC01,Unauthorized access detected,5,5,130,10,1,True,Anomalie process
+2025-08-23 05:00:00,admin,notepad.exe,4738,Application,Application,Logon,Information,Start,Audit Success,LAPTOP02,Failed logon attempt,5,5,130,119,0,False,Normal
+2025-08-19 04:31:00,john_doe,cmd.exe,4688,Application,Application,User Account Management,Information,Info,Audit Success,WORKSTATION1,User account created,4,1,124,131,0,True,Anomalie temporelle
+2025-08-19 21:54:00,admin,svchost.exe,4720,System,Application,Process Creation,Warning,Start,Audit Success,SERVER01,Service stopped,21,1,130,113,0,False,Normal
+2025-08-17 23:45:00,john_doe,notepad.exe,4625,Security,Application,User Account Management,Critical,Stop,Audit Failure,LAPTOP02,Account modified,23,6,124,119,1,True,Anomalie temporelle
+2025-08-14 13:08:00,user1,chrome.exe,4738,Security,Service Control Manager,Process Creation,Error,Stop,Audit Success,SERVER01,Successful logon,13,3,108,132,0,False,Normal
+2025-08-17 08:26:00,unknown_user,cmd.exe,4625,System,Service Control Manager,Process Creation,Warning,Start,Audit Success,SERVER01,Successful logon,8,6,106,131,1,False,Normal
+2025-08-22 00:41:00,jane_smith,mimikatz.exe,4648,System,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Failure,SERVER01,Process started,0,4,133,119,1,True,Anomalie temporelle
+2025-08-14 01:06:00,john_doe,svchost.exe,4625,Security,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Success,DC01,Successful logon,1,3,124,113,1,True,Anomalie temporelle
+2025-08-17 08:02:00,john_doe,svchost.exe,4648,Application,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Stop,Audit Success,DC01,Failed logon attempt,8,6,124,113,0,False,Normal
+2025-08-17 23:33:00,user3,mimikatz.exe,4625,Application,Application,Service Control,Error,Stop,Audit Success,DC01,Successful logon,23,6,104,119,1,False,Normal
+2025-08-19 08:58:00,jane_smith,explorer.exe,4648,Application,Service Control Manager,Logon,Critical,Start,Audit Success,DC02,Process started,8,1,133,126,0,False,Normal
+2025-08-23 04:45:00,user1,malware.exe,4624,Application,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Start,Audit Failure,WORKSTATION1,Failed logon attempt,4,5,108,143,1,False,Normal
+2025-08-23 04:45:00,user3,mimikatz.exe,4738,System,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Info,Audit Success,SERVER01,Process started,4,5,104,119,1,False,Normal
+2025-08-17 11:16:00,unknown_user,chrome.exe,4672,Security,Microsoft-Windows-Security-Auditing,Process Creation,Warning,Stop,Audit Success,SERVER01,Service stopped,11,6,106,132,0,True,Autre anomalie
+2025-08-21 09:00:00,user2,chrome.exe,4738,System,Application,User Account Management,Critical,Info,Audit Failure,SERVER01,Non autorisé,9,3,129,132,1,False,Normal
+2025-08-18 12:31:00,jane_smith,cmd.exe,4672,System,Application,Logon,Information,Start,Audit Success,DC02,Process started,12,0,133,131,0,True,Autre anomalie
+2025-08-16 05:54:00,user2,chrome.exe,4738,Application,Microsoft-Windows-Security-Auditing,Logon,Error,Stop,Audit Success,DC02,Unauthorized access detected,5,5,129,132,1,True,Anomalie temporelle
+2025-08-18 12:35:00,jane_smith,mimikatz.exe,4738,Security,Application,Logon,Information,Stop,Audit Success,DC02,Unauthorized access detected,12,0,133,119,1,True,Anomalie malveillante
+2025-08-15 09:48:00,user1,powershell.exe,4625,Security,Application,Process Creation,Critical,Info,Audit Success,SERVER01,Unauthorized access attempt,9,4,108,107,1,True,Anomalie connexion échouée
+2025-08-15 18:19:00,user3,explorer.exe,4672,Application,Microsoft-Windows-TaskScheduler,User Account Management,Information,Stop,Audit Success,WORKSTATION1,Failed logon attempt,18,4,104,126,0,False,Normal
+2025-08-18 23:36:00,john_doe,malware.exe,4688,System,Microsoft-Windows-TaskScheduler,User Account Management,Warning,Start,Audit Success,SERVER01,Unauthorized access detected,23,0,124,143,1,False,Normal
+2025-08-18 04:32:00,user3,cmd.exe,4672,System,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Info,Audit Success,WORKSTATION1,Service stopped,4,0,104,131,0,False,Normal
+2025-08-23 03:33:00,user2,chrome.exe,4672,System,Service Control Manager,Process Creation,Error,Info,Audit Failure,DC02,Unauthorized access detected,3,5,129,132,1,False,Normal
+2025-08-17 14:58:00,jane_smith,mimikatz.exe,4738,Security,Application,User Account Management,Error,Info,Audit Success,LAPTOP02,Non autorisé,14,6,133,119,1,True,Anomalie malveillante
+2025-08-19 19:20:00,guest,cmd.exe,4672,System,Microsoft-Windows-TaskScheduler,Process Creation,Information,Info,Audit Failure,DC01,Unauthorized access attempt,19,1,137,131,1,True,Autre anomalie
+2025-08-19 19:20:00,unknown_user,svchost.exe,4648,System,Microsoft-Windows-TaskScheduler,Process Creation,Information,Stop,Audit Failure,DC01,Failed logon attempt,19,1,106,113,0,False,Normal
+2025-08-14 03:08:00,john_doe,malware.exe,4738,System,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Success,WORKSTATION1,Account modified,3,3,124,143,1,True,Anomalie temporelle
+2025-08-20 15:14:00,user2,mimikatz.exe,4688,System,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Info,Audit Success,DC02,Account modified,15,2,129,119,1,False,Normal
+2025-08-15 18:43:00,unknown_user,powershell.exe,4648,System,Microsoft-Windows-Security-Auditing,User Account Management,Information,Start,Audit Failure,DC01,User account created,18,4,106,107,0,False,Normal
+2025-08-23 14:39:00,john_doe,cmd.exe,4624,Application,Application,Service Control,Critical,Start,Audit Failure,DC01,Unauthorized access attempt,14,5,124,131,1,False,Normal
+2025-08-15 11:40:00,unknown_user,notepad.exe,4625,Application,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Success,DC02,Unauthorized access attempt,11,4,106,119,1,False,Normal
+2025-08-18 03:30:00,jane_smith,notepad.exe,4648,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Info,Audit Success,WORKSTATION1,Process started,3,0,133,119,0,True,Anomalie temporelle
+2025-08-14 20:29:00,user1,malware.exe,4648,Security,Service Control Manager,Logon,Error,Info,Audit Success,WORKSTATION1,Service stopped,20,3,108,143,1,True,Anomalie malveillante
+2025-08-23 23:14:00,user2,explorer.exe,4720,Security,Service Control Manager,Service Control,Critical,Stop,Audit Success,LAPTOP02,Unauthorized access attempt,23,5,129,126,1,True,Anomalie temporelle
+2025-08-19 00:31:00,admin,notepad.exe,4624,System,Application,Logon,Warning,Info,Audit Failure,DC01,User account created,0,1,130,119,0,False,Normal
+2025-08-19 22:53:00,guest,explorer.exe,4672,Application,Microsoft-Windows-TaskScheduler,Logon,Critical,Info,Audit Failure,DC01,Failed logon attempt,22,1,137,126,0,False,Normal
+2025-08-14 16:05:00,admin,cmd.exe,4648,System,Application,Service Control,Error,Start,Audit Success,DC02,Process started,16,3,130,131,0,False,Normal
+2025-08-21 11:59:00,user2,cmd.exe,4688,System,Microsoft-Windows-Security-Auditing,Logon,Critical,Start,Audit Success,DC02,Process started,11,3,129,131,0,True,Autre anomalie
+2025-08-16 02:22:00,john_doe,chrome.exe,4625,System,Application,Logon,Warning,Start,Audit Failure,SERVER01,Failed logon attempt,2,5,124,132,1,True,Anomalie temporelle
+2025-08-22 23:31:00,user2,malware.exe,4688,Application,Service Control Manager,Service Control,Information,Stop,Audit Failure,SERVER01,Service stopped,23,4,129,143,1,True,Anomalie temporelle
+2025-08-16 01:14:00,user2,powershell.exe,4648,System,Application,Service Control,Critical,Info,Audit Success,LAPTOP02,Account modified,1,5,129,107,0,True,Anomalie temporelle
+2025-08-15 21:45:00,jane_smith,svchost.exe,4625,Application,Microsoft-Windows-Security-Auditing,Process Creation,Error,Info,Audit Failure,WORKSTATION1,User account created,21,4,133,113,1,False,Normal
+2025-08-14 08:46:00,user3,mimikatz.exe,4625,Application,Microsoft-Windows-TaskScheduler,Service Control,Warning,Stop,Audit Success,DC02,User account created,8,3,104,119,1,False,Normal
+2025-08-18 17:17:00,guest,notepad.exe,4625,Security,Application,User Account Management,Information,Info,Audit Failure,WORKSTATION1,Failed logon attempt,17,0,137,119,1,True,Anomalie connexion échouée
+2025-08-19 15:33:00,user1,powershell.exe,4688,Security,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Info,Audit Success,DC01,Failed logon attempt,15,1,108,107,0,True,Autre anomalie
+2025-08-14 15:46:00,user1,chrome.exe,4672,System,Service Control Manager,User Account Management,Information,Start,Audit Success,WORKSTATION1,Unauthorized access attempt,15,3,108,132,1,False,Normal
+2025-08-21 18:07:00,unknown_user,mimikatz.exe,4648,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Start,Audit Failure,WORKSTATION1,Successful logon,18,3,106,119,1,True,Anomalie malveillante
+2025-08-18 12:47:00,user1,malware.exe,4625,System,Application,Logon,Critical,Info,Audit Failure,LAPTOP02,User account created,12,0,108,143,1,False,Normal
+2025-08-19 05:51:00,guest,mimikatz.exe,4648,Application,Application,Service Control,Information,Stop,Audit Success,DC02,Successful logon,5,1,137,119,1,True,Anomalie temporelle
+2025-08-18 09:46:00,unknown_user,svchost.exe,4648,System,Service Control Manager,Process Creation,Information,Info,Audit Success,SERVER01,User account created,9,0,106,113,0,False,Normal
+2025-08-18 00:10:00,unknown_user,mimikatz.exe,4688,Application,Application,Logon,Warning,Info,Audit Success,DC02,Unauthorized access attempt,0,0,106,119,1,False,Normal
+2025-08-19 14:18:00,john_doe,malware.exe,4720,System,Service Control Manager,Service Control,Critical,Stop,Audit Failure,SERVER01,Non autorisé,14,1,124,143,1,False,Normal
+2025-08-15 13:15:00,user3,powershell.exe,4720,Security,Service Control Manager,Logon,Critical,Info,Audit Failure,SERVER01,User account created,13,4,104,107,0,False,Normal
+2025-08-15 19:39:00,admin,svchost.exe,4625,Application,Microsoft-Windows-TaskScheduler,Service Control,Information,Start,Audit Failure,LAPTOP02,Unauthorized access attempt,19,4,130,113,1,False,Normal
+2025-08-22 14:49:00,john_doe,explorer.exe,4738,Security,Service Control Manager,User Account Management,Warning,Start,Audit Success,DC01,Failed logon attempt,14,4,124,126,0,True,Autre anomalie
+2025-08-23 11:04:00,user3,chrome.exe,4688,Security,Service Control Manager,Service Control,Information,Start,Audit Success,LAPTOP02,Service stopped,11,5,104,132,0,True,Autre anomalie
+2025-08-17 17:35:00,user3,mimikatz.exe,4672,System,Service Control Manager,Service Control,Error,Start,Audit Failure,DC01,User account created,17,6,104,119,1,False,Normal
+2025-08-16 16:58:00,user3,cmd.exe,4688,Application,Application,Process Creation,Warning,Info,Audit Success,LAPTOP02,Account modified,16,5,104,131,0,False,Normal
+2025-08-20 10:33:00,user2,notepad.exe,4720,Application,Service Control Manager,Process Creation,Error,Stop,Audit Failure,LAPTOP02,Account modified,10,2,129,119,0,False,Normal
+2025-08-18 02:05:00,john_doe,mimikatz.exe,4720,System,Service Control Manager,Process Creation,Warning,Start,Audit Failure,DC02,Service stopped,2,0,124,119,1,False,Normal
+2025-08-14 06:05:00,admin,explorer.exe,4720,Security,Service Control Manager,User Account Management,Critical,Info,Audit Success,DC02,Process started,6,3,130,126,0,True,Autre anomalie
+2025-08-15 13:28:00,jane_smith,mimikatz.exe,4624,Application,Service Control Manager,User Account Management,Information,Stop,Audit Failure,DC01,Unauthorized access attempt,13,4,133,119,1,False,Normal
+2025-08-15 13:28:00,user3,malware.exe,4688,Application,Application,Service Control,Warning,Stop,Audit Success,WORKSTATION1,Unauthorized access detected,13,4,104,143,1,False,Normal
+2025-08-20 14:08:00,admin,powershell.exe,4648,Security,Service Control Manager,Process Creation,Critical,Stop,Audit Failure,DC02,Account modified,14,2,130,107,0,False,Normal
+2025-08-14 06:30:00,jane_smith,powershell.exe,4648,Security,Microsoft-Windows-Security-Auditing,User Account Management,Critical,Stop,Audit Failure,SERVER01,Failed logon attempt,6,3,133,107,0,True,Autre anomalie
+2025-08-16 05:16:00,guest,cmd.exe,4624,Security,Microsoft-Windows-Security-Auditing,User Account Management,Error,Info,Audit Success,WORKSTATION1,Unauthorized access detected,5,5,137,131,1,True,Anomalie temporelle
+2025-08-16 07:27:00,jane_smith,chrome.exe,4720,Security,Microsoft-Windows-Security-Auditing,Service Control,Error,Stop,Audit Failure,SERVER01,User account created,7,5,133,132,0,True,Autre anomalie
+2025-08-20 17:15:00,guest,cmd.exe,4738,Security,Microsoft-Windows-TaskScheduler,Service Control,Critical,Info,Audit Success,DC01,Service stopped,17,2,137,131,0,True,Autre anomalie
+2025-08-20 17:15:00,user1,chrome.exe,4688,Security,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Failure,DC02,Non autorisé,17,2,108,132,1,True,Autre anomalie
+2025-08-15 00:59:00,jane_smith,malware.exe,4672,Security,Microsoft-Windows-Security-Auditing,Logon,Critical,Start,Audit Failure,DC01,Unauthorized access attempt,0,4,133,143,1,True,Anomalie temporelle
+2025-08-21 23:58:00,guest,notepad.exe,4688,System,Microsoft-Windows-TaskScheduler,Service Control,Critical,Info,Audit Success,WORKSTATION1,Account modified,23,3,137,119,0,False,Normal
+2025-08-15 18:51:00,user3,chrome.exe,4672,Security,Application,Logon,Critical,Info,Audit Success,LAPTOP02,User account created,18,4,104,132,0,True,Autre anomalie
+2025-08-20 12:39:00,user2,powershell.exe,4720,System,Application,User Account Management,Error,Stop,Audit Success,LAPTOP02,Non autorisé,12,2,129,107,1,False,Normal
+2025-08-16 09:09:00,Unknown,powershell.exe,4720,Application,Microsoft-Windows-TaskScheduler,Service Control,Warning,Stop,Audit Success,DC02,User account created,9,5,29,107,0,False,Normal
+2025-08-14 23:51:00,unknown_user,explorer.exe,4672,Security,Application,Service Control,Critical,Info,Audit Success,DC02,Failed logon attempt,23,3,106,126,0,True,Anomalie temporelle
+2025-08-16 10:21:00,guest,chrome.exe,4738,System,Microsoft-Windows-TaskScheduler,Process Creation,Information,Stop,Audit Failure,DC01,Process started,10,5,137,132,0,True,Autre anomalie
+2025-08-21 05:20:00,john_doe,N/A,4624,System,Service Control Manager,User Account Management,Information,Info,Audit Success,WORKSTATION1,Non autorisé,5,3,124,10,1,True,Anomalie process
+2025-08-22 13:22:00,guest,explorer.exe,4648,System,Application,User Account Management,Error,Stop,Audit Failure,LAPTOP02,Unauthorized access detected,13,4,137,126,1,True,Autre anomalie
+2025-08-22 07:15:00,jane_smith,explorer.exe,4648,Application,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Info,Audit Success,DC02,Process started,7,4,133,126,0,False,Normal
+2025-08-17 23:19:00,guest,svchost.exe,4648,System,Service Control Manager,Logon,Critical,Info,Audit Success,LAPTOP02,N/A,23,6,137,113,0,False,Normal
+2025-08-20 16:20:00,admin,powershell.exe,4688,Application,Service Control Manager,Service Control,Warning,Stop,Audit Success,DC02,Unauthorized access detected,16,2,130,107,1,False,Normal
+2025-08-16 01:11:00,john_doe,cmd.exe,4624,Security,Microsoft-Windows-Security-Auditing,Logon,Warning,Info,Audit Success,LAPTOP02,Unauthorized access attempt,1,5,124,131,1,True,Anomalie temporelle
+2025-08-16 22:21:00,jane_smith,cmd.exe,4688,Application,Microsoft-Windows-TaskScheduler,User Account Management,Information,Info,Audit Failure,LAPTOP02,Failed logon attempt,22,5,133,131,0,True,Autre anomalie
+2025-08-22 23:07:00,user2,malware.exe,4720,Security,Microsoft-Windows-TaskScheduler,Logon,Information,Start,Audit Failure,DC02,Failed logon attempt,23,4,129,143,1,True,Anomalie temporelle
+2025-08-14 03:07:00,admin,chrome.exe,4688,Security,Microsoft-Windows-Security-Auditing,User Account Management,Information,Info,Audit Failure,SERVER01,User account created,3,3,130,132,0,True,Anomalie temporelle
+2025-08-14 20:31:00,john_doe,explorer.exe,4688,System,Application,Service Control,Information,Stop,Audit Success,WORKSTATION1,Successful logon,20,3,124,126,0,True,Autre anomalie
+2025-08-16 01:53:00,unknown_user,powershell.exe,4688,System,Microsoft-Windows-TaskScheduler,Service Control,Critical,Start,Audit Success,WORKSTATION1,Unauthorized access attempt,1,5,106,107,1,False,Normal
+2025-08-14 06:22:00,guest,chrome.exe,4672,Application,Service Control Manager,Service Control,Information,Stop,Audit Failure,DC01,Unauthorized access detected,6,3,137,132,1,False,Normal
+2025-08-15 19:32:00,guest,explorer.exe,4648,System,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Start,Audit Success,WORKSTATION1,Process started,19,4,137,126,0,True,Autre anomalie
+2025-08-19 19:55:00,user1,chrome.exe,4624,Security,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Stop,Audit Success,DC02,Successful logon,19,1,108,132,0,True,Autre anomalie
+2025-08-18 05:08:00,john_doe,svchost.exe,4648,System,Microsoft-Windows-TaskScheduler,Process Creation,Error,Start,Audit Success,WORKSTATION1,Unauthorized access attempt,5,0,124,113,1,False,Normal
+2025-08-22 22:14:00,guest,chrome.exe,4738,Application,Application,Service Control,Warning,Stop,Audit Failure,DC02,Account modified,22,4,137,132,0,False,Normal
+2025-08-22 04:11:00,user1,cmd.exe,4720,Application,Microsoft-Windows-Security-Auditing,Service Control,Error,Info,Audit Failure,DC01,Unauthorized access attempt,4,4,108,131,1,False,Normal
+2025-08-17 10:02:00,user1,notepad.exe,4625,System,Microsoft-Windows-Security-Auditing,Logon,Information,Info,Audit Success,DC02,Service stopped,10,6,108,119,1,True,Anomalie connexion échouée
+2025-08-16 14:15:00,jane_smith,chrome.exe,4720,System,Service Control Manager,User Account Management,Information,Stop,Audit Failure,LAPTOP02,Process started,14,5,133,132,0,True,Autre anomalie
+2025-08-17 19:07:00,guest,svchost.exe,4648,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Start,Audit Failure,DC02,Failed logon attempt,19,6,137,113,0,True,Autre anomalie
+2025-08-19 21:40:00,admin,chrome.exe,4625,System,Microsoft-Windows-Security-Auditing,Service Control,Critical,Start,Audit Success,DC02,Account modified,21,1,130,132,1,False,Normal
+2025-08-16 16:20:00,unknown_user,mimikatz.exe,4720,Application,Application,Service Control,Warning,Info,Audit Failure,SERVER01,Failed logon attempt,16,5,106,119,1,False,Normal
+2025-08-20 05:47:00,admin,svchost.exe,4672,Application,Application,User Account Management,Error,Info,Audit Failure,SERVER01,Service stopped,5,2,130,113,0,False,Normal
+2025-08-18 02:15:00,admin,notepad.exe,4672,Security,Application,Process Creation,Critical,Info,Audit Success,WORKSTATION1,Non autorisé,2,0,130,119,1,True,Anomalie temporelle
+2025-08-19 12:29:00,guest,mimikatz.exe,4648,System,Service Control Manager,Process Creation,Critical,Start,Audit Success,SERVER01,User account created,12,1,137,119,1,False,Normal
+2025-08-18 08:40:00,user3,svchost.exe,4672,Security,Application,Logon,Error,Start,Audit Failure,SERVER01,Unauthorized access detected,8,0,104,113,1,False,Normal
+2025-08-16 22:40:00,user2,powershell.exe,4672,System,Service Control Manager,Service Control,Error,Info,Audit Failure,DC02,Non autorisé,22,5,129,107,1,False,Normal
+2025-08-23 11:37:00,user1,explorer.exe,4738,Security,Application,Logon,Information,Info,Audit Success,DC01,Account modified,11,5,108,126,0,True,Autre anomalie
+2025-08-23 11:37:00,guest,svchost.exe,4738,Security,Microsoft-Windows-TaskScheduler,Service Control,Information,Start,Audit Success,WORKSTATION1,Non autorisé,11,5,137,113,1,True,Autre anomalie
+2025-08-15 09:37:00,jane_smith,notepad.exe,4625,Application,Application,User Account Management,Critical,Start,Audit Success,WORKSTATION1,Account modified,9,4,133,119,1,False,Normal
+2025-08-22 16:25:00,user1,malware.exe,4738,Security,Application,Logon,Information,Start,Audit Success,DC01,N/A,16,4,108,143,1,True,Anomalie malveillante
+2025-08-22 16:25:00,unknown_user,explorer.exe,4648,Security,Service Control Manager,Service Control,Critical,Stop,Audit Success,DC02,Successful logon,16,4,106,126,0,False,Normal
+2025-08-22 22:41:00,user3,svchost.exe,4720,Application,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Info,Audit Failure,WORKSTATION1,Unauthorized access attempt,22,4,104,113,1,False,Normal
+2025-08-21 23:57:00,user2,explorer.exe,4648,Security,Microsoft-Windows-TaskScheduler,User Account Management,Error,Info,Audit Failure,SERVER01,Process started,23,3,129,126,0,True,Anomalie temporelle
+2025-08-18 06:03:00,guest,chrome.exe,4672,Application,Service Control Manager,Service Control,Critical,Start,Audit Success,DC01,Service stopped,6,0,137,132,0,False,Normal
+2025-08-14 05:23:00,unknown_user,svchost.exe,4688,Security,Microsoft-Windows-TaskScheduler,Logon,Critical,Start,Audit Failure,WORKSTATION1,Failed logon attempt,5,3,106,113,0,True,Anomalie temporelle
+2025-08-16 16:28:00,john_doe,mimikatz.exe,4648,System,Application,Logon,Critical,Stop,Audit Success,SERVER01,Successful logon,16,5,124,119,1,False,Normal
+2025-08-19 09:59:00,user3,notepad.exe,4624,Application,Application,Service Control,Information,Start,Audit Success,WORKSTATION1,Non autorisé,9,1,104,119,1,False,Normal
+2025-08-20 08:02:00,admin,cmd.exe,4624,System,Microsoft-Windows-TaskScheduler,User Account Management,Information,Start,Audit Failure,SERVER01,Non autorisé,8,2,130,131,1,True,Autre anomalie
+2025-08-16 13:53:00,user3,cmd.exe,4624,Application,Application,Service Control,Warning,Stop,Audit Success,DC01,User account created,13,5,104,131,0,False,Normal
+2025-08-15 09:26:00,unknown_user,notepad.exe,4688,Security,Microsoft-Windows-TaskScheduler,Logon,Error,Stop,Audit Success,WORKSTATION1,Process started,9,4,106,119,0,True,Autre anomalie
+2025-08-22 08:22:00,guest,malware.exe,4648,Application,Service Control Manager,Logon,Warning,Info,Audit Success,WORKSTATION1,User account created,8,4,137,143,1,False,Normal
+2025-08-23 20:15:00,user3,notepad.exe,4648,Security,Service Control Manager,Process Creation,Critical,Info,Audit Success,DC02,Non autorisé,20,5,104,119,1,True,Autre anomalie
+2025-08-19 06:09:00,guest,chrome.exe,4720,System,Service Control Manager,Process Creation,Critical,Stop,Audit Success,DC01,Unauthorized access detected,6,1,137,132,1,False,Normal
+2025-08-15 17:12:00,Unknown,notepad.exe,4624,Security,Microsoft-Windows-Security-Auditing,Logon,Warning,Start,Audit Success,DC01,Process started,17,4,29,119,0,False,Normal
+2025-08-16 17:21:00,Unknown,notepad.exe,4624,Application,Application,Process Creation,Error,Info,Audit Success,SERVER01,Account modified,17,5,29,119,0,False,Normal
+2025-08-14 04:24:00,unknown_user,explorer.exe,4648,Security,Service Control Manager,Process Creation,Critical,Info,Audit Success,DC02,Unauthorized access attempt,4,3,106,126,1,False,Normal
+2025-08-23 03:25:00,user2,cmd.exe,4625,Application,Microsoft-Windows-TaskScheduler,Service Control,Critical,Start,Audit Success,SERVER01,Account modified,3,5,129,131,1,False,Normal
+2025-08-15 04:15:00,jane_smith,malware.exe,4720,Security,Microsoft-Windows-TaskScheduler,User Account Management,Information,Start,Audit Success,SERVER01,Non autorisé,4,4,133,143,1,True,Anomalie temporelle
+2025-08-19 18:21:00,user2,explorer.exe,4720,Security,Service Control Manager,Service Control,Critical,Start,Audit Success,DC01,Failed logon attempt,18,1,129,126,0,True,Autre anomalie
+2025-08-16 17:46:00,user3,cmd.exe,4624,System,Service Control Manager,Service Control,Critical,Start,Audit Failure,DC02,Successful logon,17,5,104,131,0,False,Normal
+2025-08-19 13:00:00,admin,notepad.exe,4720,Application,Service Control Manager,Process Creation,Critical,Stop,Audit Failure,SERVER01,User account created,13,1,130,119,0,False,Normal
+2025-08-20 12:20:00,john_doe,cmd.exe,4625,System,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Stop,Audit Failure,WORKSTATION1,Failed logon attempt,12,2,124,131,1,False,Normal
+2025-08-22 07:08:00,unknown_user,powershell.exe,4688,Application,Microsoft-Windows-Security-Auditing,User Account Management,Information,Start,Audit Success,LAPTOP02,User account created,7,4,106,107,0,False,Normal
+2025-08-16 01:32:00,user2,svchost.exe,4625,Application,Service Control Manager,User Account Management,Critical,Info,Audit Success,DC02,Failed logon attempt,1,5,129,113,1,False,Normal
+2025-08-14 02:38:00,john_doe,svchost.exe,4688,Application,Microsoft-Windows-TaskScheduler,User Account Management,Error,Start,Audit Success,SERVER01,Successful logon,2,3,124,113,0,False,Normal
+2025-08-15 08:51:00,user1,mimikatz.exe,4672,System,Microsoft-Windows-TaskScheduler,Service Control,Critical,Info,Audit Failure,SERVER01,Successful logon,8,4,108,119,1,False,Normal
+2025-08-23 00:00:00,guest,chrome.exe,4625,System,Service Control Manager,User Account Management,Critical,Info,Audit Success,DC01,Process started,0,5,137,132,1,True,Anomalie temporelle
+2025-08-22 17:44:00,user2,notepad.exe,4648,System,Application,Logon,Error,Stop,Audit Success,DC01,User account created,17,4,129,119,0,False,Normal
+2025-08-19 23:22:00,jane_smith,notepad.exe,4672,System,Microsoft-Windows-TaskScheduler,Logon,Error,Stop,Audit Failure,SERVER01,Failed logon attempt,23,1,133,119,0,False,Normal
+2025-08-20 00:07:00,unknown_user,powershell.exe,4624,System,Application,Service Control,Error,Info,Audit Failure,WORKSTATION1,Account modified,0,2,106,107,0,False,Normal
+2025-08-20 15:36:00,guest,powershell.exe,4688,System,Application,Process Creation,Information,Info,Audit Failure,SERVER01,Failed logon attempt,15,2,137,107,0,True,Autre anomalie
+2025-08-15 18:05:00,john_doe,chrome.exe,4672,Security,Microsoft-Windows-Security-Auditing,User Account Management,Information,Start,Audit Success,WORKSTATION1,Process started,18,4,124,132,0,True,Autre anomalie
+2025-08-23 03:27:00,unknown_user,malware.exe,4672,System,Microsoft-Windows-TaskScheduler,Logon,Information,Start,Audit Failure,SERVER01,User account created,3,5,106,143,1,True,Anomalie temporelle
+2025-08-18 04:30:00,user2,cmd.exe,4624,System,Microsoft-Windows-Security-Auditing,User Account Management,Warning,Start,Audit Failure,DC01,Non autorisé,4,0,129,131,1,True,Anomalie temporelle
+2025-08-17 19:57:00,admin,mimikatz.exe,4672,Application,Service Control Manager,Logon,Error,Info,Audit Success,DC02,Non autorisé,19,6,130,119,1,False,Normal
+2025-08-19 04:32:00,jane_smith,powershell.exe,4688,Application,Microsoft-Windows-Security-Auditing,Logon,Error,Start,Audit Failure,DC02,Non autorisé,4,1,133,107,1,False,Normal
+2025-08-14 11:16:00,user1,explorer.exe,4688,Application,Service Control Manager,User Account Management,Information,Info,Audit Failure,DC01,Failed logon attempt,11,3,108,126,0,False,Normal
+2025-08-15 15:54:00,unknown_user,svchost.exe,4625,System,Application,Logon,Error,Start,Audit Failure,LAPTOP02,User account created,15,4,106,113,1,False,Normal
+2025-08-21 09:07:00,admin,notepad.exe,4624,Application,Microsoft-Windows-TaskScheduler,User Account Management,Critical,Info,Audit Success,SERVER01,Process started,9,3,130,119,0,False,Normal
+2025-08-14 19:52:00,user2,svchost.exe,4720,Security,Microsoft-Windows-Security-Auditing,Logon,Information,Stop,Audit Failure,DC02,Unauthorized access attempt,19,3,129,113,1,True,Autre anomalie
+2025-08-20 00:45:00,jane_smith,powershell.exe,4688,Security,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Stop,Audit Failure,DC02,User account created,0,2,133,107,0,True,Anomalie temporelle
+2025-08-16 10:53:00,guest,powershell.exe,4672,Application,Application,Service Control,Error,Info,Audit Failure,WORKSTATION1,Unauthorized access detected,10,5,137,107,1,False,Normal
+2025-08-17 21:25:00,john_doe,explorer.exe,4688,Application,Application,Service Control,Error,Stop,Audit Failure,LAPTOP02,User account created,21,6,124,126,0,False,Normal
+2025-08-16 21:17:00,user2,explorer.exe,4688,System,Application,User Account Management,Critical,Info,Audit Success,WORKSTATION1,Service stopped,21,5,129,126,0,False,Normal
+2025-08-17 13:21:00,user3,svchost.exe,4648,Application,Application,Service Control,Error,Stop,Audit Failure,SERVER01,Process started,13,6,104,113,0,False,Normal
+2025-08-21 04:34:00,user1,chrome.exe,4625,Application,Application,Service Control,Information,Stop,Audit Success,SERVER01,Process started,4,3,108,132,1,False,Normal
+2025-08-16 23:18:00,user1,svchost.exe,4720,Application,Application,Service Control,Warning,Stop,Audit Failure,WORKSTATION1,Successful logon,23,5,108,113,0,False,Normal
+2025-08-19 15:56:00,guest,powershell.exe,4688,Application,Microsoft-Windows-Security-Auditing,Service Control,Warning,Stop,Audit Failure,DC02,Failed logon attempt,15,1,137,107,0,False,Normal
+2025-08-18 18:15:00,jane_smith,svchost.exe,4624,System,Microsoft-Windows-TaskScheduler,Process Creation,Warning,Start,Audit Success,LAPTOP02,Unauthorized access detected,18,0,133,113,1,False,Normal
+2025-08-20 15:16:00,user2,notepad.exe,4688,System,Microsoft-Windows-Security-Auditing,Process Creation,Error,Start,Audit Failure,WORKSTATION1,Account modified,15,2,129,119,0,False,Normal
+2025-08-23 08:50:00,user2,chrome.exe,4624,Application,Application,Service Control,Information,Start,Audit Success,LAPTOP02,Unauthorized access attempt,8,5,129,132,1,True,Autre anomalie
+2025-08-21 07:49:00,admin,powershell.exe,4624,Security,Service Control Manager,Process Creation,Information,Stop,Audit Success,WORKSTATION1,Process started,7,3,130,107,0,True,Autre anomalie
+2025-08-16 03:35:00,user3,powershell.exe,4625,System,Service Control Manager,Process Creation,Error,Stop,Audit Failure,LAPTOP02,User account created,3,5,104,107,1,False,Normal
+2025-08-14 07:29:00,john_doe,svchost.exe,4720,Security,Application,Service Control,Information,Stop,Audit Failure,SERVER01,Unauthorized access detected,7,3,124,113,1,True,Autre anomalie
+2025-08-14 07:29:00,jane_smith,cmd.exe,4624,System,Application,User Account Management,Error,Start,Audit Failure,WORKSTATION1,Service stopped,7,3,133,131,0,True,Autre anomalie
+2025-08-19 22:49:00,unknown_user,mimikatz.exe,4625,System,Application,Service Control,Warning,Stop,Audit Failure,LAPTOP02,Failed logon attempt,22,1,106,119,1,False,Normal
+2025-08-14 12:20:00,john_doe,powershell.exe,4738,Application,Microsoft-Windows-TaskScheduler,Process Creation,Information,Stop,Audit Failure,DC01,Unauthorized access detected,12,3,124,107,1,False,Normal
+2025-08-18 23:07:00,user3,malware.exe,4625,System,Microsoft-Windows-TaskScheduler,User Account Management,Error,Start,Audit Failure,LAPTOP02,Unauthorized access detected,23,0,104,143,1,False,Normal
+2025-08-19 23:14:00,john_doe,malware.exe,4738,System,Microsoft-Windows-Security-Auditing,Process Creation,Information,Start,Audit Failure,WORKSTATION1,Service stopped,23,1,124,143,1,True,Anomalie temporelle
+2025-08-19 23:14:00,user2,powershell.exe,4688,System,Microsoft-Windows-TaskScheduler,Process Creation,Critical,Info,Audit Failure,LAPTOP02,Unauthorized access attempt,23,1,129,107,1,False,Normal
+2025-08-21 17:01:00,jane_smith,mimikatz.exe,4720,Application,Application,Logon,Critical,Start,Audit Success,WORKSTATION1,N/A,17,3,133,119,1,False,Normal
+2025-08-15 01:35:00,Unknown,cmd.exe,4624,Application,Microsoft-Windows-TaskScheduler,Logon,Critical,Stop,Audit Failure,WORKSTATION1,Successful logon,1,4,29,131,0,False,Normal
+2025-08-14 18:01:00,guest,powershell.exe,4624,Application,Service Control Manager,Logon,Error,Stop,Audit Success,WORKSTATION1,Unauthorized access attempt,18,3,137,107,1,False,Normal
+2025-08-21 06:45:00,user1,notepad.exe,4688,System,Service Control Manager,Process Creation,Information,Info,Audit Failure,DC02,Non autorisé,6,3,108,119,1,False,Normal
+2025-08-18 22:55:00,Unknown,mimikatz.exe,4672,Security,Application,Service Control,Critical,Stop,Audit Success,LAPTOP02,Service stopped,22,0,29,119,1,False,Normal
+2025-08-20 21:12:00,admin,mimikatz.exe,4648,Security,Microsoft-Windows-TaskScheduler,Service Control,Information,Start,Audit Success,WORKSTATION1,Successful logon,21,2,130,119,1,True,Anomalie malveillante
+2025-08-18 08:21:00,jane_smith,svchost.exe,4624,Application,Microsoft-Windows-TaskScheduler,Process Creation,Error,Start,Audit Success,SERVER01,Unauthorized access detected,8,0,133,113,1,False,Normal
+2025-08-16 11:08:00,jane_smith,cmd.exe,4648,Security,Microsoft-Windows-Security-Auditing,Logon,Critical,Stop,Audit Success,DC01,Process started,11,5,133,131,0,True,Autre anomalie
+2025-08-22 04:35:00,Unknown,notepad.exe,4720,Security,Microsoft-Windows-Security-Auditing,Process Creation,Critical,Info,Audit Success,SERVER01,Failed logon attempt,4,4,29,119,0,False,Normal
+2025-08-22 04:35:00,unknown_user,chrome.exe,4688,Application,Service Control Manager,Service Control,Error,Stop,Audit Failure,WORKSTATION1,Unauthorized access detected,4,4,106,132,1,False,Normal
+2025-08-20 22:43:00,user2,svchost.exe,4625,System,Application,Service Control,Information,Stop,Audit Failure,WORKSTATION1,Successful logon,22,2,129,113,1,True,Anomalie connexion échouée
+2025-08-16 17:18:00,unknown_user,malware.exe,4720,Application,Service Control Manager,Service Control,Critical,Stop,Audit Failure,LAPTOP02,Service stopped,17,5,106,143,1,False,Normal
+2025-08-19 21:39:00,unknown_user,notepad.exe,4624,System,Application,Process Creation,Information,Stop,Audit Failure,DC02,Unauthorized access attempt,21,1,106,119,1,False,Normal
+2025-08-17 14:38:00,Unknown,malware.exe,4625,Application,Application,Service Control,Warning,Start,Audit Failure,WORKSTATION1,Successful logon,14,6,29,143,1,True,Anomalie malveillante
+2025-08-14 21:58:00,john_doe,notepad.exe,4720,Security,Application,Service Control,Error,Stop,Audit Failure,DC01,Unauthorized access attempt,21,3,124,119,1,True,Autre anomalie
+2025-08-23 04:09:00,guest,notepad.exe,4624,Application,Application,Service Control,Critical,Start,Audit Failure,WORKSTATION1,User account created,4,5,137,119,0,False,Normal
+2025-08-15 08:50:00,admin,cmd.exe,4688,Security,Microsoft-Windows-TaskScheduler,Service Control,Error,Stop,Audit Failure,DC01,Unauthorized access attempt,8,4,130,131,1,True,Autre anomalie
+2025-08-23 12:03:00,user2,mimikatz.exe,4648,Application,Application,User Account Management,Warning,Start,Audit Failure,LAPTOP02,Failed logon attempt,12,5,129,119,1,False,Normal
+2025-08-18 11:02:00,jane_smith,notepad.exe,4624,System,Microsoft-Windows-TaskScheduler,Process Creation,Error,Info,Audit Success,WORKSTATION1,Successful logon,11,0,133,119,0,False,Normal
